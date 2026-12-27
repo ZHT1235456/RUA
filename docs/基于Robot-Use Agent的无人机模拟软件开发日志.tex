@@ -98,7 +98,7 @@
 \vspace{2pt}
 
 \begin{infobox}{开发日志导读}
-本文记录三维工业园区四旋翼无人机自主作业仿真系统 \textbf{RUA（v0.11.0）} 的研究背景、核心算法与工程实现。系统以 \textbf{Robot-Use Agent（RUA）} 为指导范式，采用 Rust/Tauri 2 与 TypeScript/Three.js WebGPU 构建桌面端实时仿真平台，将大语言模型（DeepSeek）的高层语义决策与 QuickJS 隔离沙盒、三维 RRT*、分段五次贝塞尔轨迹平滑、Reach–Stay–Avoid 制动安全屏障及 120 Hz 自适应抗风控制深度耦合，实现巡检观测、计数飞写与机械臂多轮搬运全流程闭环验证。
+本文记录三维工业园区四旋翼无人机自主作业仿真系统 \textbf{RUA（v0.11.0）} 的研究背景、核心算法与工程实现。系统以 \textbf{Robot-Use Agent（RUA）} 为指导范式，采用 Rust/Tauri 2 与 TypeScript/Three.js WebGPU 构建桌面端实时仿真平台，\textbf{在线模式直接接入 DeepSeek 官方 API（\texttt{deepseek-flash}）}进行自然语言解析与多轮工具调用（Tool Calling），并与 QuickJS 隔离沙盒、三维 RRT*、分段五次贝塞尔轨迹平滑、Reach–Stay–Avoid 制动安全屏障及 120 Hz 自适应抗风控制深度耦合，实现巡检观测、计数飞写与机械臂搬运全流程闭环验证。
 \end{infobox}
 
 % ==================== 第一节 ====================
@@ -156,7 +156,7 @@
   ]
     % 第一行节点
     \node[box=primary,text width=2.7cm] (user) {\textbf{用户指令 / 离线程序}\\{\scriptsize 中文自然语言 / JS 草稿}};
-    \node[box=llmcol,text width=3.2cm,right=8mm of user] (llm) {\textbf{DeepSeek 决策核心}\\{\scriptsize 工具选择 · 参数生成\\多轮条件推理（Rust TLS）}};
+    \node[box=llmcol,text width=3.3cm,right=8mm of user] (llm) {\textbf{DeepSeek API 决策核心}\\{\scriptsize \texttt{deepseek-flash} · Tool Calling\\HTTPS 直连（Rust TLS）}};
     \node[box=harnesscol,text width=3.5cm,right=10mm of llm] (harness) {\textbf{RUA Harness 护栏层}\\{\scriptsize 13 类类型化工具 · QuickJS\\WASM 沙盒 · 语义约束核对}};
     \node[box=plancol,text width=3.4cm,right=9mm of harness] (plan) {\textbf{规划与副本预演}\\{\scriptsize 3D RRT* · 五次贝塞尔\\120 Hz 无副作用数字预演}};
 
@@ -200,9 +200,9 @@
   \label{fig:arch}
 \end{figure}
 
-系统在工程实现上具备四项关键安全与解耦机制：
+系统在工程实现上具备四项关键接入、安全与解耦机制：
 \begin{enumerate}
-  \item \textbf{跨进程凭据隔离}：API 密钥存储在当前 Windows 用户的通用凭据 \texttt{RUA.DeepSeek} 中，全部 HTTPS 请求与凭据读取由 Rust 后端（\texttt{src-tauri/src/deepseek.rs}）完成，密钥不进入前端上下文，内存使用 \texttt{zeroize} 安全擦除。
+  \item \textbf{DeepSeek API 原生接入与凭据隔离}：软件在线模式直接连接 DeepSeek 官方 API（\texttt{https://api.deepseek.com}），调用 \texttt{deepseek-flash} 模型执行多轮函数调用（Tool Calling）：启动前通过 \texttt{GET /models} 校验连通性与模型权限，任务中向 \texttt{POST /chat/completions} 提交中文指令、三维场景快照与上轮实测反馈（每项任务默认限额 4 次，可调至 8 次；默认仅传结构化数据，需读字时按需附 768$\times$432 图像）。API 密钥（\texttt{sk-...}）存于 Windows 凭据管理器 \texttt{RUA.DeepSeek}，由 Rust 后端（\texttt{src-tauri/src/deepseek.rs}）通过 Win32 \texttt{CredReadW} 读取并以 \texttt{ureq} TLS 直连（禁用重定向、6\,s 连接超时、60\,s 生成超时、64\,KiB 响应上限），用后立即 \texttt{zeroize} 擦除内存，绝不暴露给前端。
   \item \textbf{双模式工具与 QuickJS WASM 沙盒}：模型既可直接调用 13 类类型化工具（\texttt{observe}、\texttt{search\_objects}、\texttt{check\_route}、\texttt{fly\_path}、\texttt{inspect\_object}、\texttt{fly\_count}、\texttt{run\_plan} 及 \texttt{attach\_arm}、\texttt{find\_cargo}、\texttt{load\_cargo}、\texttt{unload\_cargo}、\texttt{detach\_arm} 等），也可通过 \texttt{run\_program} 提交同步 JavaScript 程序，在独立 Web Worker 内的 QuickJS WebAssembly 虚拟机（内存上限 32\,MiB、计算时限 0.9\,s、Worker 超时 4\,s）中基于只读场景快照编译结构化动作序列，彻底隔离文件系统与网络访问。
   \item \textbf{语义约束提取与起飞前预演}：对于可识别的自然语言约束（如最近 $k$ 辆叉车、全程限速、观测方向、货物配对与先后顺序、交付后库存复查分支），前端即时展示已识别条件，调度器先在状态副本上以 120\,Hz 完整跑通本批动作，任何碰撞、限速越界或约束缺失都在起飞前拦截，并向模型返回精准诊断以触发自动修正（最多 2 次）。
   \item \textbf{可交互三维前端与实时指引}：图~\ref{fig:ui} 展示了在线自然语言任务对话框、离线沙盒与仅预演模式、自主绕飞时的三维流动航向指引以及近距避障时的 \texttt{Avoid} 安全告警界面。

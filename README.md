@@ -2,7 +2,7 @@
 
 [开发日志 (PDF)](docs/基于Robot-Use%20Agent的无人机模拟软件开发日志.pdf) · [Release 下载](https://github.com/ZHT1235456/RUA/releases) · [仿真演示](public/rua-opening.mp4) · [使用手册](docs/guide.md) · [工具接口](docs/tools.md) · [开发与验证](docs/development.md)
 
-本项目在 $1\,\text{km} \times 1\,\text{km}$ 三维工业园区仿真环境中，面向 **Robot-Use Agent（RUA）** 范式实现了四旋翼无人机（RUA Q4）自主巡检与机械臂搬运仿真系统。大语言模型不直接输出底层电机推力，而是作为高层决策核心，通过类型化工具接口与 QuickJS 隔离沙盒编排任务级指令；本地调度器完成语义约束核对、三维 RRT* 路径规划、五次贝塞尔轨迹平滑与 120 Hz 确定性预演，再由带在线质量与风扰估计的自适应控制器执行飞行与装卸作业，并将实际状态、库存变更与机载观测闭环回传给模型。
+本项目在 $1\,\text{km} \times 1\,\text{km}$ 三维工业园区仿真环境中，面向 **Robot-Use Agent（RUA）** 范式实现了四旋翼无人机（RUA Q4）自主巡检与机械臂搬运仿真系统。桌面端在线模式直接接入 **DeepSeek 官方 API**（`https://api.deepseek.com`，调用 `deepseek-flash` 模型与 Tool Calling 接口，由 Rust 后端直连并从 Windows 凭据管理器读取 `RUA.DeepSeek` 密钥），不直接输出底层电机推力，而是作为高层决策核心，通过类型化工具接口与 QuickJS 隔离沙盒编排任务级指令；本地调度器完成语义约束核对、三维 RRT* 路径规划、五次贝塞尔轨迹平滑与 120 Hz 确定性预演，再由带在线质量与风扰估计的自适应控制器执行飞行与装卸作业，并将实际状态、库存变更与机载观测闭环回传给模型。
 
 | 工业园区三维全景（121 分块程序化场景） | RUA Q4 四旋翼机体检查视图 |
 | :---: | :---: |
@@ -75,7 +75,7 @@
 
 ## 运行与复现
 
-Windows 桌面版（v0.11.0）可直接从 [GitHub Releases](https://github.com/ZHT1235456/RUA/releases) 下载 `RUA.exe` 运行，初始状态为待命。离线模式支持运行预设示例或自定义 JavaScript 程序；在线模式使用 DeepSeek 解析中文自然语言指令，需预先通过 Windows 凭据管理器[配置访问凭据](docs/guide.md#配置-deepseek)（`RUA.DeepSeek`），机载图像默认不上传。
+Windows 桌面版（v0.11.0）可直接从 [GitHub Releases](https://github.com/ZHT1235456/RUA/releases) 下载 `RUA.exe` 运行，初始状态为待命。离线模式支持运行预设示例或自定义 JavaScript 程序；在线模式直接连接 **DeepSeek API**（`https://api.deepseek.com/chat/completions`，模型 `deepseek-flash`）解析中文自然语言指令并执行多轮工具调用，需预先通过 Windows 凭据管理器[配置访问凭据](docs/guide.md#配置-deepseek)（`RUA.DeepSeek`），全部 HTTPS 请求由 Rust 后端加密发送且密钥用后内存擦除，机载图像默认不上传。
 
 源码环境使用 Node.js 24（桌面构建另需 Rust 与 WebView2）。在项目根目录安装依赖后，可离线复现全套单元测试与重放验证：
 
