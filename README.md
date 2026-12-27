@@ -1,6 +1,6 @@
-# 基于 Robot Use Agent 的无人机模拟
+# 基于 Robot-Use Agent 的无人机模拟
 
-[开发日志 (PDF)](docs/基于Robot%20Use%20Agent的无人机模拟软件开发日志.pdf) · [Release 下载](https://github.com/ZHT1235456/RUA/releases) · [仿真演示](public/rua-opening.mp4) · [使用手册](docs/guide.md) · [工具接口](docs/tools.md) · [开发与验证](docs/development.md)
+[开发日志 (PDF)](docs/基于Robot-Use%20Agent的无人机模拟软件开发日志.pdf) · [Release 下载](https://github.com/ZHT1235456/RUA/releases) · [仿真演示](public/rua-opening.mp4) · [使用手册](docs/guide.md) · [工具接口](docs/tools.md) · [开发与验证](docs/development.md)
 
 本项目在 $1\,\text{km} \times 1\,\text{km}$ 三维工业园区仿真环境中，面向 **Robot-Use Agent（RUA）** 范式实现了四旋翼无人机（RUA Q4）自主巡检与机械臂搬运仿真系统。大语言模型不直接输出底层电机推力，而是作为高层决策核心，通过类型化工具接口与 QuickJS 隔离沙盒编排任务级指令；本地调度器完成语义约束核对、三维 RRT* 路径规划、五次贝塞尔轨迹平滑与 120 Hz 确定性预演，再由带在线质量与风扰估计的自适应控制器执行飞行与装卸作业，并将实际状态、库存变更与机载观测闭环回传给模型。
 
@@ -16,7 +16,7 @@
 
 近年来，具身智能领域正在从“为每项任务从零训练端到端 VLA 策略”向 **Robot-Use Agent（RUA）** 范式演进——其思想源自 *Code as Policies*（Liang 等，arXiv:2209.07753），并在 2026 年的 *OpenRUA*（Chu 等，arXiv:2610.02459）、*Democratizing Robot-Use Agents / uni-robot-agent*（Yuan 等，arXiv:2611.01560）、*Toward Agentic Robotics*（Lai 等，arXiv:2611.34778）以及 *$\eta_0$*（Zhang 等，arXiv:2612.40976）等工作中系统化落地：让具备空间、几何与编程能力的通用大模型像操作软件一样，通过结构化的 **Harness（执行护栏与工具层）** 调用机器人原生接口，实现“感知—推理—预演—执行—复查”的闭环自主作业。
 
-本项目将上述范式工程化到四旋翼无人机与空中机械臂领域，详细论文背景、数学推导与彩色架构流程图见 [《基于Robot Use Agent的无人机模拟软件开发日志》](docs/基于Robot%20Use%20Agent的无人机模拟软件开发日志.pdf)。
+本项目将上述范式工程化到四旋翼无人机与空中机械臂领域，详细论文背景、数学推导与彩色架构流程图见 [《基于Robot-Use Agent的无人机模拟软件开发日志》](docs/基于Robot-Use%20Agent的无人机模拟软件开发日志.pdf)。
 
 ## 任务执行机制与交互界面
 
@@ -88,4 +88,4 @@ node --experimental-strip-types scripts/check-transport.mjs
 
 `npm.cmd run dev` 启动[浏览器离线预览](http://127.0.0.1:1420/)；桌面开发使用 `npm.cmd run desktop`（两者共用端口 1420，需分别启动）。完整环境要求与验证脚本见[开发与测试](docs/development.md)。
 
-**任务资料与实验报告**　[开发日志 (PDF)](docs/基于Robot%20Use%20Agent的无人机模拟软件开发日志.pdf) · [飞行指令](docs/motion/instructions.md) · [运输指令](docs/complex-cargo/instructions.md) · [轨迹回放](docs/motion/flights.html) · [连续搬运录像](docs/multi-cargo/three-boxes.mp4)
+**任务资料与实验报告**　[开发日志 (PDF)](docs/基于Robot-Use%20Agent的无人机模拟软件开发日志.pdf) · [飞行指令](docs/motion/instructions.md) · [运输指令](docs/complex-cargo/instructions.md) · [轨迹回放](docs/motion/flights.html) · [连续搬运录像](docs/multi-cargo/three-boxes.mp4)
