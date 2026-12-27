@@ -1,0 +1,198 @@
+[
+  {
+    "name": "DeepSeek local replay",
+    "ticks": 13112,
+    "simSeconds": 109.266667,
+    "collisions": 0,
+    "transfers": [
+      {
+        "id": "C01",
+        "to": "A"
+      },
+      {
+        "id": "C02",
+        "to": "B"
+      },
+      {
+        "id": "C03",
+        "to": "C"
+      }
+    ],
+    "pickups": 3,
+    "gripperMatches": 6,
+    "armsMounted": 1,
+    "armsDetached": 1,
+    "segments": [
+      {
+        "time": 109.266667,
+        "visits": 9,
+        "places": {
+          "C04": "D",
+          "C01": "A",
+          "C02": "B",
+          "C03": "C"
+        },
+        "arm": false
+      }
+    ],
+    "minMarginMetres": 0.169,
+    "peakTrackingErrorMm": 22.583252
+  },
+  {
+    "name": "one program, six trips",
+    "ticks": 21837,
+    "simSeconds": 181.975,
+    "collisions": 0,
+    "transfers": [
+      {
+        "id": "C01",
+        "to": "A"
+      },
+      {
+        "id": "C02",
+        "to": "B"
+      },
+      {
+        "id": "C03",
+        "to": "C"
+      },
+      {
+        "id": "C01",
+        "to": "S1"
+      },
+      {
+        "id": "C02",
+        "to": "S2"
+      },
+      {
+        "id": "C03",
+        "to": "S3"
+      }
+    ],
+    "pickups": 6,
+    "gripperMatches": 12,
+    "armsMounted": 1,
+    "armsDetached": 1,
+    "segments": [
+      {
+        "time": 181.975,
+        "visits": 15,
+        "places": {
+          "C04": "D",
+          "C01": "S1",
+          "C02": "S2",
+          "C03": "S3"
+        },
+        "arm": false
+      }
+    ],
+    "minMarginMetres": 0.169,
+    "peakTrackingErrorMm": 22.583252
+  },
+  {
+    "name": "six commands, one mount",
+    "ticks": 21837,
+    "simSeconds": 181.975,
+    "collisions": 0,
+    "transfers": [
+      {
+        "id": "C01",
+        "to": "A"
+      },
+      {
+        "id": "C02",
+        "to": "B"
+      },
+      {
+        "id": "C03",
+        "to": "C"
+      },
+      {
+        "id": "C01",
+        "to": "S1"
+      },
+      {
+        "id": "C02",
+        "to": "S2"
+      },
+      {
+        "id": "C03",
+        "to": "S3"
+      }
+    ],
+    "pickups": 6,
+    "gripperMatches": 12,
+    "armsMounted": 1,
+    "armsDetached": 1,
+    "segments": [
+      {
+        "time": 31.575,
+        "visits": 3,
+        "places": {
+          "C02": "S2",
+          "C03": "S3",
+          "C04": "D",
+          "C01": "A"
+        },
+        "arm": true
+      },
+      {
+        "time": 26.308333,
+        "visits": 2,
+        "places": {
+          "C03": "S3",
+          "C04": "D",
+          "C01": "A",
+          "C02": "B"
+        },
+        "arm": true
+      },
+      {
+        "time": 31.958333,
+        "visits": 2,
+        "places": {
+          "C04": "D",
+          "C01": "A",
+          "C02": "B",
+          "C03": "C"
+        },
+        "arm": true
+      },
+      {
+        "time": 16.758333,
+        "visits": 2,
+        "places": {
+          "C04": "D",
+          "C02": "B",
+          "C03": "C",
+          "C01": "S1"
+        },
+        "arm": true
+      },
+      {
+        "time": 25.708333,
+        "visits": 2,
+        "places": {
+          "C04": "D",
+          "C03": "C",
+          "C01": "S1",
+          "C02": "S2"
+        },
+        "arm": true
+      },
+      {
+        "time": 49.666667,
+        "visits": 4,
+        "places": {
+          "C04": "D",
+          "C01": "S1",
+          "C02": "S2",
+          "C03": "S3"
+        },
+        "arm": false
+      }
+    ],
+    "minMarginMetres": 0.169,
+    "peakTrackingErrorMm": 22.583252
+  }
+]

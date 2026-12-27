@@ -1,0 +1,11 @@
+{
+  "attempts": 1,
+  "results": [
+    {
+      "id": "slow-return",
+      "error": "DeepSeek 返回的工具或参数无效，未执行",
+      "calls": [],
+      "pass": false
+    }
+  ]
+}

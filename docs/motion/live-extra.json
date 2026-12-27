@@ -1,0 +1,917 @@
+{
+  "attempts": 13,
+  "results": [
+    {
+      "id": "track-vent",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "turns": 2.001,
+        "ok": true
+      },
+      "locked": 3760,
+      "trackingTicks": 3760,
+      "seconds": 65.25,
+      "distance": 140.238,
+      "maxSpeed": 3,
+      "maxHeight": 24,
+      "minClearance": 3.1,
+      "samples": 7830,
+      "visits": [
+        {
+          "p": [
+            15.3,
+            24,
+            7
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            15.3,
+            24,
+            7
+          ],
+          "hold": 1,
+          "id": 19
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ],
+      "instruction": "以离起点最近的通风口为中心，离地 24 米，半径 7 米，逆时针绕飞 2 圈，全程锁定通风口，然后返航。全程限速 3 米/秒。",
+      "calls": [
+        {
+          "name": "search_objects",
+          "args": {
+            "kind": "vent",
+            "near": [
+              0,
+              4,
+              0
+            ],
+            "radius": 1600
+          }
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "orbit",
+                "center": [
+                  15.3,
+                  24,
+                  0
+                ],
+                "radius": 7,
+                "id": 19,
+                "clockwise": false,
+                "turns": 2,
+                "speed": 3,
+                "seconds": 1
+              },
+              {
+                "op": "home",
+                "speed": 3,
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "逆时针绕飞 2 圈 · 半径 7 m · 锁定 #19 · 进入航线",
+            "逆时针绕飞 2 圈 · 半径 7 m · 锁定 #19",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "survey-north",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "edges": 9,
+        "ok": true,
+        "deviation": 0
+      },
+      "seconds": 69.075,
+      "distance": 224.027,
+      "maxSpeed": 6.8,
+      "maxHeight": 25,
+      "minClearance": 3.1,
+      "samples": 8289,
+      "visits": [
+        {
+          "p": [
+            -11,
+            25,
+            2
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            11,
+            25,
+            30
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 0.25
+        }
+      ],
+      "instruction": "以 [0,25,16] 为中心，东西宽 22 米、南北长 28 米，沿南北方向进行蛇形覆盖，行距不超过 6 米，完成后返航。",
+      "calls": [
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "survey",
+                "center": [
+                  0,
+                  25,
+                  16
+                ],
+                "width": 22,
+                "depth": 28,
+                "spacing": 5.5,
+                "axis": "north-south",
+                "speed": 6.8,
+                "seconds": 0.25
+              },
+              {
+                "op": "home",
+                "seconds": 0.25
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "南北向蛇形覆盖 · 5 条测线 · 进入航线",
+            "南北向蛇形覆盖 · 5 条测线",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "split-speed",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "legSpeeds": [
+        4,
+        1.5
+      ],
+      "seconds": 42.8,
+      "distance": 44,
+      "maxSpeed": 4,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 5136,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            22
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        }
+      ],
+      "instruction": "去程限速 4 米/秒，向北飞 22 米，悬停 3 秒。回程限速 1.5 米/秒，返回起点，悬停 2 秒。",
+      "calls": [
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  4,
+                  22
+                ],
+                "speed": 4,
+                "seconds": 3
+              },
+              {
+                "op": "home",
+                "speed": 1.5,
+                "seconds": 2
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "坐标飞行",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shuttle",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 51.7,
+      "distance": 144,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 6204,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        }
+      ],
+      "instruction": "在起点和 [0,4,24] 之间往返 3 趟，每次到达两端都悬停 2 秒，最后停在起点。",
+      "calls": [
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  4,
+                  24
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  4,
+                  0
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  4,
+                  24
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  4,
+                  0
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  4,
+                  24
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  4,
+                  0
+                ],
+                "seconds": 2
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "坐标飞行",
+            "坐标飞行",
+            "坐标飞行",
+            "坐标飞行",
+            "坐标飞行",
+            "坐标飞行"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visible-climb",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "truck",
+          "block",
+          "shelf",
+          "wall"
+        ],
+        "truncated": false
+      },
+      "seconds": 17.075,
+      "distance": 33.838,
+      "maxSpeed": 6.67,
+      "maxHeight": 8,
+      "minClearance": 1.4236,
+      "samples": 2049,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            6.575,
+            8,
+            12.5
+          ],
+          "hold": 0.5
+        },
+        {
+          "p": [
+            6.575,
+            8,
+            12.5
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ],
+      "instruction": "先从西侧检查最近的一辆叉车，停稳 2 秒后观察。如果视野中有货车，就上升 5 米悬停 3 秒后返航，否则直接返航。",
+      "calls": [
+        {
+          "name": "inspect_object",
+          "args": {
+            "id": 99,
+            "side": "west",
+            "hold_s": 2,
+            "more": true
+          }
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "flyTo",
+                "point": [
+                  6.575,
+                  8,
+                  12.5
+                ],
+                "seconds": 0.5
+              },
+              {
+                "op": "hover",
+                "seconds": 3
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          },
+          "finding": "西侧观测叉车时，视野中检测到货车(id93)，故上升5米悬停3秒后返航。"
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "叉车 #99"
+          ]
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "坐标飞行",
+            "原地悬停",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rectangle-stop",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 37.083,
+      "distance": 88,
+      "maxSpeed": 6.8,
+      "maxHeight": 20,
+      "minClearance": 3.1,
+      "samples": 4450,
+      "visits": [
+        {
+          "p": [
+            0,
+            20,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            20,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            20,
+            16
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            20,
+            16
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            20,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        }
+      ],
+      "instruction": "升至 20 米，向东飞 12 米，向北飞 16 米，向西飞 12 米，向南飞 16 米，每个拐点和终点各悬停 2 秒，然后返航。",
+      "calls": [
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  20,
+                  0
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  12,
+                  20,
+                  0
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  12,
+                  20,
+                  16
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  20,
+                  16
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  20,
+                  0
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "home",
+                "seconds": 2
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "坐标飞行",
+            "坐标飞行",
+            "坐标飞行",
+            "坐标飞行",
+            "坐标飞行",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 30.208,
+      "distance": 84.706,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 0.3389,
+      "samples": 3625,
+      "visits": [
+        {
+          "p": [
+            24,
+            4,
+            24
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            5,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ],
+      "instruction": "绕开障碍飞到仓库内部 [24,4,24]，停留 3 秒，再飞到外侧 [5,4,24] 停留 2 秒，最后返航。",
+      "calls": [
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "flyTo",
+                "point": [
+                  24,
+                  4,
+                  24
+                ],
+                "seconds": 3
+              },
+              {
+                "op": "flyTo",
+                "point": [
+                  5,
+                  4,
+                  24
+                ],
+                "seconds": 2
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "坐标飞行",
+            "坐标飞行",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspect-exit",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 22.367,
+      "distance": 55.403,
+      "maxSpeed": 6.8,
+      "maxHeight": 20,
+      "minClearance": 0.7101,
+      "samples": 2684,
+      "visits": [
+        {
+          "p": [
+            15.3,
+            16.36,
+            0
+          ],
+          "hold": 2,
+          "id": 19
+        },
+        {
+          "p": [
+            0,
+            20,
+            8
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ],
+      "instruction": "先从上方检查离起点最近的通风口，停留 2 秒，然后飞到 [0,20,8] 停留 3 秒，最后返回起点。",
+      "calls": [
+        {
+          "name": "inspect_object",
+          "args": {
+            "id": 19,
+            "side": "above",
+            "hold_s": 2,
+            "more": true
+          }
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "flyTo",
+                "point": [
+                  0,
+                  20,
+                  8
+                ],
+                "seconds": 3
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          },
+          "finding": "已在通风口19正上方停留2秒，取景中该通风口居中可见。"
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "通风口 #19"
+          ]
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "坐标飞行",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revisit",
+      "pass": false,
+      "complete": false,
+      "safe": true,
+      "issues": [
+        "未完成",
+        "镜头方向、对象或时长",
+        "停靠点、顺序或时长",
+        "终点"
+      ],
+      "error": "No remaining test calls",
+      "seconds": 13.992,
+      "distance": 35.736,
+      "maxSpeed": 6.8,
+      "maxHeight": 5.3,
+      "minClearance": 1.35,
+      "samples": 1679,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0.25,
+            5.3,
+            33
+          ],
+          "hold": 2,
+          "id": 137
+        }
+      ],
+      "instruction": "从西侧检查离起点最近的叉车 2 秒，再从下方检查最近的连廊 2 秒，最后回到第一辆叉车西侧复查 2 秒后返航。",
+      "calls": [
+        {
+          "name": "inspect_object",
+          "args": {
+            "id": 99,
+            "side": "west",
+            "hold_s": 2,
+            "more": true
+          }
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "inspect",
+                "id": 137,
+                "seconds": 2,
+                "side": "below"
+              }
+            ],
+            "more": true
+          },
+          "finding": "已从西侧检查并停稳2秒，inspected_ids=[99]，叉车位于视野中心。"
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "叉车 #99"
+          ]
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "连廊 #137"
+          ]
+        }
+      ]
+    }
+  ]
+}

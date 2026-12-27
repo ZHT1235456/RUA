@@ -1,0 +1,31 @@
+{
+  "name": "rua",
+  "private": true,
+  "version": "0.11.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "evaluate": "node --experimental-strip-types scripts/evaluate.mjs",
+    "train": "node --experimental-strip-types scripts/train.mjs",
+    "patrol": "node --experimental-strip-types scripts/patrol.mjs",
+    "compare": "node --experimental-strip-types scripts/compare.mjs",
+    "tauri": "tauri",
+    "desktop": "tauri dev",
+    "desktop:build": "tauri build --no-bundle"
+  },
+  "dependencies": {
+    "@jitl/quickjs-singlefile-mjs-release-sync": "0.32.0",
+    "@tauri-apps/api": "2.13.0",
+    "quickjs-emscripten-core": "0.32.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.3"
+  }
+}

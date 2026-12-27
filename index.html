@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/rua.svg" type="image/svg+xml" />
+    <title>基于Robot Use Agent的无人机模拟</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/pause.css" />
+  </head>
+  <body>
+    <canvas id="viewport" aria-label="工业园区三维飞行场景"></canvas>
+    <div id="hud" hidden>
+      <img id="flight-brand" src="/rua-wordmark.svg" alt="RUA" width="60" height="14"/>
+      <div id="progress" hidden>
+        <span id="stage" hidden></span>
+        <ol id="stops" aria-label="航点顺序"></ol>
+        <span id="elapsed"></span>
+      </div>
+      <svg viewBox="0 0 52 52" id="heading" aria-hidden="true" hidden><circle cx="26" cy="26" r="17"/><path d="m26 0 6 8H20Z"/></svg>
+      <div id="target" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M20 4 36 20 20 36 4 20Z"/><circle cx="20" cy="20" r="3"/></svg>
+        <span id="flag"></span>
+      </div>
+      <div id="flight-data">
+        <div id="rig-hud" hidden>
+          <b id="rig-mode"></b>
+          <span id="rig-readout"></span>
+        </div>
+        <div id="telemetry">
+          <small>高度</small><span id="altitude">4.0 m</span>
+          <small>速度</small><span id="speed">0.0 m/s</span>
+        </div>
+      </div>
+      <div id="flight-actions" class="frost" role="group" aria-label="飞行任务">
+        <button id="live-call" aria-haspopup="dialog" aria-controls="menu" title="查看本次调用记录" hidden>
+          <span class="call-title">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h11M10 12h11M10 18h11M2 6l1.5 1.5L6.5 4M2 12l1.5 1.5 3-3.5"/><circle cx="4.5" cy="18" r="1.5"/></svg>
+            <span id="call-source"></span><i class="chevron" aria-hidden="true"></i>
+          </span>
+          <span class="call-action">
+            <span id="call-name"></span>
+            <span id="call-state" role="status"></span>
+          </span>
+          <span id="call-info" hidden></span>
+        </button>
+        <button id="task-button" aria-keyshortcuts="T" aria-haspopup="dialog" aria-controls="menu" title="打开任务对话 (T)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 18H5l-3 3V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8M7 9h10M7 13h6"/></svg>
+          任务对话 <kbd aria-hidden="true">T</kbd>
+        </button>
+      </div>
+      <div id="skill" role="status" hidden></div>
+      <pre id="stats" class="glass" hidden></pre>
+      <div id="success" role="status" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>
+        <span id="result"></span>
+      </div>
+    </div>
+    <button id="pause" aria-label="暂停与设置" aria-keyshortcuts="Escape Tab P" aria-haspopup="dialog" aria-controls="menu" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
+    </button>
+    <section id="inspection" hidden aria-label="机体检查">
+      <div class="product"><strong>RUA</strong><span>Q4</span></div>
+      <button id="back" class="glass" title="返回飞行 (Esc)">返回飞行　<kbd>Esc</kbd></button>
+      <div id="model-tools" class="glass">
+        <button data-view="0">概览</button>
+        <button data-view="1">机头</button>
+        <button data-view="2">机尾</button>
+        <button data-view="3">俯视</button>
+        <button id="rotors" title="启动或停止旋翼 (空格)">启动旋翼</button>
+      </div>
+      <div class="model-hint">拖动旋转　·　右键平移　·　滚轮缩放　·　双击复位</div>
+    </section>
+    <div id="toast" role="status" class="glass" hidden></div>
+    <dialog id="menu" class="frost" aria-label="暂停菜单">
+      <section id="overview">
+        <div id="overview-head" class="overview-head" tabindex="-1">
+          <canvas id="route-map" width="688" height="344" role="img" aria-label="园区俯视图与当前航线"></canvas>
+          <div id="run-state"></div>
+          <h1><span id="station-code"></span><span id="station-title"></span></h1>
+          <div class="measurements">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span id="run-time"></span>
+            <i></i>
+            <svg viewBox="0 0 24 24"><path d="M5 21V4c6-5 9 4 15-1v11c-6 5-9-4-15 1"/></svg><span id="run-count"></span>
+          </div>
+        </div>
+        <div class="menu-actions">
+          <button id="resume" class="primary" autofocus>
+            <svg viewBox="0 0 24 24"><path d="M6 4.8q0-2 2-1l12 7q2 1.2 0 2.4l-12 7q-2 1-2-1Z"/></svg>
+            <span id="resume-label">继续任务</span><kbd>Esc</kbd>
+          </button>
+          <button id="export">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>导出轨迹
+          </button>
+        </div>
+        <div class="menu-rows">
+          <div class="menu-item">
+            <svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4"/></svg>
+            <span>飞行视角</span>
+            <div class="segments" role="group" aria-label="飞行视角">
+              <button data-camera="0">跟随</button><button data-camera="1">第一视角</button><button data-camera="2">俯视</button>
+            </div>
+          </div>
+          <button class="menu-item" id="inspect-menu">
+            <svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg>
+            <span>查看机体</span><span class="detail">RUA Q4</span><kbd>I</kbd>
+          </button>
+          <button class="menu-item" id="open-agent">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 18H5l-3 3V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8M7 9h10M7 13h6"/></svg>
+            <span>任务对话</span><span id="agent-detail" class="detail">输入任务指令</span><kbd>T</kbd>
+          </button>
+          <button class="menu-item" id="open-experiment">
+            <svg viewBox="0 0 24 24"><path d="M3 7h4m6 0h8M3 17h8m6 0h4"/><circle cx="10" cy="7" r="3"/><circle cx="14" cy="17" r="3"/></svg>
+            <span>离线任务</span><span class="detail" id="run-policy"></span><i class="chevron"></i>
+          </button>
+          <button class="menu-item" id="open-display">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2.5"/><path d="M8 21h8m-4-3v3"/></svg>
+            <span>画面设置</span><span class="detail" id="run-quality"></span><i class="chevron"></i>
+          </button>
+        </div>
+        <footer>
+          <span id="export-status" role="status"></span>
+          <button id="exit"><svg viewBox="0 0 24 24"><path d="M12 2v9m-5-6a9 9 0 1 0 10 0"/></svg>退出程序</button>
+        </footer>
+      </section>
+      <section id="preferences" hidden>
+        <div class="subhead" tabindex="-1">
+          <button id="return-menu" aria-label="返回暂停菜单"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <h2 id="preferences-title"></h2>
+          <img class="task-brand" src="/rua-wordmark.svg" alt="RUA" width="69" height="16"/>
+          <div id="task-tabs" role="group" aria-label="任务对话">
+            <button id="tab-agent" aria-controls="agent">在线任务</button>
+            <button id="tab-experiment" aria-controls="layout">离线任务</button>
+            <button id="tab-history" aria-controls="agent-history">调用记录<span id="call-count" hidden></span></button>
+          </div>
+          <button id="close-task" aria-label="关闭任务对话，返回场景" title="返回场景 (Esc)" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <form id="agent" hidden>
+          <div class="editor">
+            <label class="sr-only" for="instruction">任务指令</label>
+            <textarea id="instruction" rows="3" required maxlength="500" spellcheck="false" autocomplete="off" placeholder="输入希望无人机执行的任务…" aria-describedby="goal-check agent-note">从西侧检查离起点最近的一辆叉车，停稳 1 秒后观察。如果视野里有货车，就返回起点，否则留在原处报告观测结果。</textarea>
+            <div class="examples" aria-label="任务示例">
+              <div class="pick-example"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="17.5" r="2.5"/><circle cx="19" cy="6.5" r="2.5"/><path d="M7.5 17.5H15a3 3 0 0 0 0-6H9a2.5 2.5 0 0 1 0-5h7.5"/></svg><select id="motion-example" aria-label="选择飞行指令示例"></select></div>
+              <button type="button" id="delivery-example" class="example">货架 → 货车</button>
+              <button type="button" id="return-example" class="example">货车 → 货架</button>
+              <span class="length" id="instruction-length" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="goal-line">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg>
+            <span id="goal-check"></span>
+            <span id="agent-replace" hidden>将替换当前轨迹</span>
+          </div>
+          <div id="agent-status" role="status"></div>
+          <div class="agent-footer">
+            <details id="agent-options">
+              <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>执行设置<i class="chevron"></i></summary>
+              <div class="option-content">
+                <div id="checks">
+                  <label title="启用后，每次新观测会附带一张无人机视角的图片"><input id="send-camera" type="checkbox" role="switch" autocomplete="off"/> 附机载画面</label>
+                  <label><input id="repair" type="checkbox" role="switch" checked/> 自动修正</label>
+                  <label>请求上限<select id="request-limit" autocomplete="off"><option value="4">4 次</option><option value="8">8 次</option></select></label>
+                </div>
+                <div class="scene-note"><span id="sites"></span><button type="button" id="check-agent">检查连接</button></div>
+                <p id="send-note">任务指令、园区概况、飞行状态、观测和执行结果会发送至 DeepSeek。自动修正最多 2 次，计入请求上限。</p>
+              </div>
+            </details>
+            <div id="agent-note">按用量计费 · <span id="request-note"></span> · <span id="camera-note"></span></div>
+            <div class="apply">
+              <button type="submit" class="primary" id="start-agent">开始任务<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+            </div>
+          </div>
+        </form>
+        <section id="agent-history" aria-label="本次调用记录" hidden>
+          <div class="agent-label"><span id="log-title"></span><span id="agent-count"></span></div>
+          <div id="log-empty"><svg aria-hidden="true" viewBox="0 0 44 44"><path d="M10 12v-2a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4v-2M7 14h6m-6 8h6m-6 8h6M19 16h9m-9 6h9m-9 6h6"/></svg><b>暂无调用记录</b><span>开始任务后，可在这里查看调用参数和执行结果。</span></div>
+          <ol id="agent-log"></ol>
+          <div id="log-status" role="status"></div>
+        </section>
+        <form id="layout">
+          <div class="editor">
+            <p id="local-description">检查离起点最近的两辆叉车，每辆停留 2 秒，然后返回起点。</p>
+            <label class="sr-only" for="local-program">编辑离线程序</label>
+            <textarea id="local-program" rows="5" required maxlength="12000" hidden spellcheck="false" autocomplete="off">inspectNearest("forklift", 2, 2)
+home()</textarea>
+            <div class="examples" aria-label="离线任务示例">
+              <div class="pick-example"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="17.5" r="2.5"/><circle cx="19" cy="6.5" r="2.5"/><path d="M7.5 17.5H15a3 3 0 0 0 0-6H9a2.5 2.5 0 0 1 0-5h7.5"/></svg><select id="local-motion-example" aria-label="选择离线飞行示例"></select></div>
+              <button type="button" id="cargo-example" class="example">货架 → 货车</button>
+              <button type="button" id="restock-example" class="example">货车 → 货架</button>
+              <button type="button" class="example" id="edit-local" aria-controls="local-program" aria-expanded="false">自定义</button>
+            </div>
+          </div>
+          <div class="environment">
+          <div class="setting"><label for="seed">园区编号</label><div class="seed">
+            <input id="seed" type="number" min="0" max="4294967295" required />
+            <button type="button" id="shuffle" aria-label="随机选择园区" title="随机选择园区">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h.1M12 12h.1M16 16h.1" stroke-width="3"/></svg>
+            </button>
+          </div></div>
+          <label class="setting">堆场密度<select id="density"><option value="0">低</option><option value="1">标准</option><option value="2">高</option></select></label>
+          </div>
+          <div class="apply">
+            <span id="offline-note" role="status">本地执行，无需联网</span>
+            <button type="button" id="preview">仅预演</button>
+            <button type="submit" class="primary">开始任务<svg viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+          </div>
+        </form>
+        <div id="display" hidden>
+          <label class="setting">画质<select id="quality"><option value="auto">自适应</option><option value="high">精细</option><option value="eco">流畅</option></select></label>
+          <label class="setting"><span>边界与航线 <kbd>G</kbd></span><input id="bounds" type="checkbox" role="switch"/></label>
+          <label class="setting"><span>飞行界面 <kbd>H</kbd></span><input id="show-hud" type="checkbox" role="switch" checked/></label>
+          <label class="setting"><span>全屏显示 <kbd>F11</kbd></span><input id="fullscreen" type="checkbox" role="switch"/></label>
+          <div class="shortcuts"><span><kbd>C</kbd> 切换视角</span><span>拖动环视</span><span>滚轮缩放</span></div>
+          <div id="display-error" role="alert" hidden>无法切换全屏，请检查窗口权限</div>
+        </div>
+      </section>
+    </dialog>
+    <div id="loading" aria-label="基于Robot Use Agent的无人机模拟">
+      <video id="opening" muted playsinline disablepictureinpicture aria-hidden="true"></video>
+      <div id="load-status">
+        <img src="/rua-wordmark.svg" alt="RUA" width="234" height="54"/>
+        <div id="load-text" role="status">正在初始化飞行环境…</div>
+        <button id="reload" hidden>重试</button>
+      </div>
+      <button id="skip-opening" aria-keyshortcuts="Escape Space Enter" title="跳过开场动画 (Esc)" hidden>
+        跳过
+        <svg viewBox="0 0 36 36" aria-hidden="true">
+          <circle cx="18" cy="18" r="16"/>
+          <circle id="opening-progress" cx="18" cy="18" r="16" pathLength="1"/>
+          <path d="m13 13 7 5-7 5zM23 13v10"/>
+        </svg>
+      </button>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,172 @@
+{
+  "trials": [
+    {
+      "mode": "retained",
+      "index": 1,
+      "cargo": "C01",
+      "slot": "A",
+      "attached": true,
+      "places": {
+        "C02": "S2",
+        "C03": "S3",
+        "C04": "D",
+        "C01": "A"
+      },
+      "t": 31.575
+    },
+    {
+      "mode": "retained",
+      "index": 2,
+      "cargo": "C02",
+      "slot": "B",
+      "attached": true,
+      "places": {
+        "C03": "S3",
+        "C04": "D",
+        "C01": "A",
+        "C02": "B"
+      },
+      "t": 26.30833
+    },
+    {
+      "mode": "retained",
+      "index": 3,
+      "cargo": "C03",
+      "slot": "C",
+      "attached": true,
+      "places": {
+        "C04": "D",
+        "C01": "A",
+        "C02": "B",
+        "C03": "C"
+      },
+      "t": 31.95833
+    },
+    {
+      "mode": "retained",
+      "index": 4,
+      "cargo": "C01",
+      "slot": "S1",
+      "attached": true,
+      "places": {
+        "C04": "D",
+        "C02": "B",
+        "C03": "C",
+        "C01": "S1"
+      },
+      "t": 16.75833
+    },
+    {
+      "mode": "retained",
+      "index": 5,
+      "cargo": "C02",
+      "slot": "S2",
+      "attached": true,
+      "places": {
+        "C04": "D",
+        "C03": "C",
+        "C01": "S1",
+        "C02": "S2"
+      },
+      "t": 25.70833
+    },
+    {
+      "mode": "retained",
+      "index": 6,
+      "cargo": "C03",
+      "slot": "S3",
+      "attached": false,
+      "places": {
+        "C04": "D",
+        "C01": "S1",
+        "C02": "S2",
+        "C03": "S3"
+      },
+      "t": 49.66667
+    },
+    {
+      "mode": "presets",
+      "index": 1,
+      "cargo": "C03",
+      "slot": "A",
+      "attached": false,
+      "places": {
+        "C01": "S1",
+        "C02": "S2",
+        "C04": "D",
+        "C03": "A"
+      },
+      "t": 56.61667
+    },
+    {
+      "mode": "presets",
+      "index": 2,
+      "cargo": "C02",
+      "slot": "B",
+      "attached": false,
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C03": "A",
+        "C02": "B"
+      },
+      "t": 52.93333
+    },
+    {
+      "mode": "presets",
+      "index": 3,
+      "cargo": "C01",
+      "slot": "C",
+      "attached": false,
+      "places": {
+        "C04": "D",
+        "C03": "A",
+        "C02": "B",
+        "C01": "C"
+      },
+      "t": 51.91667
+    },
+    {
+      "mode": "presets",
+      "index": 4,
+      "cargo": "C03",
+      "slot": "S1",
+      "attached": false,
+      "places": {
+        "C04": "D",
+        "C02": "B",
+        "C01": "C",
+        "C03": "S1"
+      },
+      "t": 50.16667
+    },
+    {
+      "mode": "presets",
+      "index": 5,
+      "cargo": "C02",
+      "slot": "S2",
+      "attached": false,
+      "places": {
+        "C04": "D",
+        "C01": "C",
+        "C03": "S1",
+        "C02": "S2"
+      },
+      "t": 52.93333
+    },
+    {
+      "mode": "presets",
+      "index": 6,
+      "cargo": "C04",
+      "slot": "S3",
+      "attached": false,
+      "places": {
+        "C01": "C",
+        "C03": "S1",
+        "C02": "S2",
+        "C04": "S3"
+      },
+      "t": 59.03333
+    }
+  ]
+}

@@ -1,0 +1,1152 @@
+[
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-0",
+    "instruction": "以 [3, 24, 11] 为中心，半径 1 米，顺时针绕飞 1 圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 191.217,
+    "pattern": {
+      "turns": 1.002,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-1",
+    "instruction": "以 [-9, 23, 18] 为中心，半径 5.5 米，逆时针绕飞 2 圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 85.725,
+    "pattern": {
+      "turns": 2.001,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-2",
+    "instruction": "以 [0, 25, 16] 为中心，半径 10.5 米，顺时针绕飞 3 圈，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 84.042,
+    "pattern": {
+      "turns": 3,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-3",
+    "instruction": "以 [-5, 25, 1] 为中心，半径 8.5 米，逆时针绕飞 4 圈，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 55.483,
+    "pattern": {
+      "turns": 4,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-4",
+    "instruction": "以 [4, 25, 9] 为中心，半径 9.5 米，顺时针绕飞 1 圈，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 114.45,
+    "pattern": {
+      "turns": 1,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-5",
+    "instruction": "以 [3, 29, 13] 为中心，半径 8.5 米，逆时针绕飞 2 圈，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 68.683,
+    "pattern": {
+      "turns": 2,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-6",
+    "instruction": "以 [-3, 22, -4] 为中心，东西宽 11.5 米，南北长 7.5 米，按东西向蛇形覆盖，行距不超过 3.25 米，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 38.467,
+    "pattern": {
+      "edges": 7,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-7",
+    "instruction": "以 [2, 29, -4] 为中心，东西宽 5.5 米，南北长 12.5 米，按南北向蛇形覆盖，行距不超过 2.25 米，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 38.617,
+    "pattern": {
+      "edges": 7,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-8",
+    "instruction": "以 [10, 26, -2] 为中心，东西宽 10.5 米，南北长 6.5 米，沿矩形边界顺时针飞一圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 302.325,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-9",
+    "instruction": "以 [4, 23, 18] 为中心，东西宽 5.5 米，南北长 12.5 米，沿矩形边界逆时针飞一圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 68.783,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-10",
+    "instruction": "以 [-4, 24, 2] 为中心，东西宽 11.5 米，南北长 10.5 米，按东西向蛇形覆盖，行距不超过 4.25 米，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 52.117,
+    "pattern": {
+      "edges": 7,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-11",
+    "instruction": "以 [-10, 28, 23] 为中心，东西宽 8.5 米，南北长 13.5 米，按南北向蛇形覆盖，行距不超过 2.25 米，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 47.108,
+    "pattern": {
+      "edges": 9,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-12",
+    "instruction": "垂直升到 34 米，悬停 1 秒，向东平移 3.5 米停留 2 秒，向北飞 12.25 米悬停 1.5 秒，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 103.4,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-13",
+    "instruction": "垂直升到 26 米，悬停 1 秒，向西平移 9.5 米停留 2 秒，向北飞 10.25 米悬停 1.5 秒，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 41.808,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-14",
+    "instruction": "垂直升到 32 米，悬停 1 秒，向东平移 7.5 米停留 2 秒，向北飞 3.25 米悬停 1.5 秒，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 30.783,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 17,
+    "density": 0,
+    "id": "17-15",
+    "instruction": "垂直升到 28 米，悬停 1 秒，向西平移 3.5 米停留 2 秒，向北飞 16.25 米悬停 1.5 秒，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 29.192,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-0",
+    "instruction": "以 [4, 25, 12] 为中心，半径 1 米，顺时针绕飞 1 圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 202.483,
+    "pattern": {
+      "turns": 1.003,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-1",
+    "instruction": "以 [1, 30, 6] 为中心，半径 4.5 米，逆时针绕飞 2 圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 74.167,
+    "pattern": {
+      "turns": 2,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-2",
+    "instruction": "以 [-4, 23, 23] 为中心，半径 7.5 米，顺时针绕飞 3 圈，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 72.075,
+    "pattern": {
+      "turns": 3,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-3",
+    "instruction": "以 [7, 28, 9] 为中心，半径 2.5 米，逆时针绕飞 4 圈，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 38.892,
+    "pattern": {
+      "turns": 4.001,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-4",
+    "instruction": "以 [6, 31, 12] 为中心，半径 6.5 米，顺时针绕飞 1 圈，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 113.608,
+    "pattern": {
+      "turns": 1,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-5",
+    "instruction": "以 [-2, 24, 10] 为中心，半径 11.5 米，逆时针绕飞 2 圈，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 75.608,
+    "pattern": {
+      "turns": 2,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-6",
+    "instruction": "以 [-11, 24, 12] 为中心，东西宽 4.5 米，南北长 12.5 米，按东西向蛇形覆盖，行距不超过 5.25 米，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 36.8,
+    "pattern": {
+      "edges": 7,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-7",
+    "instruction": "以 [4, 34, -2] 为中心，东西宽 12.5 米，南北长 6.5 米，按南北向蛇形覆盖，行距不超过 2.25 米，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 49.492,
+    "pattern": {
+      "edges": 13,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-8",
+    "instruction": "以 [10, 22, 8] 为中心，东西宽 11.5 米，南北长 8.5 米，沿矩形边界顺时针飞一圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 293.025,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-9",
+    "instruction": "以 [8, 26, -1] 为中心，东西宽 9.5 米，南北长 14.5 米，沿矩形边界逆时针飞一圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 81.008,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-10",
+    "instruction": "以 [4, 27, 21] 为中心，东西宽 8.5 米，南北长 4.5 米，按东西向蛇形覆盖，行距不超过 3.25 米，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 47.208,
+    "pattern": {
+      "edges": 5,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-11",
+    "instruction": "以 [10, 27, 3] 为中心，东西宽 6.5 米，南北长 9.5 米，按南北向蛇形覆盖，行距不超过 4.25 米，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 29.583,
+    "pattern": {
+      "edges": 5,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-12",
+    "instruction": "垂直升到 23 米，悬停 1 秒，向东平移 4.5 米停留 2 秒，向北飞 12.25 米悬停 1.5 秒，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 78.975,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-13",
+    "instruction": "垂直升到 24 米，悬停 1 秒，向西平移 12.5 米停留 2 秒，向北飞 15.25 米悬停 1.5 秒，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 46.108,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-14",
+    "instruction": "垂直升到 31 米，悬停 1 秒，向东平移 6.5 米停留 2 秒，向北飞 7.25 米悬停 1.5 秒，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 31.025,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 83,
+    "density": 1,
+    "id": "83-15",
+    "instruction": "垂直升到 33 米，悬停 1 秒，向西平移 9.5 米停留 2 秒，向北飞 5.25 米悬停 1.5 秒，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 30.017,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-0",
+    "instruction": "以 [-11, 28, 7] 为中心，半径 1 米，顺时针绕飞 1 圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 221.733,
+    "pattern": {
+      "turns": 1.006,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-1",
+    "instruction": "以 [-9, 34, 7] 为中心，半径 3.5 米，逆时针绕飞 2 圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 76.867,
+    "pattern": {
+      "turns": 2.001,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-2",
+    "instruction": "以 [-6, 31, 0] 为中心，半径 10.5 米，顺时针绕飞 3 圈，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 80.092,
+    "pattern": {
+      "turns": 3,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-3",
+    "instruction": "以 [0, 26, 17] 为中心，半径 4.5 米，逆时针绕飞 4 圈，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 48.267,
+    "pattern": {
+      "turns": 4,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-4",
+    "instruction": "以 [-10, 28, 17] 为中心，半径 3.5 米，顺时针绕飞 1 圈，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 99.842,
+    "pattern": {
+      "turns": 1.002,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-5",
+    "instruction": "以 [-5, 31, 12] 为中心，半径 4.5 米，逆时针绕飞 2 圈，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 53.15,
+    "pattern": {
+      "turns": 2.001,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-6",
+    "instruction": "以 [5, 22, 0] 为中心，东西宽 11.5 米，南北长 8.5 米，按东西向蛇形覆盖，行距不超过 4.25 米，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 33.05,
+    "pattern": {
+      "edges": 5,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-7",
+    "instruction": "以 [4, 26, -1] 为中心，东西宽 12.5 米，南北长 8.5 米，按南北向蛇形覆盖，行距不超过 4.25 米，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 35.508,
+    "pattern": {
+      "edges": 7,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-8",
+    "instruction": "以 [-8, 34, 23] 为中心，东西宽 6.5 米，南北长 13.5 米，沿矩形边界顺时针飞一圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 420.925,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-9",
+    "instruction": "以 [-5, 24, 3] 为中心，东西宽 12.5 米，南北长 12.5 米，沿矩形边界逆时针飞一圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 81.783,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-10",
+    "instruction": "以 [6, 25, 14] 为中心，东西宽 7.5 米，南北长 4.5 米，按东西向蛇形覆盖，行距不超过 5.25 米，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 35.058,
+    "pattern": {
+      "edges": 3,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-11",
+    "instruction": "以 [6, 30, 1] 为中心，东西宽 10.5 米，南北长 14.5 米，按南北向蛇形覆盖，行距不超过 3.25 米，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 44.492,
+    "pattern": {
+      "edges": 9,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-12",
+    "instruction": "垂直升到 28 米，悬停 1 秒，向东平移 5.5 米停留 2 秒，向北飞 14.25 米悬停 1.5 秒，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 95.725,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-13",
+    "instruction": "垂直升到 23 米，悬停 1 秒，向西平移 3.5 米停留 2 秒，向北飞 8.25 米悬停 1.5 秒，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 33.35,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-14",
+    "instruction": "垂直升到 27 米，悬停 1 秒，向东平移 12.5 米停留 2 秒，向北飞 7.25 米悬停 1.5 秒，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 30.758,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 144,
+    "density": 2,
+    "id": "144-15",
+    "instruction": "垂直升到 33 米，悬停 1 秒，向西平移 5.5 米停留 2 秒，向北飞 9.25 米悬停 1.5 秒，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 30.017,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-0",
+    "instruction": "以 [1, 27, 12] 为中心，半径 1 米，顺时针绕飞 1 圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 213.133,
+    "pattern": {
+      "turns": 1.001,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-1",
+    "instruction": "以 [6, 28, 11] 为中心，半径 3.5 米，逆时针绕飞 2 圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 69.6,
+    "pattern": {
+      "turns": 2.001,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-2",
+    "instruction": "以 [-6, 25, 15] 为中心，半径 9.5 米，顺时针绕飞 3 圈，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 78.408,
+    "pattern": {
+      "turns": 3,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-3",
+    "instruction": "以 [-2, 27, -1] 为中心，半径 12.5 米，逆时针绕飞 4 圈，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 65.417,
+    "pattern": {
+      "turns": 4,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-4",
+    "instruction": "以 [-1, 22, 11] 为中心，半径 2.5 米，顺时针绕飞 1 圈，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 68.925,
+    "pattern": {
+      "turns": 1,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-5",
+    "instruction": "以 [-7, 27, 16] 为中心，半径 4.5 米，逆时针绕飞 2 圈，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 52.683,
+    "pattern": {
+      "turns": 2.001,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-6",
+    "instruction": "以 [8, 24, 6] 为中心，东西宽 4.5 米，南北长 6.5 米，按东西向蛇形覆盖，行距不超过 4.25 米，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 28.4,
+    "pattern": {
+      "edges": 5,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-7",
+    "instruction": "以 [-2, 28, -2] 为中心，东西宽 4.5 米，南北长 6.5 米，按南北向蛇形覆盖，行距不超过 4.25 米，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 28.258,
+    "pattern": {
+      "edges": 5,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-8",
+    "instruction": "以 [10, 26, 25] 为中心，东西宽 11.5 米，南北长 7.5 米，沿矩形边界顺时针飞一圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 375.592,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-9",
+    "instruction": "以 [5, 31, 0] 为中心，东西宽 8.5 米，南北长 5.5 米，沿矩形边界逆时针飞一圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 70.083,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-10",
+    "instruction": "以 [-4, 31, 20] 为中心，东西宽 4.5 米，南北长 8.5 米，按东西向蛇形覆盖，行距不超过 2.25 米，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 51.167,
+    "pattern": {
+      "edges": 9,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-11",
+    "instruction": "以 [-4, 31, 22] 为中心，东西宽 3.5 米，南北长 4.5 米，按南北向蛇形覆盖，行距不超过 3.25 米，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 30.583,
+    "pattern": {
+      "edges": 5,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-12",
+    "instruction": "垂直升到 28 米，悬停 1 秒，向东平移 9.5 米停留 2 秒，向北飞 13.25 米悬停 1.5 秒，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 100.183,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-13",
+    "instruction": "垂直升到 26 米，悬停 1 秒，向西平移 11.5 米停留 2 秒，向北飞 11.25 米悬停 1.5 秒，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 44.067,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-14",
+    "instruction": "垂直升到 26 米，悬停 1 秒，向东平移 8.5 米停留 2 秒，向北飞 16.25 米悬停 1.5 秒，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 32.508,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 713,
+    "density": 1,
+    "id": "713-15",
+    "instruction": "垂直升到 30 米，悬停 1 秒，向西平移 3.5 米停留 2 秒，向北飞 8.25 米悬停 1.5 秒，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 27.308,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-0",
+    "instruction": "以 [6, 24, 4] 为中心，半径 1 米，顺时针绕飞 1 圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 175.867,
+    "pattern": {
+      "turns": 1.004,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-1",
+    "instruction": "以 [-10, 23, 4] 为中心，半径 5.5 米，逆时针绕飞 2 圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 72.292,
+    "pattern": {
+      "turns": 2.001,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-2",
+    "instruction": "以 [6, 31, 25] 为中心，半径 4.5 米，顺时针绕飞 3 圈，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 62.092,
+    "pattern": {
+      "turns": 3.001,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-3",
+    "instruction": "以 [-6, 29, 12] 为中心，半径 10.5 米，逆时针绕飞 4 圈，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 65.883,
+    "pattern": {
+      "turns": 4,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-4",
+    "instruction": "以 [9, 33, -3] 为中心，半径 11.5 米，顺时针绕飞 1 圈，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 131.5,
+    "pattern": {
+      "turns": 1,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-5",
+    "instruction": "以 [1, 26, 16] 为中心，半径 7.5 米，逆时针绕飞 2 圈，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 64.133,
+    "pattern": {
+      "turns": 2,
+      "ok": true
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-6",
+    "instruction": "以 [4, 31, 12] 为中心，东西宽 10.5 米，南北长 7.5 米，按东西向蛇形覆盖，行距不超过 3.25 米，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 43.242,
+    "pattern": {
+      "edges": 7,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-7",
+    "instruction": "以 [2, 28, 25] 为中心，东西宽 5.5 米，南北长 5.5 米，按南北向蛇形覆盖，行距不超过 5.25 米，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 34.425,
+    "pattern": {
+      "edges": 5,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-8",
+    "instruction": "以 [-3, 28, 22] 为中心，东西宽 7.5 米，南北长 7.5 米，沿矩形边界顺时针飞一圈，最后返航。全程限速 0.5 米/秒。",
+    "ok": true,
+    "peak": 0.5,
+    "minClearance": 3.1,
+    "seconds": 345.708,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-9",
+    "instruction": "以 [1, 25, 18] 为中心，东西宽 8.5 米，南北长 10.5 米，沿矩形边界逆时针飞一圈，最后返航。全程限速 2.25 米/秒。",
+    "ok": true,
+    "peak": 2.25,
+    "minClearance": 3.1,
+    "seconds": 74.458,
+    "pattern": {
+      "edges": 4,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-10",
+    "instruction": "以 [9, 25, -2] 为中心，东西宽 6.5 米，南北长 8.5 米，按东西向蛇形覆盖，行距不超过 5.25 米，最后返航。全程限速 4 米/秒。",
+    "ok": true,
+    "peak": 4,
+    "minClearance": 3.1,
+    "seconds": 37.625,
+    "pattern": {
+      "edges": 5,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-11",
+    "instruction": "以 [9, 24, 6] 为中心，东西宽 3.5 米，南北长 6.5 米，按南北向蛇形覆盖，行距不超过 5.25 米，最后返航。全程限速 6.8 米/秒。",
+    "ok": true,
+    "peak": 6.8,
+    "minClearance": 3.1,
+    "seconds": 21.208,
+    "pattern": {
+      "edges": 3,
+      "ok": true,
+      "deviation": 0
+    },
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-12",
+    "instruction": "垂直升到 32 米，悬停 1 秒，向东平移 9.5 米停留 2 秒，向北飞 10.25 米悬停 1.5 秒，最后返航。全程限速 1.5 米/秒。",
+    "ok": true,
+    "peak": 1.5,
+    "minClearance": 3.1,
+    "seconds": 104.283,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-13",
+    "instruction": "垂直升到 26 米，悬停 1 秒，向西平移 10.5 米停留 2 秒，向北飞 9.25 米悬停 1.5 秒，最后返航。全程限速 3.5 米/秒。",
+    "ok": true,
+    "peak": 3.5,
+    "minClearance": 3.1,
+    "seconds": 41.817,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-14",
+    "instruction": "垂直升到 30 米，悬停 1 秒，向东平移 3.5 米停留 2 秒，向北飞 7.25 米悬停 1.5 秒，最后返航。全程限速 5.25 米/秒。",
+    "ok": true,
+    "peak": 5.25,
+    "minClearance": 3.1,
+    "seconds": 29.4,
+    "blockedShortcut": true
+  },
+  {
+    "seed": 3121,
+    "density": 2,
+    "id": "3121-15",
+    "instruction": "垂直升到 22 米，悬停 1 秒，向西平移 6.5 米停留 2 秒，向北飞 9.25 米悬停 1.5 秒，最后返航。全程限速 6 米/秒。",
+    "ok": true,
+    "peak": 6,
+    "minClearance": 3.1,
+    "seconds": 23.775,
+    "blockedShortcut": true
+  }
+]

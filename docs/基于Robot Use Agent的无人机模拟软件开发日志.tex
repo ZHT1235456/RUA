@@ -1,0 +1,454 @@
+\documentclass[10pt,a4paper]{ctexart}
+
+% ==================== 页面与版式 ====================
+\usepackage[a4paper,left=1.65cm,right=1.65cm,top=1.65cm,bottom=1.65cm,headheight=14pt]{geometry}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[nobottomtitles*]{titlesec}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,arrows.meta,positioning,fit,backgrounds,shadows,calc}
+\usepackage[colorlinks=true,linkcolor=primary,urlcolor=accent,citecolor=primary,
+  pdftitle={基于Robot Use Agent的无人机模拟软件开发日志},
+  pdfauthor={朱华天}]{hyperref}
+
+% ==================== 配色方案 ====================
+\definecolor{primary}{HTML}{1B365D}
+\definecolor{accent}{HTML}{0E7490}
+\definecolor{llmcol}{HTML}{4338CA}
+\definecolor{llmlight}{HTML}{EEF2FF}
+\definecolor{harnesscol}{HTML}{0E7490}
+\definecolor{harnesslight}{HTML}{ECFEFF}
+\definecolor{plancol}{HTML}{B45309}
+\definecolor{planlight}{HTML}{FFFBEB}
+\definecolor{ctrlcol}{HTML}{047857}
+\definecolor{ctrllight}{HTML}{ECFDF5}
+\definecolor{alertcol}{HTML}{BE123C}
+\definecolor{alertlight}{HTML}{FFF1F2}
+\definecolor{slatebg}{HTML}{F8FAFC}
+\definecolor{slateborder}{HTML}{CBD5E1}
+\definecolor{textmuted}{HTML}{475569}
+
+% ==================== 标题与页眉页脚 ====================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{textmuted} 基于 Robot Use Agent 的无人机模拟软件开发日志}
+\fancyhead[R]{\footnotesize\color{textmuted} RUA v0.11.0}
+\fancyfoot[C]{\footnotesize\color{textmuted} 第 \thepage\ 页}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries\color{primary}}
+  {\colorbox{primary}{\color{white}\small\enspace\thesection\enspace}}{0.6em}{}
+  [\vspace{-4pt}{\color{slateborder}\rule{\linewidth}{0.7pt}}]
+\titlespacing*{\section}{0pt}{8pt}{5pt}
+
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{accent}}
+  {\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+
+\setlist[itemize]{leftmargin=1.4em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\setlength{\parskip}{2.5pt}
+\setlength{\parindent}{2em}
+\setlength{\textfloatsep}{7pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+
+\captionsetup{font={small},labelfont={bf,color=primary},skip=3pt}
+\captionsetup[sub]{font={footnotesize},labelfont={bf,color=textmuted},skip=2pt}
+
+% 截图统一带细边框（减去边框与内边距，避免 2.5pt 溢出）
+\newcommand{\shot}[2][0.48\linewidth]{%
+  \fboxsep=0.8pt\fboxrule=0.45pt\textcolor{slateborder}{\fbox{\includegraphics[width=\dimexpr#1-2.6pt\relax]{#2}}}%
+}
+
+% 醒目摘要/要点框（纯 TikZ，零额外宏包依赖）
+\newenvironment{infobox}[1]{%
+  \par\noindent\begin{tikzpicture}
+    \node[rectangle,rounded corners=4pt,draw=accent!60,fill=slatebg,
+          line width=0.7pt,inner sep=7pt,text width=\dimexpr\linewidth-16pt\relax] (box) \bgroup
+      {\small\bfseries\color{primary} #1}\par\vspace{2pt}\small
+}{%
+    \egroup;
+    \fill[accent] (box.north west) rectangle ([xshift=3pt]box.south west);
+  \end{tikzpicture}\par\vspace{2pt}
+}
+
+\begin{document}
+
+% ==================== 自定义抬头 ====================
+\thispagestyle{empty}
+\begin{center}
+  {\color{primary}\rule{\linewidth}{1.6pt}}\vspace{7pt}
+  {\LARGE\bfseries\color{primary} 基于Robot Use Agent的无人机模拟软件开发日志}\par\vspace{6pt}
+  {\normalsize\bfseries 朱华天}\par\vspace{3pt}
+  {\small\color{textmuted} GPT-6.3 Astra, DeepSeek V4.1 Flash 1214}\par\vspace{3pt}
+  {\small\color{primary}\bfseries GitHub 仓库：\href{https://github.com/ZHT1235456/RUA}{\texttt{https://github.com/ZHT1235456/RUA}}}\par\vspace{5pt}
+  {\color{slateborder}\rule{\linewidth}{0.7pt}}
+\end{center}
+\vspace{2pt}
+
+\begin{infobox}{开发日志导读}
+本文记录三维工业园区四旋翼无人机自主作业仿真系统 \textbf{RUA（v0.11.0）} 的研究背景、核心算法与工程实现。系统以 \textbf{Robot-Use Agent（RUA）} 为指导范式，采用 Rust/Tauri 2 与 TypeScript/Three.js WebGPU 构建桌面端实时仿真平台，将大语言模型（DeepSeek）的高层语义决策与 QuickJS 隔离沙盒、三维 RRT*、分段五次贝塞尔轨迹平滑、Reach–Stay–Avoid 制动安全屏障及 120 Hz 自适应抗风控制深度耦合，实现巡检观测、计数飞写与机械臂多轮搬运全流程闭环验证。
+\end{infobox}
+
+% ==================== 第一节 ====================
+\section{项目背景与背后论文脉络}
+
+传统具身智能与无人机自主作业系统通常沿两条路径演进：一是以有限状态机与专用优化器为核心的经典任务规划，虽确定性强但难以理解开放式自然语言指令；二是依赖海量遥操作数据进行端到端训练的视觉-语言-动作（VLA）模型，但面对三维空间几何约束、跨任务组合逻辑与长程条件分支时往往泛化成本高、安全边界难以形式化核验。
+
+近年来，学术界逐步形成了一条以通用基础模型与软件化执行护栏为核心的新范式——\textbf{Robot-Use Agent（RUA）}。该范式认为，现代大语言模型与代码智能体已具备较强的几何推理、物理常识与编程能力，无需直接输出高频率底层电机力矩，而应像操作计算机软件一样，通过结构化工具接口、代码执行环境与闭环观测反馈来驾驭机器人原生控制栈。本项目的设计直接吸收并工程化了以下代表性论文的核心思想：
+
+\begin{itemize}
+  \item \textbf{Code as Policies（CaP，Liang 等，arXiv:2209.07753，ICRA 2023）}：最早系统提出让语言模型直接合成调用底层运动原语与几何库的可执行策略代码，奠定了“代码即策略”的范式基石。
+  \item \textbf{OpenRUA（Chu 等，arXiv:2610.02459，2026 年 10 月）}：提出 \emph{Robot-Use Agents Are Zero-Shot Visuomotor Policies}，以极简“工作区即护栏（workspace-as-harness）”思路让通用代码智能体直接对接机器人中间件，将感知转化为结构化 I/O、将操作转化为代码与工具调用，在无需任务专属训练的条件下实现零样本具身作业。
+  \item \textbf{Uni-Robot-Agent（Yuan、Zuo、Abbeel 等，arXiv:2611.01560，2026 年 11 月）}：提出面向开源权重模型的统一模块化 RUA 执行护栏，证明只要工具语义清晰、反馈闭环完备，轻量/开源模型同样能稳定驱动复杂物理操作。
+  \item \textbf{Toward Agentic Robotics（Lai 等，arXiv:2611.34778，2026 年 11 月）}：基于超过 47 万次仿真 rollout 的大规模对照研究指出，\textbf{Harness（执行护栏）设计}——包括类型化接口、起飞/动作前确定性预演与错误自修正回路——是连接慢速 System-2 语言推理与高速 System-1 物理控制的关键决定因素。
+  \item \textbf{$\eta_0$（Zhang 等，arXiv:2612.40976）与 RUABench（arXiv:2612.25287，2026 年 12 月）}：进一步强调“测量—移动—复查—重规划”的动态闭环能力，以及慢速模型推理与真实动态物理时间解耦的重要性。
+\end{itemize}
+
+对应上述研究脉络，本项目在 $1\,\text{km}\times 1\,\text{km}$ 三维程序化工业园区中打造了面向空中作业与机械臂搬运的完整 RUA 实验平台（图~\ref{fig:overview}）。园区由 121 个动态分块构成，包含厂房、高架连廊、集装箱堆场、装卸平台、货车、叉车及四组可交互货架/车厢货位；虚拟机型 \textbf{RUA Q4} 按毫米级参数化建模，集成双镜头稳定云台、机腹可拆装折叠机械臂及 0.60\,m 碰撞包络，兼顾高保真视觉观测与严格几何校验。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{park-aerial.jpg}
+    \caption{121 分块三维工业园区航拍全景（厂房、连廊、堆场与装卸区）}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{q4.png}
+    \caption{RUA Q4 四旋翼无人机机体三维近景检查视图（双镜头云台与旋翼）}
+  \end{subfigure}
+  \caption{RUA 无人机仿真环境与虚拟机型概览}
+  \label{fig:overview}
+\end{figure}
+
+% ==================== 第二节 ====================
+\section{系统总体架构与 RUA 闭环工作流}
+
+为避免大语言模型在复杂空间任务中产生“幻觉坐标、违规路线或越权调用”，系统将架构严格划分为\textbf{任务决策层（System 2）}、\textbf{工具护栏与预演层（RUA Harness）}和\textbf{确定性仿真与控制层（System 1）}三大层次，并通过结构化执行反馈与自动修正回路形成双闭环（图~\ref{fig:arch}）。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[
+    scale=0.86, transform shape,
+    font=\footnotesize,
+    node distance=6mm and 6.5mm,
+    box/.style={rectangle,rounded corners=4pt,draw=#1,fill=#1!10,line width=0.85pt,
+                align=center,inner sep=4.5pt,minimum height=11mm,drop shadow={opacity=0.12,shadow xshift=1pt,shadow yshift=-1pt}},
+    decision/.style={diamond,aspect=2.1,draw=plancol,fill=planlight,line width=0.85pt,
+                align=center,inner sep=1.8pt,font=\scriptsize\bfseries,drop shadow={opacity=0.12}},
+    lane/.style={rectangle,rounded corners=5pt,draw=#1!55,fill=#1!4,dashed,line width=0.7pt,inner sep=7pt},
+    badge/.style={rectangle,rounded corners=2.5pt,fill=#1,text=white,font=\scriptsize\bfseries,inner xsep=4.5pt,inner ysep=1.8pt},
+    arr/.style={-{Stealth[length=2.4mm,width=1.6mm]},line width=0.95pt,draw=#1},
+    lbl/.style={font=\scriptsize\bfseries,fill=white,inner sep=1.8pt,rounded corners=2pt}
+  ]
+    % 第一行节点
+    \node[box=primary,text width=2.7cm] (user) {\textbf{用户指令 / 离线程序}\\{\scriptsize 中文自然语言 / JS 草稿}};
+    \node[box=llmcol,text width=3.2cm,right=8mm of user] (llm) {\textbf{DeepSeek 决策核心}\\{\scriptsize 工具选择 · 参数生成\\多轮条件推理（Rust TLS）}};
+    \node[box=harnesscol,text width=3.5cm,right=10mm of llm] (harness) {\textbf{RUA Harness 护栏层}\\{\scriptsize 13 类类型化工具 · QuickJS\\WASM 沙盒 · 语义约束核对}};
+    \node[box=plancol,text width=3.4cm,right=9mm of harness] (plan) {\textbf{规划与副本预演}\\{\scriptsize 3D RRT* · 五次贝塞尔\\120 Hz 无副作用数字预演}};
+
+    % 第二行节点（加宽垂直间距，给中间闭环反馈充足留白）
+    \node[decision,below=13mm of plan] (ok) {约束与预演\\全部通过？};
+    \node[box=ctrlcol,text width=3.7cm,left=13mm of ok] (exec) {\textbf{120 Hz 实时飞行与装卸执行}\\{\scriptsize 自适应抗风质量控制 · Avoid 屏障\\机械臂运动学与库存事务提交}};
+    \node[box=ctrlcol,text width=3.4cm,left=9mm of exec] (obs) {\textbf{机载观测与状态采样}\\{\scriptsize 96$\times$54 射线遮挡视野\\按需 768$\times$432 图像 · 库存清单}};
+    \node[box=primary,text width=2.8cm,left=11mm of obs] (done) {\textbf{任务完成与轨迹导出}\\{\scriptsize 停稳计时 · 逐点一致性\\JSON 轨迹与调用明细}};
+
+    % 背景分泳道（顶部/底部预留内边距，标签放置为角落胶囊徽章，绝不与外部连线冲突）
+    \begin{scope}[on background layer]
+      \node[lane=llmcol,fit=(user)(llm),inner ysep=9pt] (lane1) {};
+      \node[lane=harnesscol,fit=(harness)(plan)(ok),inner ysep=9pt] (lane2) {};
+      \node[lane=ctrlcol,fit=(exec)(obs)(done),inner ysep=9pt] (lane3) {};
+    \end{scope}
+    \node[badge=llmcol,anchor=west] at ([xshift=4pt]lane1.north west) {01 认知决策层（System 2）};
+    \node[badge=harnesscol,anchor=east] at ([xshift=-4pt]lane2.north east) {02 RUA 护栏与预演层（Harness）};
+    \node[badge=ctrlcol,anchor=west] at ([xshift=4pt]lane3.south west) {03 确定性物理仿真、安全控制与观测反馈层（System 1）};
+
+    % 主向箭头
+    \draw[arr=primary] (user) -- (llm);
+    \draw[arr=llmcol] (llm) -- node[lbl,above=1.5pt,text=llmcol]{工具/代码} (harness);
+    \draw[arr=harnesscol] (harness) -- node[lbl,above=1.5pt,text=harnesscol]{动作序列} (plan);
+    \draw[arr=plancol] (plan) -- (ok);
+
+    % 预演通过 -> 正式执行
+    \draw[arr=ctrlcol] (ok.west) -- node[lbl,above=1.5pt,text=ctrlcol]{通过} (exec.east);
+    \draw[arr=ctrlcol] (exec) -- (obs);
+    \draw[arr=primary] (obs) -- node[lbl,above=1.5pt,text=primary]{\texttt{more=false}} (done);
+
+    % 顶层：只读查询快速返回（显著高于泳道顶边）
+    \draw[arr=harnesscol,dotted] (harness.north) -- ++(0,8.5mm) -| node[lbl,pos=0.25,text=harnesscol]{只读查询（\texttt{search\_objects} / \texttt{find\_cargo} / \texttt{check\_route}）即时返回} (llm.north);
+
+    % 中间：观测/库存闭环反馈 -> 下一轮决策（走两行之间的宽敞空白带）
+    \draw[arr=accent] (obs.north) -- ++(0,4.8mm) -| node[lbl,pos=0.26,text=accent]{\texttt{more=true}：实测视野 / 最新库存 / 已检目标回传} ([xshift=-4mm]llm.south);
+
+    % 底层：预演失败 -> 自动修正回路（显著低于泳道底边，彻底避开徽章）
+    \draw[arr=alertcol,dashed] (ok.south) -- ++(0,-10mm) -| node[lbl,pos=0.27,text=alertcol]{未通过：返回失败阶段、原因与定位行号（自动修正 $\le 2$ 次）} ([xshift=6mm]llm.south);
+  \end{tikzpicture}
+  \caption{基于 Robot-Use Agent 范式的无人机在线闭环决策、护栏校验与仿真执行流程图}
+  \label{fig:arch}
+\end{figure}
+
+系统在工程实现上具备四项关键安全与解耦机制：
+\begin{enumerate}
+  \item \textbf{跨进程凭据隔离}：API 密钥存储在当前 Windows 用户的通用凭据 \texttt{RUA.DeepSeek} 中，全部 HTTPS 请求与凭据读取由 Rust 后端（\texttt{src-tauri/src/deepseek.rs}）完成，密钥不进入前端上下文，内存使用 \texttt{zeroize} 安全擦除。
+  \item \textbf{双模式工具与 QuickJS WASM 沙盒}：模型既可直接调用 13 类类型化工具（\texttt{observe}、\texttt{search\_objects}、\texttt{check\_route}、\texttt{fly\_path}、\texttt{inspect\_object}、\texttt{fly\_count}、\texttt{run\_plan} 及 \texttt{attach\_arm}、\texttt{find\_cargo}、\texttt{load\_cargo}、\texttt{unload\_cargo}、\texttt{detach\_arm} 等），也可通过 \texttt{run\_program} 提交同步 JavaScript 程序，在独立 Web Worker 内的 QuickJS WebAssembly 虚拟机（内存上限 32\,MiB、计算时限 0.9\,s、Worker 超时 4\,s）中基于只读场景快照编译结构化动作序列，彻底隔离文件系统与网络访问。
+  \item \textbf{语义约束提取与起飞前预演}：对于可识别的自然语言约束（如最近 $k$ 辆叉车、全程限速、观测方向、货物配对与先后顺序、交付后库存复查分支），前端即时展示已识别条件，调度器先在状态副本上以 120\,Hz 完整跑通本批动作，任何碰撞、限速越界或约束缺失都在起飞前拦截，并向模型返回精准诊断以触发自动修正（最多 2 次）。
+  \item \textbf{可交互三维前端与实时指引}：图~\ref{fig:ui} 展示了在线自然语言任务对话框、离线沙盒与仅预演模式、自主绕飞时的三维流动航向指引以及近距避障时的 \texttt{Avoid} 安全告警界面。
+\end{enumerate}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{dialog/task.png}
+    \caption{在线任务对话框：自然语言指令与自动识别出的观测决策条件}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{dialog/offline.png}
+    \caption{离线任务面板：园区编号、堆场密度、JS 编辑与仅预演模式}
+  \end{subfigure}\\[4pt]
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{dialog/flight.png}
+    \caption{自主绕飞执行界面：流动白色航向指引箭头与实时任务状态卡}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{avoid.png}
+    \caption{装卸口 B4 近距避障瞬间：触发 \texttt{Avoid} 安全余量越界告警}
+  \end{subfigure}
+  \caption{RUA 桌面端核心人机交互、自主航线指引与实时避障告警截图}
+  \label{fig:ui}
+\end{figure}
+
+% ==================== 第三节 ====================
+\section{核心技术原理与算法设计}
+
+\subsection{三维 RRT* 搜索与 \texorpdfstring{$C^2$}{C2} 分段五次贝塞尔轨迹生成}
+
+当两关键航点间直线段通过膨胀碰撞空间检测时，规划器采用直连以最小化耗时；当直线受建筑、连廊或货架遮挡时，调用确定性随机种子的三维 RRT* 算法（\texttt{src/rrtStar.ts}）在自由空间内采样扩展树，并在邻域内执行低代价父节点选择、重连（rewiring）与子树代价更新，随后经由碰撞检测剪除冗余折点。
+
+获得无碰折线航点序列 $\{\mathbf{q}_i\}_{i=0}^{K}$ 后，\texttt{src/trajectory.ts} 构造逐段五次贝塞尔曲线 $\mathbf{B}_k(u)=\sum_{j=0}^{5}\binom{5}{j}(1-u)^{5-j}u^j \mathbf{P}_{k,j}$ ($u\in[0,1]$)，严格满足首尾零速度与零加速度，且各内部连接点满足位置、速度与加速度 $C^2$ 连续。利用贝塞尔曲线的\textbf{凸包性质}，规划器对控制多边形执行递归二分净空检测：若某段靠近障碍物，则自动收缩相邻切向量甚至令该节点减速至零；同时依据一阶与二阶导数控制点上界分配各段时间，确保参考速度不超过用户限速（$0.5\text{--}6.8\,\text{m/s}$）、参考加速度不超过 $5.5\,\text{m/s}^2$。
+
+\subsection{Reach–Stay–Avoid 安全屏障与 120 Hz 预演一致性}
+
+底层执行器将任务分解为 \texttt{Reach}（无碰趋近）、\texttt{Stay}（定点停稳观测）与 \texttt{Avoid}（实时碰撞屏障）三类形式化技能。机体碰撞半径为 $r_{\mathrm{body}}=0.60\,\text{m}$，安全缓冲为 $0.30\,\text{m}$。在 $\Delta t = 1/120\,\text{s}$ 的离散物理步中，设当前候选速度为 $\mathbf{v}$，速率 $s=\|\mathbf{v}\|$，直线最大制动减速度为 $b = 7\,\text{m/s}^2$。\texttt{Avoid.admissible} 要求单步位移与后续直线刹停所需线段同时位于自由空间内，其总检验长度为：
+\begin{equation}
+  L_{\mathrm{check}}(\mathbf{v}) = \|\mathbf{v}\|\Delta t + \frac{\|\mathbf{v}\|^2}{2b}.
+\end{equation}
+当触发直线制动时，下一步速率降为 $s' = \max(0,\, s - b\Delta t)$ 并沿原向推进 $s'\Delta t$。对于 $s \ge b\Delta t$，可严格证明制动不变性：
+\begin{equation}
+  s'\Delta t + \frac{s'^2}{2b} = \frac{s^2}{2b} - \frac{b\Delta t^2}{2} \le \frac{s^2}{2b}.
+\end{equation}
+因此，只要切入 \texttt{Stay} 或通过当前步检验时刹停线段位于安全集与目标球（容许半径 $0.35\,\text{m}$，速率 $\le 0.5\,\text{m/s}$）内，后续持续制动必保持集合不变性。对于球体、轴对齐盒及其交/并构成的复合区域，\texttt{skills.ts} 采用至多 8 层的递归二分法给出保守包含判定。正式飞行时，系统逐帧比对实时位姿与 120\,Hz 副本预演轨迹，一旦出现偏离立即中止，确保“预演即实飞”。
+
+\subsection{机械臂运输的在线质量辨识与水平阵风自适应控制}
+
+在机械臂装卸场景中，无人机总质量随挂载机械臂（0.42\,kg）及夹取工具箱 C03（0.92\,kg）在 $2.40\to 2.82\to 3.74\to 2.82\to 2.40\,\text{kg}$ 间发生大比例阶跃变化，同时承受峰值达 5.34\,N 的平滑阵风扰动。系统在东-高-北（ENU）坐标系下建立平移动力学与前馈-反馈自适应控制律（\texttt{src/adaptive.ts}）：
+\begin{equation}
+  \mathbf{a} = \frac{\mathbf{F} + \mathbf{d}}{m} - g\mathbf{e}_y,\qquad
+  \mathbf{a}_{\mathrm{cmd}} = \mathbf{a}_{\mathrm{ref}} + 20(\mathbf{p}_{\mathrm{ref}} - \mathbf{p}) + 8(\mathbf{v}_{\mathrm{ref}} - \mathbf{v}),\qquad
+  \mathbf{F} = \hat{m}(\mathbf{a}_{\mathrm{cmd}} + g\mathbf{e}_y) - \hat{\mathbf{d}},
+\end{equation}
+其中 $g = 9.81\,\text{m/s}^2$，指令加速度限幅为 $7.5\,\text{m/s}^2$，总推力限幅为 $58\,\text{N}$。控制器通过相邻步速差分观测实际加速度 $\mathbf{a}$，令竖直比力 $s_y = a_y + g$。当 $s_y > 3\,\text{m/s}^2$ 且未处于限速/紧急制动覆盖状态时，按指数权重 $\alpha_\tau = 1 - e^{-\Delta t / \tau}$ 在线更新等效质量估计 $\hat{m}$ 与水平风扰估计 $\hat{\mathbf{d}}_{\mathrm{hz}}$：
+\begin{equation}
+  \hat{m} \leftarrow \mathrm{clip}_{[2.2,\,4.07]}\!\left(\hat{m} + \alpha_{\tau_m}\frac{F_y - s_y \hat{m}}{s_y}\right),\qquad
+  \hat{\mathbf{d}}_{\mathrm{hz}} \leftarrow \hat{\mathbf{d}}_{\mathrm{hz}} + \alpha_{\tau_d}\Big(\mathrm{clip}_{[-8,\,8]}(\hat{m}\mathbf{a}_{\mathrm{hz}} - \mathbf{F}_{\mathrm{hz}}) - \hat{\mathbf{d}}_{\mathrm{hz}}\Big),
+\end{equation}
+时间常数分别取 $\tau_m = 0.072\,\text{s}$ 与 $\tau_d = 0.1\,\text{s}$。图~\ref{fig:ctrlflow} 给出规划与自适应控制闭环的完整彩色流程图。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[
+    scale=0.84, transform shape,
+    font=\footnotesize,
+    blk/.style={rectangle,rounded corners=4pt,draw=#1,fill=#1!11,line width=0.85pt,
+                align=center,inner sep=4.5pt,minimum height=11.5mm,drop shadow={opacity=0.1,shadow xshift=1pt,shadow yshift=-1pt}},
+    arr/.style={-{Stealth[length=2.3mm,width=1.5mm]},line width=0.95pt,draw=#1},
+    lbl/.style={font=\scriptsize\bfseries,fill=white,inner sep=1.5pt,rounded corners=2pt}
+  ]
+    \node[blk=primary,text width=2.3cm] (wp) {\textbf{关键航点与限速}\\{\scriptsize 动作列表与约束}};
+    \node[blk=plancol,text width=2.8cm,right=5.5mm of wp] (rrt) {\textbf{3D RRT* 搜索}\\{\scriptsize 直连优先 · 受阻采样\\重连与折点剪枝}};
+    \node[blk=plancol,text width=3.0cm,right=5.5mm of rrt] (bez) {\textbf{$C^2$ 五次贝塞尔}\\{\scriptsize 凸包递归净空检测\\速度/加速度时间分配}};
+    \node[blk=ctrlcol,text width=3.4cm,right=14mm of bez] (ctrl) {\textbf{PD + 前馈控制律}\\{\scriptsize $\mathbf{a}_{\mathrm{cmd}}\!=\!\mathbf{a}_{\mathrm{ref}}\!+\!20\mathbf{e}_p\!+\!8\mathbf{e}_v$\\推力限幅 58\,N}};
+    \node[blk=alertcol,text width=2.9cm,right=7mm of ctrl] (avoid) {\textbf{Avoid 制动屏障}\\{\scriptsize 核验 $\|\mathbf{v}\|\Delta t\!+\!\frac{\|\mathbf{v}\|^2}{2b}$\\与逐轴扫掠碰撞}};
+
+    % 下行：先动力学更新，再参数辨识，物理因果完全闭合且连线零交叉
+    \node[blk=primary,text width=4.6cm,below=11mm of avoid,xshift=-14mm] (dyn) {\textbf{机体动力学与机械臂状态更新}\\{\scriptsize 质量切换 (2.40--3.74\,kg) · 阵风 (5.34\,N) · 夹爪几何间隙}};
+    \node[blk=harnesscol,text width=5.0cm,left=13mm of dyn] (est) {\textbf{在线质量与水平阵风辨识器（120 Hz）}\\{\scriptsize $\hat{m}\in[2.2,4.07]\,\text{kg}$ ($\tau_m\!=\!0.072\,\text{s}$) · $\hat{\mathbf{d}}_{\mathrm{hz}}\in[-8,8]\,\text{N}$ ($\tau_d\!=\!0.1\,\text{s}$)}};
+
+    \draw[arr=primary] (wp) -- (rrt);
+    \draw[arr=plancol] (rrt) -- (bez);
+    \draw[arr=plancol] (bez) -- node[lbl,above=1.5pt,text=plancol]{$\mathbf{p}_{\mathrm{ref}},\mathbf{v}_{\mathrm{ref}},\mathbf{a}_{\mathrm{ref}}$} (ctrl);
+    \draw[arr=ctrlcol] (ctrl) -- node[lbl,above=1.5pt,text=ctrlcol]{$\mathbf{F}$} (avoid);
+
+    % Avoid -> 动力学 -> 辨识器 -> 控制器
+    \draw[arr=alertcol] (avoid.south) -- ([xshift=14mm]dyn.north) node[lbl,midway,right=1.5pt,text=alertcol]{安全推力 $\mathbf{F}_{\mathrm{safe}}$};
+    \draw[arr=primary] (dyn.west) -- node[lbl,above=1.5pt,text=primary]{实测 $\mathbf{a}$} (est.east);
+    \draw[arr=harnesscol] (est.north) -- ++(0,4.5mm) -| node[lbl,pos=0.25,text=harnesscol]{$\hat{m},\,\hat{\mathbf{d}}_{\mathrm{hz}}$ 补偿} ([xshift=-7mm]ctrl.south);
+    \draw[arr=primary] ([xshift=-10mm]dyn.north) -- ++(0,4.5mm) -| node[lbl,pos=0.25,text=primary]{位姿反馈 $\mathbf{p},\,\mathbf{v}$} ([xshift=7mm]ctrl.south);
+  \end{tikzpicture}
+  \caption{三维 RRT* 路径搜索、五次贝塞尔平滑、Avoid 制动安全屏障与 120 Hz 自适应控制流程图}
+  \label{fig:ctrlflow}
+\end{figure}
+
+% ==================== 第四节 ====================
+\section{典型作业场景展示与闭环实验验证}
+
+\subsection{机载双视角视觉观测与自主计数空中飞写}
+
+系统默认采用 96$\times$54 条射线（58° 垂直视场、80\,m 量程）向模型提供结构化遮挡视野；对于需要读取车身喷涂编号等视觉语义的任务，可按需开启「附机载画面」在到位停稳后发送单帧 768$\times$432 WebGPU 渲染图像。如图~\ref{fig:obs}(a)--(b) 所示，针对同一辆叉车，无人机从西侧观测时清晰读出车身喷字 \texttt{FL 028}（末位为偶数 8），模型随即调用 \texttt{return\_home} 返航；而从正上方俯视时护顶架遮挡了侧面编号，模型据此调用 \texttt{finish\_observation} 在原地如实报告并结束任务。
+
+图~\ref{fig:obs}(c) 展示了“检查所有叉车并根据实际数量在园区上空飞出对应数字”任务的俯视实测轨迹：控制器逐辆核验云台锁定、无遮挡视线与连续停稳后，将已检集合 \texttt{inspected\_ids} 回传模型；模型调用 \texttt{fly\_count} 后，本地自动规划出清晰锐利的数字 \textbf{2} 笔画航线（转场段不留笔迹），并在三叉车扩展测试中同样通过数字 \textbf{3} 的全航点校验。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[t]{0.32\linewidth}
+    \centering
+    \shot[\linewidth]{sensor-west.jpg}
+    \caption{西侧机载画面：清晰读出 \texttt{FL 028}（末位偶数）$\rightarrow$ 自主返航}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.32\linewidth}
+    \centering
+    \shot[\linewidth]{sensor-above.jpg}
+    \caption{正上方机载画面：护顶架遮挡喷字 $\rightarrow$ 原地报告结束}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.32\linewidth}
+    \centering
+    \shot[\linewidth]{count-flight-2.jpg}
+    \caption{巡检园区全部 2 辆叉车后空中自主飞写数字 \textbf{2}（俯视实测）}
+  \end{subfigure}
+  \caption{机载视觉观测决策对照与自主计数空中飞写实测截图}
+  \label{fig:obs}
+\end{figure}
+
+\subsection{机械臂装卸全流程与多轮库存条件分支搬运}
+
+在工业园区仓库内，两组货架中层提供 \texttt{S1}--\texttt{S4} 四个货位，装卸口外货车敞开后门提供 \texttt{A}--\texttt{D} 四个车厢位，初始存放 \texttt{C01}（0.32\,kg，S1）、\texttt{C02}（0.62\,kg，S2）、\texttt{C03}（0.92\,kg，S3）与 \texttt{C04}（0.46\,kg，D）。图~\ref{fig:arm} 完整呈现了 Q4 无人机机腹机械臂的结构特写、货架 S3 伸臂夹取 C03、携货沿航向指引穿行仓库出库以及飞入货车车厢 A 位精准卸货松爪的全过程。全流程 56,786 个仿真时刻经逐帧网格检测（容差 0.02\,mm），未检出机械臂、托盘或货箱穿入机身。
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{arm-dock.jpg}
+    \caption{Q4 机腹折叠机械臂与双镜头云台近景特写}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{arm-grasp.jpg}
+    \caption{仓库货架 S3 处停稳伸臂精准夹取 C03 工具箱（0.92\,kg）}
+  \end{subfigure}\\[4pt]
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{dialog/carry.png}
+    \caption{携货穿行货架通道，沿流动航向指引飞往装卸口货车车厢 A}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.485\linewidth}
+    \centering
+    \shot[\linewidth]{arm-drop.jpg}
+    \caption{飞入货车车厢内部将 C03 放置于车厢 A 位后松开夹爪}
+  \end{subfigure}
+  \caption{四旋翼机腹机械臂全流程装卸与运输仿真截图}
+  \label{fig:arm}
+\end{figure}
+
+为检验 RUA 在长程条件分支任务中的闭环决策能力，表~\ref{tab:trace} 摘录了一组真实的 DeepSeek 四轮调用实测记录（指令：“\emph{先把车厢 D 的 C04 放入货架 S4，重新查询库存。如果车厢 D 为空，就把货架上的 C03 放入车厢 D，否则把 C03 放入车厢 A。最后拆臂返航。}”）。模型在第 3 轮通过 \texttt{more=true} 主动挂起后续规划，待仿真器完成 C04 交付并回传最新库存确认 D 位空闲后，再于第 4 轮精准下发 \texttt{C03 $\to$ D}、拆臂与返航指令；若跳过复查或直接合并提交两次搬运，调度器将在起飞前拦截该计划。
+
+\begin{table}[htbp]
+  \centering
+  \caption{基于库存反馈的多轮条件分支搬运实测记录（园区 2018，仿真步长 1/120\,s）}
+  \label{tab:trace}
+  \footnotesize
+  \begin{tabularx}{\linewidth}{c l X r}
+    \toprule
+    \textbf{轮次} & \textbf{调用工具} & \textbf{执行动作、护栏核验与闭环反馈} & \textbf{仿真时刻} \\
+    \midrule
+    1 & \texttt{attach\_arm} & 前往仓库工具柜停稳并挂载 0.42\,kg 机械臂，解锁货物操作工具集 & 11.483\,s \\
+    2 & \texttt{find\_cargo} & 查询当前实时库存，确认 \texttt{C04} 占用 \texttt{D}、\texttt{C03} 位于 \texttt{S3} & 11.483\,s \\
+    3 & \texttt{run\_plan} & 将 \texttt{C04} 由 \texttt{D} 移至 \texttt{S4}（\texttt{more=true}）；停稳后自动复查库存并回传确认 \texttt{D} 空闲 & 40.467\,s \\
+    4 & \texttt{run\_plan} & 依据最新库存将 \texttt{C03} 由 \texttt{S3} 移至 \texttt{D}，返柜拆臂并回到起点停稳 & 84.942\,s \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{全系统定量验证与自适应抗风控制对照}
+
+团队围绕执行一致性、运动约束拦截、复杂运输核验及自适应控制构建了完整的自动化测试矩阵（含 104+ 项 JS 回归测试与 13 项 Rust 后端测试）。表~\ref{tab:adaptive} 与表~\ref{tab:bench} 汇总了核心实测数据：在载荷阶跃与 5.34\,N 阵风共同作用下，启用在线质量与风扰估计后，独立动力学重放的跟踪 RMS 误差从固定参数的 \textbf{17.04\,cm} 降至 \textbf{0.73\,cm}（降幅 95.7\%），峰值误差从 \textbf{30.76\,cm} 降至 \textbf{2.26\,cm}；在完整 5,691 步运输仿真中，实测位置 RMS 为 \textbf{0.754\,cm}，峰值为 \textbf{2.258\,cm}，最小碰撞包络余量保持在 \textbf{0.170\,m}。
+
+\begin{table}[htbp]
+  \centering
+  \caption{自适应控制与固定参数控制在载荷变化及阵风扰动下的三维位置跟踪误差对照}
+  \label{tab:adaptive}
+  \footnotesize
+  \begin{tabularx}{\linewidth}{X r r r r}
+    \toprule
+    \textbf{重放扰动工况（园区 2018，C03 0.92\,kg，S3 $\to$ A）} & \textbf{固定参数 RMS} & \textbf{自适应 RMS} & \textbf{固定参数峰值} & \textbf{自适应峰值} \\
+    \midrule
+    仅载荷质量阶跃变化（2.40 $\to$ 3.74 $\to$ 2.40\,kg） & 16.59\,cm & \textbf{0.28\,cm} & 28.69\,cm & \textbf{1.91\,cm} \\
+    仅施加外部阵风扰动（峰值合力 5.34\,N） & 3.72\,cm & \textbf{0.81\,cm} & 9.80\,cm & \textbf{2.43\,cm} \\
+    质量变化与阵风扰动同时作用（独立重放） & 17.04\,cm & \textbf{0.73\,cm} & 30.76\,cm & \textbf{2.26\,cm} \\
+    完整闭环运输仿真（5,691 步，总用时 56.617\,s） & — & \textbf{0.754\,cm} & — & \textbf{2.258\,cm} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+  \centering
+  \caption{RUA v0.11.0 离线回归与云端实测验证汇总}
+  \label{tab:bench}
+  \footnotesize
+  \begin{tabularx}{\linewidth}{l l X}
+    \toprule
+    \textbf{验证维度} & \textbf{测试规模} & \textbf{实测结果与关键指标} \\
+    \midrule
+    结构化计划 vs JS 沙盒 & 30 布局 · 180 次仿真 & 90 组配对逐点采样轨迹、停稳步数与安全状态 100\% 一致 \\
+    三园区运动约束测试 & 3 园区 · 180 项任务 & 完成 178 次（高密受阻 2 项零位移安全拒飞）；330/330 错误计划与 16/16 不可执行指令全部拦截 \\
+    变参数跨园区泛化 & 5 种子 · 80 项任务 & 绕飞/边界/蛇形/相对位移（0.5--6.8\,m/s）80/80 达标；80/80 替换错误计划均起飞前拦截 \\
+    复杂搬运与分支核验 & 31 可行 · 133 反例 & 31/31 可行任务通过；133/133 错误计划与 8/8 冲突指令全部拦截；DeepSeek 13 条实测全部成功 \\
+    六次连续往返与零穿模 & 56,786 仿真步 & 完整程序与 6 次独立接续均耗时 181.975\,s；0.02\,mm 容差下机械臂与货箱零穿模 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+% ==================== 第五节 ====================
+\section{开发演进记录与工程总结}
+
+从立项至今，软件历经三次核心架构跃迁，最终形成当前可独立分发的 Windows 桌面端 \texttt{RUA.exe}（v0.11.0）：
+\begin{itemize}
+  \item \textbf{v0.2 确定性技能与巡检基线阶段}：确立了 \texttt{Reach}–\texttt{Stay}–\texttt{Avoid} 形式化技能接口与直线制动不变性判据，并以岭回归航段耗时模型在 300 组独立配对实验中取得 300/300 全安全通过、平均四站巡检用时 37.23\,s（优于最短航程 37.66\,s 与就近优先 38.54\,s）。
+  \item \textbf{v0.8.x 高保真工业园区与 Q4 机体阶段}：重构 121 分块近/中/远三档 LOD 程序化园区（含树池、厂房压型板、货车与叉车细节），结合 Poly Haven CC0 材质与 WebGPU 渲染，按毫米级参数化构建 RUA Q4 机体、后掠扭角桨叶及动态流动航向指引。
+  \item \textbf{v0.11.0 完整 RUA 闭环与空中机械臂阶段}：引入 QuickJS WASM 隔离沙盒、中英文指令语义约束核对器、机载视觉射线/图像双模观测、计数空中飞写、机械臂多箱条件搬运与 120\,Hz 在线质量/风扰自适应控制，并通过 Tauri 2 打包为独立可执行交付物。
+\end{itemize}
+
+\begin{figure}[!htbp]
+  \centering
+  \begin{subfigure}[t]{0.42\linewidth}
+    \centering
+    \shot[\linewidth]{pause.png}
+    \caption{暂停菜单与二维实时航迹小图（支持视角切换与 JSON 导出）}
+  \end{subfigure}\hspace{10pt}
+  \begin{subfigure}[t]{0.42\linewidth}
+    \centering
+    \shot[\linewidth]{rua-opening.jpg}
+    \caption{v0.11.0 预渲染 1080p/60fps 开场动画关键帧（S3 抓取演示）}
+  \end{subfigure}
+  \caption{桌面端暂停与轨迹导出界面及开场动画画面}
+  \label{fig:closing}
+\end{figure}
+
+\textbf{局限与后续展望}：当前系统采用静态场景碰撞体、刚性夹持假设与无噪声状态反馈，尚未建模旋翼下洗气动干扰、负载摆动及真实云端推理耗时与物理动态环境的耦合（如 RUABench 所关注的实时性挑战）。后续工作将沿三个方向推进：（1）引入动态行人/叉车避障与墙钟推理延迟绑定评测；（2）扩展六自由度姿态耦合与柔性抓取动力学仿真；（3）探索本地轻量化开源模型对接，降低在线多轮决策延迟并提升端侧自主部署能力。
+
+\end{document}

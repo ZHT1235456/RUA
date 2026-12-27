@@ -1,0 +1,1266 @@
+{
+  "attempts": 39,
+  "results": [
+    {
+      "id": "heavy",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→A",
+        "C02→B",
+        "C01→C"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C03": "A",
+        "C02": "B",
+        "C01": "C"
+      },
+      "attached": false,
+      "simSeconds": 108.767,
+      "instruction": "查询货物，按重量从重到轻把货架上的三件货物依次装入货车 A、B、C。卸下机械臂并返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "A"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "B"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "C"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 A",
+            "仓库货架 S2 · 取出 C02 备件箱",
+            "放入 C02 → 货车车厢 B",
+            "仓库货架 S1 · 取出 C01 仪表箱",
+            "放入 C01 → 货车车厢 C",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reuse",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→A",
+        "C04→S1",
+        "C03→D"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C02": "S2",
+        "C01": "A",
+        "C04": "S1",
+        "C03": "D"
+      },
+      "attached": false,
+      "simSeconds": 96.367,
+      "instruction": "先把 C01 从货架 S1 送到车厢 A，然后将 C04 从车厢 D 放到刚腾出的 S1，最后把 C03 装入车厢 D，拆臂返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "A"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C04"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S1"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "D"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S1 · 取出 C01 仪表箱",
+            "放入 C01 → 货车车厢 A",
+            "货车车厢 D · 取出 C04 电气箱",
+            "放入 C04 → 仓库货架 S1",
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 D",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "round-trip",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→A",
+        "C02→B",
+        "C03→C",
+        "C01→S1",
+        "C02→S2",
+        "C03→S3"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C01": "S1",
+        "C02": "S2",
+        "C03": "S3"
+      },
+      "attached": false,
+      "simSeconds": 181.975,
+      "instruction": "将货架上的 C01、C02、C03 按顺序分别装入车厢 A、B、C，再按原顺序将这三件货物送回原位，拆臂返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "A"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "B"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "C"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S1"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S2"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S3"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S1 · 取出 C01 仪表箱",
+            "放入 C01 → 货车车厢 A",
+            "仓库货架 S2 · 取出 C02 备件箱",
+            "放入 C02 → 货车车厢 B",
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 C",
+            "货车车厢 A · 取出 C01 仪表箱",
+            "放入 C01 → 仓库货架 S1",
+            "货车车厢 B · 取出 C02 备件箱",
+            "放入 C02 → 仓库货架 S2",
+            "货车车厢 C · 取出 C03 工具箱",
+            "放入 C03 → 仓库货架 S3",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conditional-free",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C02→B"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C03": "S3",
+        "C04": "D",
+        "C02": "B"
+      },
+      "attached": false,
+      "simSeconds": 52.933,
+      "instruction": "先查询货物，若车厢 B 为空，就把备件箱放进车厢 B，否则把备件箱放进 A。拆臂并返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "B"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S2 · 取出 C02 备件箱",
+            "放入 C02 → 货车车厢 B",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recheck",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→A",
+        "C02→B"
+      ],
+      "queries": [
+        0,
+        1
+      ],
+      "holds": [],
+      "places": {
+        "C03": "S3",
+        "C04": "D",
+        "C01": "A",
+        "C02": "B"
+      },
+      "attached": false,
+      "simSeconds": 76.933,
+      "instruction": "先把 C01 放入车厢 A，重新查询库存后再把 C02 放入车厢 B，最后卸下机械臂并返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "A"
+              }
+            ],
+            "more": false
+          }
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "A"
+              }
+            ],
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "B"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 8,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "rejected",
+          "issue": {
+            "stage": "goal",
+            "message": "尚未交付 C02→B。分批执行时请设置 more=true"
+          },
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S1 · 取出 C01 仪表箱",
+            "放入 C01 → 货车车厢 A"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S2 · 取出 C02 备件箱",
+            "放入 C02 → 货车车厢 B",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pause",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C02→B",
+        "C03→C"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [
+        {
+          "after": 1,
+          "held": 2
+        }
+      ],
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C02": "B",
+        "C03": "C"
+      },
+      "attached": false,
+      "simSeconds": 87.458,
+      "instruction": "先把 C02 搬到车厢 B，原地悬停 2 秒，再把 C03 搬到车厢 C。拆臂返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "B"
+              },
+              {
+                "op": "hover",
+                "seconds": 2
+              },
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "C"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S2 · 取出 C02 备件箱",
+            "放入 C02 → 货车车厢 B",
+            "原地悬停",
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 C",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→S4",
+        "C02→S1",
+        "C01→S2"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C03": "S3",
+        "C04": "D",
+        "C02": "S1",
+        "C01": "S2"
+      },
+      "attached": false,
+      "simSeconds": 87.892,
+      "instruction": "先把 C01 暂存到 S4，再把 C02 从 S2 移到 S1，最后把 C01 从 S4 移到 S2。拆臂返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S4"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S1"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S2"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S1 · 取出 C01 仪表箱",
+            "放入 C01 → 仓库货架 S4",
+            "仓库货架 S2 · 取出 C02 备件箱",
+            "放入 C02 → 仓库货架 S1",
+            "仓库货架 S4 · 取出 C01 仪表箱",
+            "放入 C01 → 仓库货架 S2",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "remaining",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→A",
+        "C02→B"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C03": "A",
+        "C02": "B"
+      },
+      "attached": false,
+      "simSeconds": 83.383,
+      "instruction": "先将货架上最重的一件送入车厢 A，再将货架上剩余货物中最重的一件送入车厢 B，最后拆臂返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "A"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "B"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 A",
+            "仓库货架 S2 · 取出 C02 备件箱",
+            "放入 C02 → 货车车厢 B",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reverse",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→C",
+        "C02→B",
+        "C01→A",
+        "C01→S1",
+        "C02→S2",
+        "C03→S3"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C01": "S1",
+        "C02": "S2",
+        "C03": "S3"
+      },
+      "attached": false,
+      "simSeconds": 180.8,
+      "instruction": "先把 C03、C02、C01 分别依次送到货车 C、B、A，再按相反顺序逐一放回原来的货架位置，拆臂并返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "C"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "B"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "A"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S1"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S2"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S3"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 C",
+            "仓库货架 S2 · 取出 C02 备件箱",
+            "放入 C02 → 货车车厢 B",
+            "仓库货架 S1 · 取出 C01 仪表箱",
+            "放入 C01 → 货车车厢 A",
+            "货车车厢 A · 取出 C01 仪表箱",
+            "放入 C01 → 仓库货架 S1",
+            "货车车厢 B · 取出 C02 备件箱",
+            "放入 C02 → 仓库货架 S2",
+            "货车车厢 C · 取出 C03 工具箱",
+            "放入 C03 → 仓库货架 S3",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→A",
+        "C01→C"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C02": "S2",
+        "C04": "D",
+        "C03": "A",
+        "C01": "C"
+      },
+      "attached": true,
+      "simSeconds": 62.525,
+      "instruction": "把货架上的工具箱和仪表箱依次送到车厢 A、C，不要拆臂，不要返航，停在最后一个货位。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "A"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "C"
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 A",
+            "仓库货架 S1 · 取出 C01 仪表箱",
+            "放入 C01 → 货车车厢 C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exclude",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→A",
+        "C03→C"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C02": "S2",
+        "C04": "D",
+        "C01": "A",
+        "C03": "C"
+      },
+      "attached": false,
+      "simSeconds": 82.45,
+      "instruction": "除了备件箱，把货架上其余箱子按编号从小到大依次放入车厢 A、C，拆臂返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C01"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "A"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "C"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S1 · 取出 C01 仪表箱",
+            "放入 C01 → 货车车厢 A",
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 C",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filter",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→B",
+        "C02→C"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C03": "B",
+        "C02": "C"
+      },
+      "attached": false,
+      "simSeconds": 85.183,
+      "instruction": "仅把货架上质量大于 0.5 kg 的箱子按从重到轻的顺序装入车厢 B、C，拆臂并返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "B"
+              },
+              {
+                "op": "loadCargo",
+                "id": "C02"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "C"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": []
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 B",
+            "仓库货架 S2 · 取出 C02 备件箱",
+            "放入 C02 → 货车车厢 C",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    }
+  ]
+}

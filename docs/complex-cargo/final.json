@@ -1,0 +1,1570 @@
+{
+  "summary": {
+    "valid": 31,
+    "passed": 31,
+    "faults": 133,
+    "missed": 0,
+    "impossible": 8,
+    "falseSuccess": 0
+  },
+  "good": [
+    {
+      "id": "permutation",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→B",
+        "C01→C",
+        "C02→A"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C03": "B",
+        "C01": "C",
+        "C02": "A"
+      },
+      "attached": false,
+      "simSeconds": 108.85
+    },
+    {
+      "id": "named",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C02→A",
+        "C03→B",
+        "C01→C"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C02": "A",
+        "C03": "B",
+        "C01": "C"
+      },
+      "attached": false,
+      "simSeconds": 108.85
+    },
+    {
+      "id": "range",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→A",
+        "C02→B",
+        "C01→C"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C03": "A",
+        "C02": "B",
+        "C01": "C"
+      },
+      "attached": false,
+      "simSeconds": 108.767
+    },
+    {
+      "id": "separate",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C02→C",
+        "C01→A",
+        "C03→B"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C02": "C",
+        "C01": "A",
+        "C03": "B"
+      },
+      "attached": false,
+      "simSeconds": 108.883
+    },
+    {
+      "id": "fullwidth",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C02→B",
+        "C03→A",
+        "C01→C"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C02": "B",
+        "C03": "A",
+        "C01": "C"
+      },
+      "attached": false,
+      "simSeconds": 108.85
+    },
+    {
+      "id": "heavy",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→A",
+        "C02→B",
+        "C01→C"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C03": "A",
+        "C02": "B",
+        "C01": "C"
+      },
+      "attached": false,
+      "simSeconds": 108.767
+    },
+    {
+      "id": "light",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→C",
+        "C02→A",
+        "C03→B"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C01": "C",
+        "C02": "A",
+        "C03": "B"
+      },
+      "attached": false,
+      "simSeconds": 109.3
+    },
+    {
+      "id": "two-light",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→B",
+        "C02→A"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C03": "S3",
+        "C04": "D",
+        "C01": "B",
+        "C02": "A"
+      },
+      "attached": false,
+      "simSeconds": 76.983
+    },
+    {
+      "id": "two-heavy",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→C",
+        "C02→A"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C03": "C",
+        "C02": "A"
+      },
+      "attached": false,
+      "simSeconds": 84.242
+    },
+    {
+      "id": "filter",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→B",
+        "C02→C"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C03": "B",
+        "C02": "C"
+      },
+      "attached": false,
+      "simSeconds": 85.183
+    },
+    {
+      "id": "exclude",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→A",
+        "C03→C"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C02": "S2",
+        "C04": "D",
+        "C01": "A",
+        "C03": "C"
+      },
+      "attached": false,
+      "simSeconds": 82.45
+    },
+    {
+      "id": "no-touch",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→C",
+        "C03→B"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C02": "S2",
+        "C04": "D",
+        "C01": "C",
+        "C03": "B"
+      },
+      "attached": false,
+      "simSeconds": 83.492
+    },
+    {
+      "id": "retained",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C02→C",
+        "C03→A"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C02": "C",
+        "C03": "A"
+      },
+      "attached": true,
+      "simSeconds": 74.475
+    },
+    {
+      "id": "stay",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→A",
+        "C01→C"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C02": "S2",
+        "C04": "D",
+        "C03": "A",
+        "C01": "C"
+      },
+      "attached": true,
+      "simSeconds": 62.525
+    },
+    {
+      "id": "free-slot",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C04→S4",
+        "C02→D"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C03": "S3",
+        "C04": "S4",
+        "C02": "D"
+      },
+      "attached": false,
+      "simSeconds": 84.467
+    },
+    {
+      "id": "reuse",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→A",
+        "C04→S1",
+        "C03→D"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C02": "S2",
+        "C01": "A",
+        "C04": "S1",
+        "C03": "D"
+      },
+      "attached": false,
+      "simSeconds": 96.367
+    },
+    {
+      "id": "four",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C04→S4",
+        "C01→D",
+        "C02→A",
+        "C03→B"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "S4",
+        "C01": "D",
+        "C02": "A",
+        "C03": "B"
+      },
+      "attached": false,
+      "simSeconds": 141.85
+    },
+    {
+      "id": "shuttle",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→B",
+        "C01→S1",
+        "C02→B"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C03": "S3",
+        "C04": "D",
+        "C01": "S1",
+        "C02": "B"
+      },
+      "attached": false,
+      "simSeconds": 88.433
+    },
+    {
+      "id": "swap",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→S4",
+        "C02→S1",
+        "C01→S2"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C03": "S3",
+        "C04": "D",
+        "C02": "S1",
+        "C01": "S2"
+      },
+      "attached": false,
+      "simSeconds": 87.892
+    },
+    {
+      "id": "round-trip",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→A",
+        "C02→B",
+        "C03→C",
+        "C01→S1",
+        "C02→S2",
+        "C03→S3"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C01": "S1",
+        "C02": "S2",
+        "C03": "S3"
+      },
+      "attached": false,
+      "simSeconds": 181.975
+    },
+    {
+      "id": "reverse",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→C",
+        "C02→B",
+        "C01→A",
+        "C01→S1",
+        "C02→S2",
+        "C03→S3"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C01": "S1",
+        "C02": "S2",
+        "C03": "S3"
+      },
+      "attached": false,
+      "simSeconds": 180.8
+    },
+    {
+      "id": "back-list",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→B",
+        "C02→A",
+        "C02→S2",
+        "C01→S1"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C03": "S3",
+        "C04": "D",
+        "C02": "S2",
+        "C01": "S1"
+      },
+      "attached": false,
+      "simSeconds": 117.083
+    },
+    {
+      "id": "recheck",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C01→A",
+        "C02→B"
+      ],
+      "queries": [
+        1
+      ],
+      "holds": [],
+      "places": {
+        "C03": "S3",
+        "C04": "D",
+        "C01": "A",
+        "C02": "B"
+      },
+      "attached": false,
+      "simSeconds": 76.933
+    },
+    {
+      "id": "branch-after-drop",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C04→S4",
+        "C03→D"
+      ],
+      "queries": [
+        1
+      ],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C02": "S2",
+        "C04": "S4",
+        "C03": "D"
+      },
+      "attached": false,
+      "simSeconds": 84.942
+    },
+    {
+      "id": "conditional",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→C"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C02": "S2",
+        "C04": "D",
+        "C03": "C"
+      },
+      "attached": false,
+      "simSeconds": 58.358
+    },
+    {
+      "id": "conditional-free",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C02→B"
+      ],
+      "queries": [
+        0
+      ],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C03": "S3",
+        "C04": "D",
+        "C02": "B"
+      },
+      "attached": false,
+      "simSeconds": 52.933
+    },
+    {
+      "id": "pause",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C02→B",
+        "C03→C"
+      ],
+      "queries": [],
+      "holds": [
+        {
+          "after": 1,
+          "held": 2
+        }
+      ],
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C02": "B",
+        "C03": "C"
+      },
+      "attached": false,
+      "simSeconds": 87.458
+    },
+    {
+      "id": "reused-truck",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→A",
+        "C03→C"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C02": "S2",
+        "C04": "D",
+        "C03": "C"
+      },
+      "attached": false,
+      "simSeconds": 65.808
+    },
+    {
+      "id": "abbreviated",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C02→C",
+        "C03→A",
+        "C01→B"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C04": "D",
+        "C02": "C",
+        "C03": "A",
+        "C01": "B"
+      },
+      "attached": false,
+      "simSeconds": 108.875
+    },
+    {
+      "id": "mixed-priority",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→A",
+        "C01→B"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C02": "S2",
+        "C04": "D",
+        "C03": "A",
+        "C01": "B"
+      },
+      "attached": false,
+      "simSeconds": 81.167
+    },
+    {
+      "id": "remaining",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C03→A",
+        "C02→B"
+      ],
+      "queries": [],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C03": "A",
+        "C02": "B"
+      },
+      "attached": false,
+      "simSeconds": 83.383
+    }
+  ],
+  "faults": [
+    {
+      "id": "permutation",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C02→A，请在全部交付后再拆臂"
+    },
+    {
+      "id": "permutation",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→B，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "permutation",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 C，请核对 C03→B"
+    },
+    {
+      "id": "permutation",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→B，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "named",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C01→C，请在全部交付后再拆臂"
+    },
+    {
+      "id": "named",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C02 不能交付到 B，请核对 C02→A"
+    },
+    {
+      "id": "named",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 A，请核对 C03→B"
+    },
+    {
+      "id": "range",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C01→C，请在全部交付后再拆臂"
+    },
+    {
+      "id": "range",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "range",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 B，请核对 C03→A"
+    },
+    {
+      "id": "range",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "separate",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C03→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "separate",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→C，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "separate",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C02 不能交付到 A，请核对 C02→C"
+    },
+    {
+      "id": "separate",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→C，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "fullwidth",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C01→C，请在全部交付后再拆臂"
+    },
+    {
+      "id": "fullwidth",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→B，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "fullwidth",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C02 不能交付到 A，请核对 C02→B"
+    },
+    {
+      "id": "fullwidth",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→B，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "heavy",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C01→C，请在全部交付后再拆臂"
+    },
+    {
+      "id": "heavy",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "heavy",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 B，请核对 C03→A"
+    },
+    {
+      "id": "heavy",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "light",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C03→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "light",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→C，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "light",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C01 不能交付到 A，请核对 C01→C"
+    },
+    {
+      "id": "light",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→C，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "two-light",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C02→A，请在全部交付后再拆臂"
+    },
+    {
+      "id": "two-light",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→B，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "two-light",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C01 不能交付到 A，请核对 C01→B"
+    },
+    {
+      "id": "two-light",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→B，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "two-light",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→B，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "two-heavy",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C02→A，请在全部交付后再拆臂"
+    },
+    {
+      "id": "two-heavy",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→C，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "two-heavy",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 A，请核对 C03→C"
+    },
+    {
+      "id": "two-heavy",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→C，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "two-heavy",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→C，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "filter",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C02→C，请在全部交付后再拆臂"
+    },
+    {
+      "id": "filter",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→B，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "filter",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 C，请核对 C03→B"
+    },
+    {
+      "id": "filter",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→B，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "filter",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→B，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "exclude",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C03→C，请在全部交付后再拆臂"
+    },
+    {
+      "id": "exclude",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→A，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "exclude",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C01 不能交付到 C，请核对 C01→A"
+    },
+    {
+      "id": "exclude",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→A，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "exclude",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "no-touch",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C03→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "no-touch",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→C，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "no-touch",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C01 不能交付到 B，请核对 C01→C"
+    },
+    {
+      "id": "no-touch",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→C，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "no-touch",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→C，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "retained",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C03→A，请在全部交付后再返航"
+    },
+    {
+      "id": "retained",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→C，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "retained",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C02 不能交付到 A，请核对 C02→C"
+    },
+    {
+      "id": "retained",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→C，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "retained",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→C，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "retained",
+      "name": "错误拆臂",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 要求保留机械臂，不能拆臂"
+    },
+    {
+      "id": "stay",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 尚未交付 C01→C。分批执行时请设置 more=true"
+    },
+    {
+      "id": "stay",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "stay",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 C，请核对 C03→A"
+    },
+    {
+      "id": "stay",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "stay",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "stay",
+      "name": "错误拆臂",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 要求保留机械臂，不能拆臂"
+    },
+    {
+      "id": "stay",
+      "name": "错误返航",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 要求留在现场，不能返航"
+    },
+    {
+      "id": "free-slot",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C02→D，请在全部交付后再拆臂"
+    },
+    {
+      "id": "free-slot",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · 目标货位已占用，不能叠放"
+    },
+    {
+      "id": "free-slot",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C04 不能交付到 D，请核对 C04→S4"
+    },
+    {
+      "id": "free-slot",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C04→S4，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "free-slot",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 5 个动作 · 目标货位已占用，不能叠放"
+    },
+    {
+      "id": "reuse",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C03→D，请在全部交付后再拆臂"
+    },
+    {
+      "id": "reuse",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · 目标货位已占用，不能叠放"
+    },
+    {
+      "id": "reuse",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C01 不能交付到 S1，请核对 C01→A"
+    },
+    {
+      "id": "reuse",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→A，请核对 C04 的箱号和来源"
+    },
+    {
+      "id": "reuse",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 5 个动作 · 目标货位已占用，不能叠放"
+    },
+    {
+      "id": "four",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 8 个动作 · 尚未交付 C03→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "four",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · 目标货位已占用，不能叠放"
+    },
+    {
+      "id": "four",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C04 不能交付到 D，请核对 C04→S4"
+    },
+    {
+      "id": "four",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C04→S4，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "shuttle",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C02→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "shuttle",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 7 个动作 · 目标货位已占用，不能叠放"
+    },
+    {
+      "id": "shuttle",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 7 个动作 · 目标货位已占用，不能叠放"
+    },
+    {
+      "id": "swap",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C01→S2，请在全部交付后再拆臂"
+    },
+    {
+      "id": "swap",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · 目标货位已占用，不能叠放"
+    },
+    {
+      "id": "swap",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C01 不能交付到 S1，请核对 C01→S4"
+    },
+    {
+      "id": "swap",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→S4，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "swap",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 5 个动作 · 目标货位已占用，不能叠放"
+    },
+    {
+      "id": "round-trip",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 12 个动作 · 尚未交付 C03→S3，请在全部交付后再拆臂"
+    },
+    {
+      "id": "round-trip",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "round-trip",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C01 不能交付到 B，请核对 C01→A"
+    },
+    {
+      "id": "round-trip",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "reverse",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 12 个动作 · 尚未交付 C03→S3，请在全部交付后再拆臂"
+    },
+    {
+      "id": "reverse",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→C，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "reverse",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 B，请核对 C03→C"
+    },
+    {
+      "id": "reverse",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→C，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "back-list",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 8 个动作 · 尚未交付 C01→S1，请在全部交付后再拆臂"
+    },
+    {
+      "id": "back-list",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→B，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "back-list",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C01 不能交付到 A，请核对 C01→B"
+    },
+    {
+      "id": "back-list",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→B，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "back-list",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→B，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "recheck",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C02→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "recheck",
+      "name": "跳过查询或悬停",
+      "blocked": true,
+      "reason": "任务核对 · 第 1 次交付后必须重新读取库存。请将 run_plan 截至该次卸货并设置 more=true，收到新库存后再继续"
+    },
+    {
+      "id": "recheck",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C01→A，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "branch-after-drop",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C03→D，请在全部交付后再拆臂"
+    },
+    {
+      "id": "branch-after-drop",
+      "name": "跳过查询或悬停",
+      "blocked": true,
+      "reason": "任务核对 · 第 1 次交付后必须重新读取库存。请将 run_plan 截至该次卸货并设置 more=true，收到新库存后再继续"
+    },
+    {
+      "id": "branch-after-drop",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C04→S4，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "branch-after-drop",
+      "name": "错误分支",
+      "blocked": true,
+      "reason": "任务核对 · 第 5 个动作 · C03 不能交付到 A，请核对 C03→D"
+    },
+    {
+      "id": "conditional",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 尚未交付 C03→C，请在全部交付后再拆臂"
+    },
+    {
+      "id": "conditional",
+      "name": "跳过查询或悬停",
+      "blocked": true,
+      "reason": "任务核对 · 首次取货前请先安装机械臂并调用 find_cargo 读取库存"
+    },
+    {
+      "id": "conditional",
+      "name": "错误分支",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 A，请核对 C03→C"
+    },
+    {
+      "id": "conditional-free",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 尚未交付 C02→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "conditional-free",
+      "name": "跳过查询或悬停",
+      "blocked": true,
+      "reason": "任务核对 · 首次取货前请先安装机械臂并调用 find_cargo 读取库存"
+    },
+    {
+      "id": "conditional-free",
+      "name": "错误分支",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C02 不能交付到 A，请核对 C02→B"
+    },
+    {
+      "id": "pause",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 5 个动作 · 尚未交付 C03→C，请在全部交付后再拆臂"
+    },
+    {
+      "id": "pause",
+      "name": "跳过查询或悬停",
+      "blocked": true,
+      "reason": "任务核对 · 第 1 次交付后需在货位原地悬停 2 秒，请添加 hover 动作"
+    },
+    {
+      "id": "pause",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→B，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "reused-truck",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C03→C，请在全部交付后再拆臂"
+    },
+    {
+      "id": "reused-truck",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 C，请核对 C03→A"
+    },
+    {
+      "id": "reused-truck",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "abbreviated",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 6 个动作 · 尚未交付 C01→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "abbreviated",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→C，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "abbreviated",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C02 不能交付到 A，请核对 C02→C"
+    },
+    {
+      "id": "abbreviated",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C02→C，请核对 C03 的箱号和来源"
+    },
+    {
+      "id": "mixed-priority",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C01→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "mixed-priority",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "mixed-priority",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 B，请核对 C03→A"
+    },
+    {
+      "id": "mixed-priority",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C01 的箱号和来源"
+    },
+    {
+      "id": "mixed-priority",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "remaining",
+      "name": "漏搬最后一箱",
+      "blocked": true,
+      "reason": "任务核对 · 第 4 个动作 · 尚未交付 C02→B，请在全部交付后再拆臂"
+    },
+    {
+      "id": "remaining",
+      "name": "前两件乱序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "remaining",
+      "name": "交换货位",
+      "blocked": true,
+      "reason": "任务核对 · 第 3 个动作 · C03 不能交付到 B，请核对 C03→A"
+    },
+    {
+      "id": "remaining",
+      "name": "交换箱号，保持货位顺序",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C02 的箱号和来源"
+    },
+    {
+      "id": "remaining",
+      "name": "换成别的箱子",
+      "blocked": true,
+      "reason": "任务核对 · 第 2 个动作 · 下一件应为 C03→A，请核对 C01 的箱号和来源"
+    }
+  ],
+  "blocked": [
+    {
+      "id": "occupied",
+      "blocked": true,
+      "reason": "任务核对 · D 已由 C04 占用，请先腾空该货位"
+    },
+    {
+      "id": "stack",
+      "blocked": true,
+      "reason": "任务核对 · 箱数、箱号及货位数量不匹配，请逐箱指定取放位置"
+    },
+    {
+      "id": "unknown",
+      "blocked": true,
+      "reason": "任务核对 · C05 不存在或要求保留，请核对箱号"
+    },
+    {
+      "id": "missing-slot",
+      "blocked": true,
+      "reason": "任务核对 · 箱数、箱号及货位数量不匹配，请逐箱指定取放位置"
+    },
+    {
+      "id": "wrong-source",
+      "blocked": true,
+      "reason": "任务核对 · C01 不在指定来源或不符合筛选条件"
+    },
+    {
+      "id": "too-many",
+      "blocked": true,
+      "reason": "任务核对 · 来源中没有足够的可选货物"
+    },
+    {
+      "id": "wrong-pad",
+      "blocked": true,
+      "reason": "任务核对 · 目标货位 E 不存在"
+    },
+    {
+      "id": "no-space",
+      "blocked": true,
+      "reason": "任务核对 · S1 已由 C01 占用，请先腾空该货位"
+    }
+  ]
+}

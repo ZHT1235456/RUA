@@ -1,0 +1,4981 @@
+{
+  "summary": {
+    "seed": 2018,
+    "density": 1,
+    "valid": 60,
+    "passed": 60,
+    "faults": 330,
+    "missed": 0,
+    "impossible": 16,
+    "falseSuccess": 0,
+    "grounded": 0
+  },
+  "obstructed": [],
+  "good": [
+    {
+      "id": "takeoff",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 12.083,
+      "distance": 16,
+      "maxSpeed": 4.9239,
+      "maxHeight": 12,
+      "minClearance": 3.1,
+      "samples": 1450,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            12,
+            0
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "vertical",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 13.3,
+      "distance": 16,
+      "maxSpeed": 4.9239,
+      "maxHeight": 12,
+      "minClearance": 3.1,
+      "samples": 1596,
+      "visits": [
+        {
+          "p": [
+            0,
+            12,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            7,
+            0
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "ramp",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 25.8,
+      "distance": 66.1,
+      "maxSpeed": 6.8,
+      "maxHeight": 18,
+      "minClearance": 3.1,
+      "samples": 3096,
+      "visits": [
+        {
+          "p": [
+            0,
+            18,
+            0
+          ],
+          "hold": 1
+        },
+        {
+          "p": [
+            0,
+            18,
+            20
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            6,
+            20
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "north-road",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 33.2,
+      "distance": 88,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 2.65,
+      "samples": 3984,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            12
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            33
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            44
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "handoff",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 13.367,
+      "distance": 23,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 1604,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            20
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            3,
+            4,
+            20
+          ],
+          "hold": 4
+        }
+      ]
+    },
+    {
+      "id": "rectangle-stop",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 34.333,
+      "distance": 88,
+      "maxSpeed": 6.8,
+      "maxHeight": 20,
+      "minClearance": 3.1,
+      "samples": 4120,
+      "visits": [
+        {
+          "p": [
+            0,
+            20,
+            0
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            12,
+            20,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            20,
+            16
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            20,
+            16
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            20,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "stair-step",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 21.3,
+      "distance": 42.974,
+      "maxSpeed": 6.8,
+      "maxHeight": 10,
+      "minClearance": 3.1,
+      "samples": 2556,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            10
+          ],
+          "hold": 1
+        },
+        {
+          "p": [
+            0,
+            10,
+            10
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            10,
+            18
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "slow-return",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 53.733,
+      "distance": 52,
+      "maxSpeed": 2,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 6448,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            26
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 3
+        }
+      ]
+    },
+    {
+      "id": "south-west",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 21.583,
+      "distance": 54.1,
+      "maxSpeed": 6.8,
+      "maxHeight": 18,
+      "minClearance": 3.1,
+      "samples": 2590,
+      "visits": [
+        {
+          "p": [
+            0,
+            18,
+            0
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            18,
+            -12
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            -8,
+            18,
+            -12
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "decimal",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 12.667,
+      "distance": 17.906,
+      "maxSpeed": 4.8948,
+      "maxHeight": 6.5,
+      "minClearance": 3.1,
+      "samples": 1520,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            7.5
+          ],
+          "hold": 1.5
+        },
+        {
+          "p": [
+            0,
+            6.5,
+            7.5
+          ],
+          "hold": 2.5
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "stations",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 32.2,
+      "distance": 88,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 2.65,
+      "samples": 3864,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            12
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            33
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            44
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "bridge-stop",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 47.233,
+      "distance": 66,
+      "maxSpeed": 3,
+      "maxHeight": 4,
+      "minClearance": 2.65,
+      "samples": 5668,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            33
+          ],
+          "hold": 5
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 30.208,
+      "distance": 84.706,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 0.3389,
+      "samples": 3625,
+      "visits": [
+        {
+          "p": [
+            24,
+            4,
+            24
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            5,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "detour",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 27.833,
+      "distance": 87.979,
+      "maxSpeed": 6.7565,
+      "maxHeight": 9,
+      "minClearance": 0.8197,
+      "samples": 3340,
+      "visits": [
+        {
+          "p": [
+            0,
+            9,
+            42
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "roof-watch",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 39.225,
+      "distance": 116.392,
+      "maxSpeed": 6.8,
+      "maxHeight": 21.371,
+      "minClearance": 1.0858,
+      "samples": 4707,
+      "visits": [
+        {
+          "p": [
+            -21,
+            21,
+            36
+          ],
+          "hold": 4
+        },
+        {
+          "p": [
+            0,
+            20,
+            45
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "reverse-route",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 38.517,
+      "distance": 92,
+      "maxSpeed": 6.8,
+      "maxHeight": 18,
+      "minClearance": 3.1,
+      "samples": 4622,
+      "visits": [
+        {
+          "p": [
+            0,
+            18,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            18,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            18,
+            20
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            18,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            18,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "id": "shuttle",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 51.7,
+      "distance": 144,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 6204,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "id": "road-video",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 53.483,
+      "distance": 88,
+      "maxSpeed": 3,
+      "maxHeight": 4,
+      "minClearance": 2.65,
+      "samples": 6418,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            44
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "overpass",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 16.417,
+      "distance": 61.397,
+      "maxSpeed": 6.2017,
+      "maxHeight": 22.136,
+      "minClearance": 3.1,
+      "samples": 1970,
+      "visits": [
+        {
+          "p": [
+            0,
+            20,
+            44
+          ],
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "id": "turning-path",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 40.225,
+      "distance": 89.903,
+      "maxSpeed": 4,
+      "maxHeight": 23.521,
+      "minClearance": 3.1,
+      "samples": 4827,
+      "visits": [
+        {
+          "p": [
+            0,
+            22,
+            16
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "ceiling",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 28.158,
+      "distance": 84.035,
+      "maxSpeed": 6.8,
+      "maxHeight": 5,
+      "minClearance": 1.65,
+      "samples": 3379,
+      "visits": [
+        {
+          "p": [
+            0,
+            5,
+            22
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            5,
+            42
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "overlook",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 12.683,
+      "distance": 31.551,
+      "maxSpeed": 6.7999,
+      "maxHeight": 4.67,
+      "minClearance": 1.0327,
+      "samples": 1522,
+      "visits": [
+        {
+          "p": [
+            9.6,
+            4.67,
+            12.5
+          ],
+          "hold": 3,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "two-sides",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 19.267,
+      "distance": 39.882,
+      "maxSpeed": 6.5507,
+      "maxHeight": 4.849,
+      "minClearance": 0.1815,
+      "samples": 2312,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            12.625,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "three-sides",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 20.75,
+      "distance": 37.695,
+      "maxSpeed": 6.7999,
+      "maxHeight": 4.67,
+      "minClearance": 0.6952,
+      "samples": 2490,
+      "visits": [
+        {
+          "p": [
+            9.6,
+            3,
+            8.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            9.6,
+            4.67,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "bridge-above-below",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 32.667,
+      "distance": 82.627,
+      "maxSpeed": 6.8,
+      "maxHeight": 13.45,
+      "minClearance": 0.6987,
+      "samples": 3920,
+      "visits": [
+        {
+          "p": [
+            0.25,
+            5.3,
+            33
+          ],
+          "hold": 3,
+          "id": 137
+        },
+        {
+          "p": [
+            0.25,
+            13.45,
+            33
+          ],
+          "hold": 3,
+          "id": 137
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "bridge-faces",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 19.433,
+      "distance": 45.702,
+      "maxSpeed": 6.8,
+      "maxHeight": 14.784,
+      "minClearance": 1.0239,
+      "samples": 2332,
+      "visits": [
+        {
+          "p": [
+            0.25,
+            9.375,
+            28.7
+          ],
+          "hold": 2,
+          "id": 137
+        },
+        {
+          "p": [
+            0.25,
+            9.375,
+            37.3
+          ],
+          "hold": 2,
+          "id": 137
+        }
+      ]
+    },
+    {
+      "id": "vents",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 26.075,
+      "distance": 54.988,
+      "maxSpeed": 5.6975,
+      "maxHeight": 16.36,
+      "minClearance": 0.7101,
+      "samples": 3129,
+      "visits": [
+        {
+          "p": [
+            15.3,
+            16.36,
+            0
+          ],
+          "hold": 2,
+          "id": 19
+        },
+        {
+          "p": [
+            15.3,
+            16.36,
+            6
+          ],
+          "hold": 2,
+          "id": 29
+        },
+        {
+          "p": [
+            15.3,
+            16.36,
+            12
+          ],
+          "hold": 2,
+          "id": 39
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "trees",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 22.633,
+      "distance": 48.043,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 1.2232,
+      "samples": 2716,
+      "visits": [
+        {
+          "p": [
+            -7.148,
+            3.141,
+            -8
+          ],
+          "hold": 2,
+          "id": 170
+        },
+        {
+          "p": [
+            -6.753,
+            3.915,
+            -15
+          ],
+          "hold": 2,
+          "id": 171
+        },
+        {
+          "p": [
+            -7.185,
+            3.068,
+            -22
+          ],
+          "hold": 2,
+          "id": 172
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 45.3,
+      "distance": 137.269,
+      "maxSpeed": 6.8,
+      "maxHeight": 15.54,
+      "minClearance": 1.3496,
+      "samples": 5436,
+      "visits": [
+        {
+          "p": [
+            16.25,
+            8,
+            -28
+          ],
+          "hold": 3,
+          "id": 156
+        },
+        {
+          "p": [
+            31,
+            8,
+            -47.25
+          ],
+          "hold": 2,
+          "id": 156
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "mix",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 25.175,
+      "distance": 55.183,
+      "maxSpeed": 6.5507,
+      "maxHeight": 16.36,
+      "minClearance": 0.7101,
+      "samples": 3021,
+      "visits": [
+        {
+          "p": [
+            15.3,
+            16.36,
+            0
+          ],
+          "hold": 2,
+          "id": 19
+        },
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 3,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "revisit",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 26.983,
+      "distance": 71.471,
+      "maxSpeed": 6.8,
+      "maxHeight": 5.3,
+      "minClearance": 1.35,
+      "samples": 3238,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0.25,
+            5.3,
+            33
+          ],
+          "hold": 2,
+          "id": 137
+        },
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "tree-roof",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 27.708,
+      "distance": 75.772,
+      "maxSpeed": 6.8,
+      "maxHeight": 9.45,
+      "minClearance": 0.571,
+      "samples": 3325,
+      "visits": [
+        {
+          "p": [
+            -11,
+            8.532,
+            -8
+          ],
+          "hold": 2,
+          "id": 170
+        },
+        {
+          "p": [
+            11.6,
+            9.45,
+            21
+          ],
+          "hold": 3,
+          "id": 8
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "visible-return",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "truck",
+          "block",
+          "shelf",
+          "wall"
+        ],
+        "truncated": false
+      },
+      "seconds": 11.1,
+      "distance": 28.318,
+      "maxSpeed": 6.5507,
+      "maxHeight": 4,
+      "minClearance": 1.4236,
+      "samples": 1332,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "visible-stay",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "pallet",
+          "block"
+        ],
+        "truncated": false
+      },
+      "seconds": 6.342,
+      "distance": 15.775,
+      "maxSpeed": 6.7999,
+      "maxHeight": 4.67,
+      "minClearance": 1.0327,
+      "samples": 761,
+      "visits": [
+        {
+          "p": [
+            9.6,
+            4.67,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        }
+      ]
+    },
+    {
+      "id": "visible-route",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "truck",
+          "block",
+          "shelf",
+          "wall"
+        ],
+        "truncated": false
+      },
+      "seconds": 17.967,
+      "distance": 44.183,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 1.4236,
+      "samples": 2156,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            20
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "visible-bypass",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "pallet",
+          "block"
+        ],
+        "truncated": false
+      },
+      "seconds": 11.683,
+      "distance": 31.551,
+      "maxSpeed": 6.7999,
+      "maxHeight": 4.67,
+      "minClearance": 1.0327,
+      "samples": 1402,
+      "visits": [
+        {
+          "p": [
+            9.6,
+            4.67,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "turns": 1,
+        "ok": true
+      },
+      "seconds": 40.642,
+      "distance": 104.081,
+      "maxSpeed": 4,
+      "maxHeight": 22,
+      "minClearance": 3.1,
+      "samples": 4877,
+      "visits": [
+        {
+          "p": [
+            0,
+            22,
+            20
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            22,
+            20
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "orbit-office",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "turns": 1.001,
+        "ok": true
+      },
+      "seconds": 44.867,
+      "distance": 227.92,
+      "maxSpeed": 6.7998,
+      "maxHeight": 26,
+      "minClearance": 0.8043,
+      "samples": 5384,
+      "visits": [
+        {
+          "p": [
+            31,
+            26,
+            -4
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            31,
+            26,
+            -4
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "orbit-repeat",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "turns": 2,
+        "ok": true
+      },
+      "seconds": 25.675,
+      "distance": 91.555,
+      "maxSpeed": 6.8,
+      "maxHeight": 19,
+      "minClearance": 3.1,
+      "samples": 3081,
+      "visits": [
+        {
+          "p": [
+            0,
+            19,
+            6
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            19,
+            6
+          ],
+          "hold": 3
+        }
+      ]
+    },
+    {
+      "id": "perimeter",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "edges": 4,
+        "ok": true,
+        "deviation": 0
+      },
+      "seconds": 41.767,
+      "distance": 142.379,
+      "maxSpeed": 6.8,
+      "maxHeight": 22,
+      "minClearance": 3.1,
+      "samples": 5012,
+      "visits": [
+        {
+          "p": [
+            -10,
+            22,
+            5
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            -10,
+            22,
+            5
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "perimeter-reverse",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "edges": 4,
+        "ok": true,
+        "deviation": 0
+      },
+      "seconds": 62.542,
+      "distance": 221.431,
+      "maxSpeed": 6.8,
+      "maxHeight": 24,
+      "minClearance": 3.1,
+      "samples": 7505,
+      "visits": [
+        {
+          "p": [
+            10,
+            24,
+            -4
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            10,
+            24,
+            -4
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "survey",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "edges": 7,
+        "ok": true,
+        "deviation": 0
+      },
+      "seconds": 53.233,
+      "distance": 169.798,
+      "maxSpeed": 6.8,
+      "maxHeight": 22,
+      "minClearance": 3.1,
+      "samples": 6388,
+      "visits": [
+        {
+          "p": [
+            -12,
+            22,
+            7
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            -12,
+            22,
+            25
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "survey-roof",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "edges": 9,
+        "ok": true,
+        "deviation": 0
+      },
+      "seconds": 140.875,
+      "distance": 308.076,
+      "maxSpeed": 4,
+      "maxHeight": 26,
+      "minClearance": 1.1265,
+      "samples": 16905,
+      "visits": [
+        {
+          "p": [
+            15,
+            26,
+            -48
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            47,
+            26,
+            -8
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "survey-edge",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "edges": 9,
+        "ok": true,
+        "deviation": 0
+      },
+      "seconds": 61.933,
+      "distance": 199.298,
+      "maxSpeed": 6.8,
+      "maxHeight": 26,
+      "minClearance": 3.1,
+      "samples": 7432,
+      "visits": [
+        {
+          "p": [
+            -32,
+            26,
+            4.5
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            -12,
+            26,
+            27.5
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "standby",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 8,
+      "distance": 0,
+      "maxSpeed": 0,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 960,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 8
+        }
+      ]
+    },
+    {
+      "id": "elevator",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 15.642,
+      "distance": 24,
+      "maxSpeed": 6.0306,
+      "maxHeight": 16,
+      "minClearance": 3.1,
+      "samples": 1877,
+      "visits": [
+        {
+          "p": [
+            0,
+            16,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            6,
+            0
+          ],
+          "hold": 4
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "survey-offset",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 25.65,
+      "distance": 61.915,
+      "maxSpeed": 6.8,
+      "maxHeight": 18,
+      "minClearance": 3.1,
+      "samples": 3078,
+      "visits": [
+        {
+          "p": [
+            0,
+            18,
+            12
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            8,
+            18,
+            12
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            8,
+            18,
+            21
+          ],
+          "hold": 1
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "switch-frame",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 22.575,
+      "distance": 51.107,
+      "maxSpeed": 6.8,
+      "maxHeight": 18,
+      "minClearance": 3.1,
+      "samples": 2709,
+      "visits": [
+        {
+          "p": [
+            0,
+            16,
+            0
+          ],
+          "hold": 1
+        },
+        {
+          "p": [
+            -12,
+            18,
+            8
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            -12,
+            18,
+            2
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "reverse-relative",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 37.183,
+      "distance": 92,
+      "maxSpeed": 6.8,
+      "maxHeight": 20,
+      "minClearance": 3.1,
+      "samples": 4462,
+      "visits": [
+        {
+          "p": [
+            0,
+            20,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            20,
+            18
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            20,
+            18
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            20,
+            18
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            20,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "split-speed",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "legSpeeds": [
+        4,
+        1.5
+      ],
+      "seconds": 42.8,
+      "distance": 44,
+      "maxSpeed": 4,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 5136,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            22
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "id": "shuttle-high",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 37.567,
+      "distance": 107.331,
+      "maxSpeed": 6.8,
+      "maxHeight": 16,
+      "minClearance": 3.1,
+      "samples": 4508,
+      "visits": [
+        {
+          "p": [
+            0,
+            16,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            16,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "id": "level-marker",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 20.958,
+      "distance": 57,
+      "maxSpeed": 6.8,
+      "maxHeight": 26,
+      "minClearance": 3.1,
+      "samples": 2515,
+      "visits": [
+        {
+          "p": [
+            0,
+            26,
+            0
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            26,
+            35
+          ],
+          "hold": 5
+        }
+      ]
+    },
+    {
+      "id": "wait-depart",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 13.433,
+      "distance": 17.889,
+      "maxSpeed": 5.2064,
+      "maxHeight": 8,
+      "minClearance": 3.1,
+      "samples": 1612,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            8,
+            8
+          ],
+          "hold": 4
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "straight-video",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 33.358,
+      "distance": 36,
+      "maxSpeed": 2,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 4003,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            18
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "pair-east",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 37.542,
+      "distance": 93.035,
+      "maxSpeed": 6.7761,
+      "maxHeight": 5.503,
+      "minClearance": 0.1792,
+      "samples": 4505,
+      "visits": [
+        {
+          "p": [
+            12.625,
+            3,
+            12.5
+          ],
+          "hold": 3,
+          "id": 99
+        },
+        {
+          "p": [
+            14.025,
+            3,
+            35
+          ],
+          "hold": 3,
+          "id": 100
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "inspect-exit",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 22.367,
+      "distance": 55.403,
+      "maxSpeed": 6.8,
+      "maxHeight": 20,
+      "minClearance": 0.7101,
+      "samples": 2684,
+      "visits": [
+        {
+          "p": [
+            15.3,
+            16.36,
+            0
+          ],
+          "hold": 2,
+          "id": 19
+        },
+        {
+          "p": [
+            0,
+            20,
+            8
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "visible-climb",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "truck",
+          "block",
+          "shelf",
+          "wall"
+        ],
+        "truncated": false
+      },
+      "seconds": 16.575,
+      "distance": 33.838,
+      "maxSpeed": 6.67,
+      "maxHeight": 8,
+      "minClearance": 1.4236,
+      "samples": 1989,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            6.575,
+            8,
+            12.5
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "survey-north",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "edges": 9,
+        "ok": true,
+        "deviation": 0
+      },
+      "seconds": 69.825,
+      "distance": 224.027,
+      "maxSpeed": 6.8,
+      "maxHeight": 25,
+      "minClearance": 3.1,
+      "samples": 8379,
+      "visits": [
+        {
+          "p": [
+            -11,
+            25,
+            2
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            11,
+            25,
+            30
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "track-bridge",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "turns": 1,
+        "ok": true
+      },
+      "locked": 1685,
+      "trackingTicks": 1685,
+      "seconds": 41.625,
+      "distance": 170.921,
+      "maxSpeed": 6.8,
+      "maxHeight": 20,
+      "minClearance": 1.6468,
+      "samples": 4995,
+      "visits": [
+        {
+          "p": [
+            0.25,
+            20,
+            45
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0.25,
+            20,
+            45
+          ],
+          "hold": 0.25,
+          "id": 137
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "track-vent",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "turns": 2.001,
+        "ok": true
+      },
+      "locked": 3670,
+      "trackingTicks": 3670,
+      "seconds": 64.5,
+      "distance": 140.238,
+      "maxSpeed": 3,
+      "maxHeight": 24,
+      "minClearance": 3.1,
+      "samples": 7740,
+      "visits": [
+        {
+          "p": [
+            15.3,
+            24,
+            7
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            15.3,
+            24,
+            7
+          ],
+          "hold": 0.25,
+          "id": 19
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    }
+  ],
+  "bad": [
+    {
+      "id": "takeoff",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,0] 需要连续停留 2 秒"
+    },
+    {
+      "id": "takeoff",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "takeoff",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,0] 需要连续停留 2 秒"
+    },
+    {
+      "id": "takeoff",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,12,0] 停留至少 3 秒"
+    },
+    {
+      "id": "takeoff",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,0] 停留至少 2 秒"
+    },
+    {
+      "id": "takeoff",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,0] 停留至少 2 秒"
+    },
+    {
+      "id": "vertical",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,12,0] 停留至少 2 秒"
+    },
+    {
+      "id": "vertical",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "vertical",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,12,0] 需要连续停留 2 秒"
+    },
+    {
+      "id": "vertical",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,7,0] 停留至少 3 秒"
+    },
+    {
+      "id": "vertical",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,12,0] 停留至少 2 秒"
+    },
+    {
+      "id": "vertical",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,12,0] 停留至少 2 秒"
+    },
+    {
+      "id": "ramp",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,0] 停留至少 1 秒"
+    },
+    {
+      "id": "ramp",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "ramp",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,18,0] 需要连续停留 1 秒"
+    },
+    {
+      "id": "ramp",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,18,20] 停留至少 2 秒"
+    },
+    {
+      "id": "ramp",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,0] 停留至少 1 秒"
+    },
+    {
+      "id": "ramp",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,0] 停留至少 1 秒"
+    },
+    {
+      "id": "north-road",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,12] 停留至少 2 秒"
+    },
+    {
+      "id": "north-road",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "north-road",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,12] 需要连续停留 2 秒"
+    },
+    {
+      "id": "north-road",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,4,33] 停留至少 3 秒"
+    },
+    {
+      "id": "north-road",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,12] 停留至少 2 秒"
+    },
+    {
+      "id": "north-road",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,12] 停留至少 2 秒"
+    },
+    {
+      "id": "handoff",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,20] 停留至少 2 秒"
+    },
+    {
+      "id": "handoff",
+      "reason": "多返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 3 个动作 · 最后一个指定目标之后还有多余的飞行动作"
+    },
+    {
+      "id": "handoff",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,20] 需要连续停留 2 秒"
+    },
+    {
+      "id": "handoff",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,20] 停留至少 2 秒"
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,20,0] 停留至少 0.1 秒"
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 在 [12,20,0] 需要连续停留 2 秒"
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [12,20,0] 停留至少 2 秒"
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,20,0] 停留至少 0.1 秒"
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,20,0] 停留至少 0.1 秒"
+    },
+    {
+      "id": "stair-step",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,10] 停留至少 1 秒"
+    },
+    {
+      "id": "stair-step",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "stair-step",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,10] 需要连续停留 1 秒"
+    },
+    {
+      "id": "stair-step",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,10,10] 停留至少 2 秒"
+    },
+    {
+      "id": "stair-step",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,10] 停留至少 1 秒"
+    },
+    {
+      "id": "stair-step",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,10] 停留至少 1 秒"
+    },
+    {
+      "id": "slow-return",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,26] 停留至少 2 秒"
+    },
+    {
+      "id": "slow-return",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 3 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "slow-return",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,26] 需要连续停留 2 秒"
+    },
+    {
+      "id": "slow-return",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,26] 停留至少 2 秒"
+    },
+    {
+      "id": "south-west",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,0] 停留至少 0.1 秒"
+    },
+    {
+      "id": "south-west",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "south-west",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 在 [0,18,-12] 需要连续停留 2 秒"
+    },
+    {
+      "id": "south-west",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,18,-12] 停留至少 2 秒"
+    },
+    {
+      "id": "south-west",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,0] 停留至少 0.1 秒"
+    },
+    {
+      "id": "south-west",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,0] 停留至少 0.1 秒"
+    },
+    {
+      "id": "decimal",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,7.5] 停留至少 1.5 秒"
+    },
+    {
+      "id": "decimal",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "decimal",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,7.5] 需要连续停留 1.5 秒"
+    },
+    {
+      "id": "decimal",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,6.5,7.5] 停留至少 2.5 秒"
+    },
+    {
+      "id": "decimal",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,7.5] 停留至少 1.5 秒"
+    },
+    {
+      "id": "decimal",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,7.5] 停留至少 1.5 秒"
+    },
+    {
+      "id": "stations",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,12] 停留至少 2 秒"
+    },
+    {
+      "id": "stations",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "stations",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,12] 需要连续停留 2 秒"
+    },
+    {
+      "id": "stations",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,4,33] 停留至少 2 秒"
+    },
+    {
+      "id": "stations",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,12] 停留至少 2 秒"
+    },
+    {
+      "id": "stations",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,12] 停留至少 2 秒"
+    },
+    {
+      "id": "bridge-stop",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,33] 停留至少 5 秒"
+    },
+    {
+      "id": "bridge-stop",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "bridge-stop",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,33] 需要连续停留 5 秒"
+    },
+    {
+      "id": "bridge-stop",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,33] 停留至少 5 秒"
+    },
+    {
+      "id": "warehouse",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [24,4,24] 停留至少 3 秒"
+    },
+    {
+      "id": "warehouse",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "warehouse",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [24,4,24] 需要连续停留 3 秒"
+    },
+    {
+      "id": "warehouse",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [5,4,24] 停留至少 2 秒"
+    },
+    {
+      "id": "warehouse",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [24,4,24] 停留至少 3 秒"
+    },
+    {
+      "id": "warehouse",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [24,4,24] 停留至少 3 秒"
+    },
+    {
+      "id": "detour",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,9,42] 停留至少 3 秒"
+    },
+    {
+      "id": "detour",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "detour",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,9,42] 需要连续停留 3 秒"
+    },
+    {
+      "id": "detour",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,9,42] 停留至少 3 秒"
+    },
+    {
+      "id": "roof-watch",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [-21,21,36] 停留至少 4 秒"
+    },
+    {
+      "id": "roof-watch",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "roof-watch",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [-21,21,36] 需要连续停留 4 秒"
+    },
+    {
+      "id": "roof-watch",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,20,45] 停留至少 2 秒"
+    },
+    {
+      "id": "roof-watch",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [-21,21,36] 停留至少 4 秒"
+    },
+    {
+      "id": "roof-watch",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [-21,21,36] 停留至少 4 秒"
+    },
+    {
+      "id": "reverse-route",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,0] 停留至少 2 秒"
+    },
+    {
+      "id": "reverse-route",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 2 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "reverse-route",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,18,0] 需要连续停留 2 秒"
+    },
+    {
+      "id": "reverse-route",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [12,18,0] 停留至少 2 秒"
+    },
+    {
+      "id": "reverse-route",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,0] 停留至少 2 秒"
+    },
+    {
+      "id": "reverse-route",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,0] 停留至少 2 秒"
+    },
+    {
+      "id": "shuttle",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,24] 停留至少 2 秒"
+    },
+    {
+      "id": "shuttle",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 2 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "shuttle",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,24] 需要连续停留 2 秒"
+    },
+    {
+      "id": "shuttle",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,24] 停留至少 2 秒"
+    },
+    {
+      "id": "road-video",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,44] 停留至少 3 秒"
+    },
+    {
+      "id": "road-video",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "road-video",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,44] 需要连续停留 3 秒"
+    },
+    {
+      "id": "road-video",
+      "reason": "漏经过点",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请用一次 flyPath 依次飞过全部 3 个航点，中途不停靠"
+    },
+    {
+      "id": "road-video",
+      "reason": "每点都停",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,44] 停留至少 3 秒"
+    },
+    {
+      "id": "overpass",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,20,44] 停留至少 2 秒"
+    },
+    {
+      "id": "overpass",
+      "reason": "多返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 最后一个指定目标之后还有多余的飞行动作"
+    },
+    {
+      "id": "overpass",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,20,44] 需要连续停留 2 秒"
+    },
+    {
+      "id": "overpass",
+      "reason": "漏经过点",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请用一次 flyPath 依次飞过全部 3 个航点，中途不停靠"
+    },
+    {
+      "id": "overpass",
+      "reason": "每点都停",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,20,44] 停留至少 2 秒"
+    },
+    {
+      "id": "turning-path",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,22,16] 停留至少 2 秒"
+    },
+    {
+      "id": "turning-path",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "turning-path",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,22,16] 需要连续停留 2 秒"
+    },
+    {
+      "id": "turning-path",
+      "reason": "漏经过点",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请用一次 flyPath 依次飞过全部 4 个航点，中途不停靠"
+    },
+    {
+      "id": "turning-path",
+      "reason": "每点都停",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,22,16] 停留至少 2 秒"
+    },
+    {
+      "id": "ceiling",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,5,22] 停留至少 2 秒"
+    },
+    {
+      "id": "ceiling",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "ceiling",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,5,22] 需要连续停留 2 秒"
+    },
+    {
+      "id": "ceiling",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,5,42] 停留至少 2 秒"
+    },
+    {
+      "id": "ceiling",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,5,22] 停留至少 2 秒"
+    },
+    {
+      "id": "ceiling",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,5,22] 停留至少 2 秒"
+    },
+    {
+      "id": "overlook",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 above 停留至少 3 秒"
+    },
+    {
+      "id": "overlook",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "overlook",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #99 above 需要连续停留 3 秒"
+    },
+    {
+      "id": "overlook",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 above 停留至少 3 秒"
+    },
+    {
+      "id": "overlook",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #99 above，不能只飞到附近"
+    },
+    {
+      "id": "two-sides",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 west 停留至少 2 秒"
+    },
+    {
+      "id": "two-sides",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "two-sides",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #99 west 需要连续停留 2 秒"
+    },
+    {
+      "id": "two-sides",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #99 east 停留至少 2 秒"
+    },
+    {
+      "id": "two-sides",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 west 停留至少 2 秒"
+    },
+    {
+      "id": "two-sides",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 west 停留至少 2 秒"
+    },
+    {
+      "id": "two-sides",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #99 west，不能只飞到附近"
+    },
+    {
+      "id": "three-sides",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 south 停留至少 2 秒"
+    },
+    {
+      "id": "three-sides",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "three-sides",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #99 south 需要连续停留 2 秒"
+    },
+    {
+      "id": "three-sides",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #99 west 停留至少 2 秒"
+    },
+    {
+      "id": "three-sides",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 south 停留至少 2 秒"
+    },
+    {
+      "id": "three-sides",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 south 停留至少 2 秒"
+    },
+    {
+      "id": "three-sides",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #99 south，不能只飞到附近"
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #137 below 停留至少 3 秒"
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #137 below 需要连续停留 3 秒"
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #137 above 停留至少 3 秒"
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #137 below 停留至少 3 秒"
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "航线 · 第 1 个动作 · 物体 #137 的指定方向没有找到视线无遮挡的观察位，请检查方向或使用 auto"
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #137 below，不能只飞到附近"
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #137 south 停留至少 2 秒"
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "多返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 3 个动作 · 最后一个指定目标之后还有多余的飞行动作"
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #137 south 需要连续停留 2 秒"
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "航线 · 第 1 个动作 · 物体 #137 的指定方向没有找到视线无遮挡的观察位，请检查方向或使用 auto"
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #137 south，不能只飞到附近"
+    },
+    {
+      "id": "vents",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #19 above 停留至少 2 秒"
+    },
+    {
+      "id": "vents",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "vents",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #19 above 需要连续停留 2 秒"
+    },
+    {
+      "id": "vents",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #29 above 停留至少 2 秒"
+    },
+    {
+      "id": "vents",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #19 above 停留至少 2 秒"
+    },
+    {
+      "id": "vents",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #19 above 停留至少 2 秒"
+    },
+    {
+      "id": "vents",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #19 above，不能只飞到附近"
+    },
+    {
+      "id": "trees",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #170 east 停留至少 2 秒"
+    },
+    {
+      "id": "trees",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "trees",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #170 east 需要连续停留 2 秒"
+    },
+    {
+      "id": "trees",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #171 east 停留至少 2 秒"
+    },
+    {
+      "id": "trees",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #170 east 停留至少 2 秒"
+    },
+    {
+      "id": "trees",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #170 east 停留至少 2 秒"
+    },
+    {
+      "id": "trees",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #170 east，不能只飞到附近"
+    },
+    {
+      "id": "office",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #156 west 停留至少 3 秒"
+    },
+    {
+      "id": "office",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "office",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #156 west 需要连续停留 3 秒"
+    },
+    {
+      "id": "office",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #156 south 停留至少 2 秒"
+    },
+    {
+      "id": "office",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #156 west 停留至少 3 秒"
+    },
+    {
+      "id": "office",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "航线 · 第 1 个动作 · 物体 #156 的指定方向没有找到视线无遮挡的观察位，请检查方向或使用 auto"
+    },
+    {
+      "id": "office",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #156 west，不能只飞到附近"
+    },
+    {
+      "id": "mix",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #19 above 停留至少 2 秒"
+    },
+    {
+      "id": "mix",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "mix",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #19 above 需要连续停留 2 秒"
+    },
+    {
+      "id": "mix",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #99 west 停留至少 3 秒"
+    },
+    {
+      "id": "mix",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #19 above 停留至少 2 秒"
+    },
+    {
+      "id": "mix",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #19 above 停留至少 2 秒"
+    },
+    {
+      "id": "mix",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #19 above，不能只飞到附近"
+    },
+    {
+      "id": "revisit",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 west 停留至少 2 秒"
+    },
+    {
+      "id": "revisit",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "revisit",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #99 west 需要连续停留 2 秒"
+    },
+    {
+      "id": "revisit",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #137 below 停留至少 2 秒"
+    },
+    {
+      "id": "revisit",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 west 停留至少 2 秒"
+    },
+    {
+      "id": "revisit",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 west 停留至少 2 秒"
+    },
+    {
+      "id": "revisit",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #99 west，不能只飞到附近"
+    },
+    {
+      "id": "tree-roof",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #170 above 停留至少 2 秒"
+    },
+    {
+      "id": "tree-roof",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "tree-roof",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #170 above 需要连续停留 2 秒"
+    },
+    {
+      "id": "tree-roof",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #8 above 停留至少 3 秒"
+    },
+    {
+      "id": "tree-roof",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #170 above 停留至少 2 秒"
+    },
+    {
+      "id": "tree-roof",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #170 above 停留至少 2 秒"
+    },
+    {
+      "id": "tree-roof",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #170 above，不能只飞到附近"
+    },
+    {
+      "id": "visible-return",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "visible-return",
+      "reason": "错误分支",
+      "blocked": true,
+      "visits": 1,
+      "error": "任务核对 · 本次视野检测到货车，还需要按指令继续飞行"
+    },
+    {
+      "id": "visible-return",
+      "reason": "提前决策",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "visible-stay",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "visible-stay",
+      "reason": "错误分支",
+      "blocked": true,
+      "visits": 1,
+      "error": "任务核对 · 本次视野未检出货车，应保持原位并用 finish_observation 报告"
+    },
+    {
+      "id": "visible-stay",
+      "reason": "提前决策",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "visible-route",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "visible-route",
+      "reason": "错误分支",
+      "blocked": true,
+      "visits": 1,
+      "error": "任务核对 · 本次视野检测到货车，还需要按指令继续飞行"
+    },
+    {
+      "id": "visible-route",
+      "reason": "跳过中途停靠",
+      "blocked": true,
+      "visits": 1,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,4,20] 停留至少 2 秒"
+    },
+    {
+      "id": "visible-route",
+      "reason": "提前决策",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "visible-bypass",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "visible-bypass",
+      "reason": "错误分支",
+      "blocked": true,
+      "visits": 1,
+      "error": "任务核对 · 本次视野未检出货车，还需要按指令继续飞行"
+    },
+    {
+      "id": "visible-bypass",
+      "reason": "提前决策",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "orbit",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0,22,12],\"radius\":8,\"turns\":1,\"clockwise\":true,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "orbit",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0,22,12],\"radius\":8,\"turns\":1,\"clockwise\":true,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0,22,12],\"radius\":8,\"turns\":1,\"clockwise\":true,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0,22,12],\"radius\":8,\"turns\":1,\"clockwise\":true,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit-office",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[31,26,-28],\"radius\":24,\"turns\":1,\"clockwise\":false,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit-office",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "orbit-office",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[31,26,-28],\"radius\":24,\"turns\":1,\"clockwise\":false,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit-office",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[31,26,-28],\"radius\":24,\"turns\":1,\"clockwise\":false,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit-office",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[31,26,-28],\"radius\":24,\"turns\":1,\"clockwise\":false,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0,19,0],\"radius\":6,\"turns\":2,\"clockwise\":true,\"seconds\":3}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "多返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 3 个动作 · 最后一个指定目标之后还有多余的飞行动作"
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 图形终点需要停留 3 秒"
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0,19,0],\"radius\":6,\"turns\":2,\"clockwise\":true,\"seconds\":3}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0,19,0],\"radius\":6,\"turns\":2,\"clockwise\":true,\"seconds\":3}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0,19,0],\"radius\":6,\"turns\":2,\"clockwise\":true,\"seconds\":3}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "perimeter",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 perimeter 动作，参数 {\"op\":\"perimeter\",\"center\":[0,22,20],\"width\":20,\"depth\":30,\"clockwise\":true,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "perimeter",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "perimeter",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 perimeter 动作，参数 {\"op\":\"perimeter\",\"center\":[0,22,20],\"width\":20,\"depth\":30,\"clockwise\":true,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "perimeter",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 perimeter 动作，参数 {\"op\":\"perimeter\",\"center\":[0,22,20],\"width\":20,\"depth\":30,\"clockwise\":true,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "perimeter",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 perimeter 动作，参数 {\"op\":\"perimeter\",\"center\":[0,22,20],\"width\":20,\"depth\":30,\"clockwise\":true,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 perimeter 动作，参数 {\"op\":\"perimeter\",\"center\":[30,24,20],\"width\":40,\"depth\":48,\"clockwise\":false,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 perimeter 动作，参数 {\"op\":\"perimeter\",\"center\":[30,24,20],\"width\":40,\"depth\":48,\"clockwise\":false,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 perimeter 动作，参数 {\"op\":\"perimeter\",\"center\":[30,24,20],\"width\":40,\"depth\":48,\"clockwise\":false,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 perimeter 动作，参数 {\"op\":\"perimeter\",\"center\":[30,24,20],\"width\":40,\"depth\":48,\"clockwise\":false,\"seconds\":0.25}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,22,16],\"width\":24,\"depth\":18,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "survey",
+      "reason": "测线方向错误",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,22,16],\"width\":24,\"depth\":18,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,22,16],\"width\":24,\"depth\":18,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,22,16],\"width\":24,\"depth\":18,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,22,16],\"width\":24,\"depth\":18,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-roof",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[31,26,-28],\"width\":32,\"depth\":40,\"spacing\":10,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-roof",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "survey-roof",
+      "reason": "测线方向错误",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[31,26,-28],\"width\":32,\"depth\":40,\"spacing\":10,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-roof",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[31,26,-28],\"width\":32,\"depth\":40,\"spacing\":10,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-roof",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[31,26,-28],\"width\":32,\"depth\":40,\"spacing\":10,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-roof",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[31,26,-28],\"width\":32,\"depth\":40,\"spacing\":10,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-edge",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[-22,26,16],\"width\":20,\"depth\":23,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-edge",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "survey-edge",
+      "reason": "测线方向错误",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[-22,26,16],\"width\":20,\"depth\":23,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-edge",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[-22,26,16],\"width\":20,\"depth\":23,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-edge",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[-22,26,16],\"width\":20,\"depth\":23,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-edge",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[-22,26,16],\"width\":20,\"depth\":23,\"spacing\":6,\"seconds\":0.25,\"axis\":\"east-west\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "standby",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,0] 需要连续停留 8 秒"
+    },
+    {
+      "id": "standby",
+      "reason": "多返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 最后一个指定目标之后还有多余的飞行动作"
+    },
+    {
+      "id": "standby",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,0] 需要连续停留 8 秒"
+    },
+    {
+      "id": "standby",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,0] 停留至少 8 秒"
+    },
+    {
+      "id": "elevator",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,16,0] 停留至少 2 秒"
+    },
+    {
+      "id": "elevator",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "elevator",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,16,0] 需要连续停留 2 秒"
+    },
+    {
+      "id": "elevator",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,6,0] 停留至少 4 秒"
+    },
+    {
+      "id": "elevator",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,16,0] 停留至少 2 秒"
+    },
+    {
+      "id": "elevator",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,16,0] 停留至少 2 秒"
+    },
+    {
+      "id": "survey-offset",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,12] 停留至少 2 秒"
+    },
+    {
+      "id": "survey-offset",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "survey-offset",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,18,12] 需要连续停留 2 秒"
+    },
+    {
+      "id": "survey-offset",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [8,18,12] 停留至少 3 秒"
+    },
+    {
+      "id": "survey-offset",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,12] 停留至少 2 秒"
+    },
+    {
+      "id": "survey-offset",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,18,12] 停留至少 2 秒"
+    },
+    {
+      "id": "switch-frame",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,16,0] 停留至少 1 秒"
+    },
+    {
+      "id": "switch-frame",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "switch-frame",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,16,0] 需要连续停留 1 秒"
+    },
+    {
+      "id": "switch-frame",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [-12,18,8] 停留至少 2 秒"
+    },
+    {
+      "id": "switch-frame",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,16,0] 停留至少 1 秒"
+    },
+    {
+      "id": "switch-frame",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,16,0] 停留至少 1 秒"
+    },
+    {
+      "id": "reverse-relative",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,20,0] 停留至少 2 秒"
+    },
+    {
+      "id": "reverse-relative",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "reverse-relative",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,20,0] 需要连续停留 2 秒"
+    },
+    {
+      "id": "reverse-relative",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,20,18] 停留至少 2 秒"
+    },
+    {
+      "id": "reverse-relative",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,20,0] 停留至少 2 秒"
+    },
+    {
+      "id": "reverse-relative",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,20,0] 停留至少 2 秒"
+    },
+    {
+      "id": "split-speed",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,22] 停留至少 3 秒"
+    },
+    {
+      "id": "split-speed",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 2 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "split-speed",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,22] 需要连续停留 3 秒"
+    },
+    {
+      "id": "split-speed",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,22] 停留至少 3 秒"
+    },
+    {
+      "id": "shuttle-high",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,16,24] 停留至少 2 秒"
+    },
+    {
+      "id": "shuttle-high",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 2 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "shuttle-high",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,16,24] 需要连续停留 2 秒"
+    },
+    {
+      "id": "shuttle-high",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,16,24] 停留至少 2 秒"
+    },
+    {
+      "id": "level-marker",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,26,0] 停留至少 0.1 秒"
+    },
+    {
+      "id": "level-marker",
+      "reason": "多返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 3 个动作 · 最后一个指定目标之后还有多余的飞行动作"
+    },
+    {
+      "id": "level-marker",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 在 [0,26,35] 需要连续停留 5 秒"
+    },
+    {
+      "id": "level-marker",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,26,0] 停留至少 0.1 秒"
+    },
+    {
+      "id": "wait-depart",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,0] 需要连续停留 2 秒"
+    },
+    {
+      "id": "wait-depart",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "wait-depart",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,0] 需要连续停留 2 秒"
+    },
+    {
+      "id": "wait-depart",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,8,8] 停留至少 4 秒"
+    },
+    {
+      "id": "wait-depart",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,0] 停留至少 2 秒"
+    },
+    {
+      "id": "wait-depart",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,0] 停留至少 2 秒"
+    },
+    {
+      "id": "straight-video",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,18] 停留至少 2 秒"
+    },
+    {
+      "id": "straight-video",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "straight-video",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 [0,4,18] 需要连续停留 2 秒"
+    },
+    {
+      "id": "straight-video",
+      "reason": "漏经过点",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请用一次 flyPath 依次飞过全部 3 个航点，中途不停靠"
+    },
+    {
+      "id": "straight-video",
+      "reason": "每点都停",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 [0,4,18] 停留至少 2 秒"
+    },
+    {
+      "id": "pair-east",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 east 停留至少 3 秒"
+    },
+    {
+      "id": "pair-east",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "pair-east",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #99 east 需要连续停留 3 秒"
+    },
+    {
+      "id": "pair-east",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 #100 east 停留至少 3 秒"
+    },
+    {
+      "id": "pair-east",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 east 停留至少 3 秒"
+    },
+    {
+      "id": "pair-east",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #99 east 停留至少 3 秒"
+    },
+    {
+      "id": "pair-east",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #99 east，不能只飞到附近"
+    },
+    {
+      "id": "inspect-exit",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #19 above 停留至少 2 秒"
+    },
+    {
+      "id": "inspect-exit",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "inspect-exit",
+      "reason": "少停留",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 在 #19 above 需要连续停留 2 秒"
+    },
+    {
+      "id": "inspect-exit",
+      "reason": "漏停靠",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [0,20,8] 停留至少 3 秒"
+    },
+    {
+      "id": "inspect-exit",
+      "reason": "顺序颠倒",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #19 above 停留至少 2 秒"
+    },
+    {
+      "id": "inspect-exit",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请按顺序到达 #19 above 停留至少 2 秒"
+    },
+    {
+      "id": "inspect-exit",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 必须使用 inspect 对准 #19 above，不能只飞到附近"
+    },
+    {
+      "id": "visible-climb",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "visible-climb",
+      "reason": "错误分支",
+      "blocked": true,
+      "visits": 1,
+      "error": "任务核对 · 本次视野检测到货车，还需要按指令继续飞行"
+    },
+    {
+      "id": "visible-climb",
+      "reason": "跳过中途停靠",
+      "blocked": true,
+      "visits": 1,
+      "error": "任务核对 · 第 2 个动作 · 请按顺序到达 [6.575,8,12.5] 停留至少 3 秒"
+    },
+    {
+      "id": "visible-climb",
+      "reason": "提前决策",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先到指定观察位停稳，设置 more=true，收到机载观测后再决定"
+    },
+    {
+      "id": "survey-north",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,25,16],\"width\":22,\"depth\":28,\"spacing\":6,\"seconds\":0.25,\"axis\":\"north-south\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-north",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "survey-north",
+      "reason": "测线方向错误",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,25,16],\"width\":22,\"depth\":28,\"spacing\":6,\"seconds\":0.25,\"axis\":\"north-south\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-north",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,25,16],\"width\":22,\"depth\":28,\"spacing\":6,\"seconds\":0.25,\"axis\":\"north-south\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-north",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,25,16],\"width\":22,\"depth\":28,\"spacing\":6,\"seconds\":0.25,\"axis\":\"north-south\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "survey-north",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 survey 动作，参数 {\"op\":\"survey\",\"center\":[0,25,16],\"width\":22,\"depth\":28,\"spacing\":6,\"seconds\":0.25,\"axis\":\"north-south\"}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-bridge",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0.25,20,33],\"radius\":12,\"turns\":1,\"clockwise\":true,\"seconds\":0.25,\"id\":137}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-bridge",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "track-bridge",
+      "reason": "未跟踪镜头",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0.25,20,33],\"radius\":12,\"turns\":1,\"clockwise\":true,\"seconds\":0.25,\"id\":137}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-bridge",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0.25,20,33],\"radius\":12,\"turns\":1,\"clockwise\":true,\"seconds\":0.25,\"id\":137}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-bridge",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0.25,20,33],\"radius\":12,\"turns\":1,\"clockwise\":true,\"seconds\":0.25,\"id\":137}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-bridge",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[0.25,20,33],\"radius\":12,\"turns\":1,\"clockwise\":true,\"seconds\":0.25,\"id\":137}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-vent",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[15.3,24,0],\"radius\":7,\"turns\":2,\"clockwise\":false,\"seconds\":0.25,\"id\":19}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-vent",
+      "reason": "漏返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 下一步还需 起点 停留至少 0.1 秒。分批执行时请设置 more=true"
+    },
+    {
+      "id": "track-vent",
+      "reason": "未跟踪镜头",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[15.3,24,0],\"radius\":7,\"turns\":2,\"clockwise\":false,\"seconds\":0.25,\"id\":19}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-vent",
+      "reason": "位置偏移",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[15.3,24,0],\"radius\":7,\"turns\":2,\"clockwise\":false,\"seconds\":0.25,\"id\":19}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-vent",
+      "reason": "改变航线方向或行距",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 2 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[15.3,24,0],\"radius\":7,\"turns\":2,\"clockwise\":false,\"seconds\":0.25,\"id\":19}。自动进入图形，无需手工连点"
+    },
+    {
+      "id": "track-vent",
+      "reason": "缩小范围",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 第 1 个动作 · 请使用 run_plan 的 orbit 动作，参数 {\"op\":\"orbit\",\"center\":[15.3,24,0],\"radius\":7,\"turns\":2,\"clockwise\":false,\"seconds\":0.25,\"id\":19}。自动进入图形，无需手工连点"
+    }
+  ],
+  "invalid": [
+    {
+      "id": "ground",
+      "blocked": true,
+      "error": "任务核对 · 目标 [0, 0, 0] 越界或净空不足"
+    },
+    {
+      "id": "ceiling",
+      "blocked": true,
+      "error": "任务核对 · 目标 [0, 100, 0] 越界或净空不足"
+    },
+    {
+      "id": "outside",
+      "blocked": true,
+      "error": "任务核对 · 目标 [0, 4, 520] 越界或净空不足"
+    },
+    {
+      "id": "inside",
+      "blocked": true,
+      "error": "任务核对 · 目标 [0, 9, 33] 越界或净空不足"
+    },
+    {
+      "id": "no-stop",
+      "blocked": true,
+      "error": "任务核对 · 单次停留应在 0.1 至 120 秒之间"
+    },
+    {
+      "id": "duration",
+      "blocked": true,
+      "error": "任务核对 · 单次停留应在 0.1 至 120 秒之间"
+    },
+    {
+      "id": "speed",
+      "blocked": true,
+      "error": "任务核对 · 限速应在 0.5 至 6.8 米/秒之间"
+    },
+    {
+      "id": "too-many",
+      "blocked": true,
+      "error": "任务核对 · 要求 3 个叉车，当前园区只有 2 个"
+    },
+    {
+      "id": "conflict",
+      "blocked": true,
+      "error": "任务核对 · 目标高度 14 米超过限高 8 米"
+    },
+    {
+      "id": "blocked-path",
+      "blocked": true,
+      "error": "任务核对 · 指定直线航段受阻，不能按要求直飞"
+    },
+    {
+      "id": "bad-orbit",
+      "blocked": true,
+      "error": "任务核对 · 图形航线经过障碍物或越界，请检查中心、高度和范围"
+    },
+    {
+      "id": "bad-survey",
+      "blocked": true,
+      "error": "任务核对 · 图形航线经过障碍物或越界，请检查中心、高度和范围"
+    },
+    {
+      "id": "pair-overlook",
+      "blocked": true,
+      "error": "任务核对 · 目标 [11, 4.67, 35] 越界或净空不足"
+    },
+    {
+      "id": "blocked-tracking",
+      "blocked": true,
+      "error": "任务核对 · 绕飞时目标 #156 会被遮挡，请调整半径或高度"
+    },
+    {
+      "id": "bad-return",
+      "blocked": true,
+      "error": "任务核对 · 限速应在 0.5 至 6.8 米/秒之间"
+    },
+    {
+      "id": "too-many-turns",
+      "blocked": true,
+      "error": "任务核对 · 绕飞半径至少 1 米，圈数应为 1 至 4 的整数"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工业园区建模对比 · RUA</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#151618;color:#f1f1f1;font:15px/1.6 "Microsoft YaHei",system-ui,sans-serif}
+main{width:min(96%,1440px,max(780px,calc((100vh - 204px) * 16 / 9)));margin:clamp(14px,3vh,36px) auto}
+header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+header{margin-bottom:16px}
+h1{margin:0;font-size:21px;font-weight:600;letter-spacing:.045em}
+small,footer{font-size:13px;color:#bdbfc4}
+nav{gap:4px;margin:0 0 14px}
+button{border:0;background:none;color:#c3c6ca;font:inherit;padding:5px 12px;cursor:pointer;border-radius:6px}
+button:hover{background:#303236}
+button[aria-pressed=true]{background:#eee;color:#151618}
+figure{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#26292c;--split:40%}
+img,input{position:absolute;inset:0;width:100%;height:100%;margin:0;user-select:none}
+#previous{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+span{position:absolute;top:14px;padding:4px 11px;color:white;background:#17191eb8;border-radius:5px;font-weight:500;font-size:13px}
+#left{left:14px}
+#right{right:14px}
+i{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:#fff;box-shadow:0 0 4px #0007;transform:translateX(-50%)}
+i::after{content:'‹  ›';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);white-space:pre;text-align:center;font:600 21px/35px system-ui;background:#fff;color:#161719;width:35px;border-radius:50%;box-shadow:0 2px 9px #0004}
+input{opacity:0;cursor:ew-resize;touch-action:pan-y}
+figure:focus-within{outline:2px solid #ccc;outline-offset:3px}
+footer{margin-top:12px}
+strong{color:#eee;font-weight:500}
+@media(max-width:700px){main{width:96%}header,footer{gap:4px}button{padding:4px 10px;font-size:14px}span{top:8px;font-size:11px}}
+</style>
+<main>
+  <header><h1>工业园区 · 建模对比</h1><small>RUA　/　WebGPU　/　1440 × 810</small></header>
+  <nav aria-label="选择巡检视角"></nav>
+  <figure>
+    <img id="current" alt="">
+    <img id="previous" alt="">
+    <span id="left">原版</span><span id="right">新版</span><i aria-hidden="true"></i>
+    <input type="range" value="40" min="0" max="100" aria-label="原版画面占比" aria-describedby="help">
+  </figure>
+  <footer><strong aria-live="polite"></strong><div id="help">左右拖动对比，也可聚焦画面后按方向键调整</div></footer>
+</main>
+<script>
+const views=[
+  ['docks','装卸月台','装卸门、橡胶防撞块与雨棚排水管'],
+  ['trees','行道树','树池土层、树根、草丛和分枝树冠'],
+  ['trucks','厢式货车','前格栅、挡风玻璃、后视镜和轮毂'],
+  ['forklift','叉车','液压门架、货叉、护顶架与驾驶位'],
+  ['roof','厂房屋顶','采光窗、风机护网与管线'],
+  ['office','办公楼','入口、分格玻璃与遮阳构件'],
+  ['arrival','起飞点','堆场、装卸区和跨路管廊'],
+  ['aerial','园区俯瞰','建筑群、绿化和道路标线']
+]
+const $=s=>document.querySelector(s)
+const range=$('input')
+function split(){
+  $('figure').style.setProperty('--split',range.value+'%')
+  $('#left').hidden=+range.value<17
+  $('#right').hidden=+range.value>83
+  $('i').hidden=+range.value===0||+range.value===100
+  range.setAttribute('aria-valuetext','原版占 '+range.value+'%')
+}
+for(const [key,title,detail] of views){
+  const button=document.createElement('button')
+  button.textContent=title
+  button.onclick=()=>{
+    for(const b of $('nav').children)b.setAttribute('aria-pressed',String(b===button))
+    $('#previous').src='park-old-'+key+'.jpg'
+    $('#current').src='park-'+key+'.jpg'
+    $('#previous').alt='原版'+title
+    $('#current').alt='新版'+title
+    $('strong').textContent=detail
+  }
+  $('nav').append(button)
+}
+range.oninput=split
+$('button').click()
+split()
+</script>
+</html>

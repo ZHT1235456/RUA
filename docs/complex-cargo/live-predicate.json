@@ -1,0 +1,147 @@
+{
+  "attempts": 4,
+  "results": [
+    {
+      "id": "branch-after-drop",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "error": "",
+      "issues": [],
+      "trace": [
+        "C04→S4",
+        "C03→D"
+      ],
+      "queries": [
+        0,
+        1
+      ],
+      "holds": [],
+      "places": {
+        "C01": "S1",
+        "C02": "S2",
+        "C04": "S4",
+        "C03": "D"
+      },
+      "attached": false,
+      "simSeconds": 84.942,
+      "instruction": "先把车厢 D 的 C04 放入货架 S4，重新查询库存。如果车厢 D 为空，就把货架上的 C03 放入车厢 D，否则把 C03 放入车厢 A。最后拆臂返航。",
+      "calls": [
+        {
+          "name": "attach_arm",
+          "args": {
+            "more": true
+          }
+        },
+        {
+          "name": "find_cargo",
+          "args": {}
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C04"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "S4"
+              }
+            ],
+            "more": true
+          }
+        },
+        {
+          "name": "run_plan",
+          "args": {
+            "steps": [
+              {
+                "op": "loadCargo",
+                "id": "C03"
+              },
+              {
+                "op": "unloadCargo",
+                "destination": "D"
+              },
+              {
+                "op": "detachArm"
+              },
+              {
+                "op": "home",
+                "seconds": 1
+              }
+            ],
+            "more": false
+          }
+        }
+      ],
+      "limit": 4,
+      "feedback": [
+        {
+          "status": "completed",
+          "actions": [
+            "安装机械臂"
+          ]
+        },
+        {
+          "status": "read",
+          "actions": [],
+          "inventory": [
+            {
+              "id": "C01",
+              "pad": "S1"
+            },
+            {
+              "id": "C02",
+              "pad": "S2"
+            },
+            {
+              "id": "C04",
+              "pad": "D"
+            },
+            {
+              "id": "C03",
+              "pad": "S3"
+            }
+          ]
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "货车车厢 D · 取出 C04 电气箱",
+            "放入 C04 → 仓库货架 S4"
+          ],
+          "inventory": [
+            {
+              "id": "C04",
+              "pad": "S4"
+            },
+            {
+              "id": "C03",
+              "pad": "S3"
+            },
+            {
+              "id": "C02",
+              "pad": "S2"
+            },
+            {
+              "id": "C01",
+              "pad": "S1"
+            }
+          ]
+        },
+        {
+          "status": "completed",
+          "actions": [
+            "仓库货架 S3 · 取出 C03 工具箱",
+            "放入 C03 → 货车车厢 D",
+            "卸下机械臂",
+            "返回起点"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "mismatches": [
+    "one of three",
+    "two of three",
+    "C02 and C03 swapped",
+    "C03 moved before C02"
+  ],
+  "rows": [
+    {
+      "name": "control: complete and in sequence",
+      "appComplete": true,
+      "actual": true,
+      "current": {
+        "C04": "D",
+        "C01": "A",
+        "C02": "B",
+        "C03": "C"
+      },
+      "detail": "",
+      "visits": 9
+    },
+    {
+      "name": "no box",
+      "appComplete": false,
+      "actual": false,
+      "current": {
+        "C01": "S1",
+        "C02": "S2",
+        "C03": "S3",
+        "C04": "D"
+      },
+      "detail": "任务核对 · 运输尚未完成，请核对来源和货物，再放入A。还有后续步骤时 more=true",
+      "visits": 0
+    },
+    {
+      "name": "one of three",
+      "appComplete": true,
+      "actual": false,
+      "current": {
+        "C02": "S2",
+        "C03": "S3",
+        "C04": "D",
+        "C01": "A"
+      },
+      "detail": "",
+      "visits": 5
+    },
+    {
+      "name": "two of three",
+      "appComplete": true,
+      "actual": false,
+      "current": {
+        "C03": "S3",
+        "C04": "D",
+        "C01": "A",
+        "C02": "B"
+      },
+      "detail": "",
+      "visits": 7
+    },
+    {
+      "name": "C02 and C03 swapped",
+      "appComplete": true,
+      "actual": false,
+      "current": {
+        "C04": "D",
+        "C01": "A",
+        "C02": "C",
+        "C03": "B"
+      },
+      "detail": "",
+      "visits": 9
+    },
+    {
+      "name": "C03 moved before C02",
+      "appComplete": true,
+      "actual": false,
+      "current": {
+        "C04": "D",
+        "C01": "A",
+        "C03": "C",
+        "C02": "B"
+      },
+      "detail": "",
+      "visits": 9
+    },
+    {
+      "name": "two boxes assigned to A",
+      "appComplete": false,
+      "actual": false,
+      "current": {
+        "C01": "S1",
+        "C02": "S2",
+        "C03": "S3",
+        "C04": "D"
+      },
+      "detail": "任务核对 · 第 5 个动作 · 目标货位已占用，不能叠放",
+      "visits": 0
+    },
+    {
+      "name": "C03 assigned to occupied D",
+      "appComplete": false,
+      "actual": false,
+      "current": {
+        "C01": "S1",
+        "C02": "S2",
+        "C03": "S3",
+        "C04": "D"
+      },
+      "detail": "任务核对 · 第 7 个动作 · 目标货位已占用，不能叠放",
+      "visits": 0
+    },
+    {
+      "name": "C01 wrong, other two correct",
+      "appComplete": false,
+      "actual": false,
+      "current": {
+        "C01": "S1",
+        "C02": "S2",
+        "C03": "S3",
+        "C04": "D"
+      },
+      "detail": "任务核对 · 运输尚未完成，请核对来源和货物，再放入A。还有后续步骤时 more=true",
+      "visits": 0
+    }
+  ],
+  "presets": [
+    {
+      "i": 0,
+      "kind": "shelf",
+      "delivered": "C03",
+      "places": {
+        "C01": "S1",
+        "C02": "S2",
+        "C04": "D",
+        "C03": "A"
+      },
+      "ok": true,
+      "error": "",
+      "seconds": 56.6167
+    },
+    {
+      "i": 1,
+      "kind": "shelf",
+      "delivered": "C02",
+      "places": {
+        "C01": "S1",
+        "C04": "D",
+        "C03": "A",
+        "C02": "B"
+      },
+      "ok": true,
+      "error": "",
+      "seconds": 52.9333
+    },
+    {
+      "i": 2,
+      "kind": "shelf",
+      "delivered": "C01",
+      "places": {
+        "C04": "D",
+        "C03": "A",
+        "C02": "B",
+        "C01": "C"
+      },
+      "ok": true,
+      "error": "",
+      "seconds": 51.9167
+    },
+    {
+      "i": 3,
+      "kind": "truck",
+      "delivered": "C03",
+      "places": {
+        "C04": "D",
+        "C02": "B",
+        "C01": "C",
+        "C03": "S1"
+      },
+      "ok": true,
+      "error": "",
+      "seconds": 50.1667
+    },
+    {
+      "i": 4,
+      "kind": "truck",
+      "delivered": "C02",
+      "places": {
+        "C04": "D",
+        "C01": "C",
+        "C03": "S1",
+        "C02": "S2"
+      },
+      "ok": true,
+      "error": "",
+      "seconds": 52.9333
+    },
+    {
+      "i": 5,
+      "kind": "truck",
+      "delivered": "C04",
+      "places": {
+        "C01": "C",
+        "C03": "S1",
+        "C02": "S2",
+        "C04": "S3"
+      },
+      "ok": true,
+      "error": "",
+      "seconds": 59.0333
+    }
+  ]
+}

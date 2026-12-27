@@ -1,0 +1,67 @@
+{
+  "sha256": "0273A79BFE620D1D3446394F4701FF3DA9EBBB023420570968249FAB4D42EF6C",
+  "tests": [
+    {
+      "backend": "WebGPU",
+      "fullscreen": false,
+      "title": "基于Robot Use Agent的无人机模拟",
+      "autostart": false,
+      "idleReady": true,
+      "pauseReady": true,
+      "agentReady": true,
+      "logReady": true,
+      "intro": "played",
+      "introReady": true,
+      "offlineReady": true,
+      "allRowsFit": true,
+      "navigationReady": true,
+      "guideReady": true,
+      "sensorReady": true,
+      "countReady": true,
+      "transportReady": true,
+      "restockReady": true,
+      "multiCargoReady": true,
+      "inventoryReady": true,
+      "motionReady": true,
+      "examplesReady": true,
+      "centred": 4,
+      "viewport": [
+        840,
+        540
+      ],
+      "safe": true,
+      "patrol": "complete"
+    },
+    {
+      "backend": "WebGPU",
+      "fullscreen": true,
+      "title": "基于Robot Use Agent的无人机模拟",
+      "autostart": false,
+      "idleReady": true,
+      "pauseReady": true,
+      "agentReady": true,
+      "logReady": true,
+      "intro": "played",
+      "introReady": true,
+      "offlineReady": true,
+      "allRowsFit": true,
+      "navigationReady": true,
+      "guideReady": true,
+      "sensorReady": true,
+      "countReady": true,
+      "transportReady": true,
+      "restockReady": true,
+      "multiCargoReady": true,
+      "inventoryReady": true,
+      "motionReady": true,
+      "examplesReady": true,
+      "centred": 4,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "safe": true,
+      "patrol": "complete"
+    }
+  ]
+}

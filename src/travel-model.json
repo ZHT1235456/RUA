@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "kind": "travel-time-ridge",
+  "knots": [
+    0.5,
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    14
+  ],
+  "weights": [
+    -0.2449387828,
+    1.5162564035,
+    3.6761694459,
+    0,
+    0.3654691347,
+    -0.6306413409,
+    -0.2174334362,
+    -0.2045762162,
+    -0.1211242428,
+    -0.0534336441,
+    0.0031747082
+  ],
+  "lambda": 0.001,
+  "train": {
+    "firstSeed": 10000,
+    "seeds": 60,
+    "examples": 1125,
+    "rejected": 239,
+    "alreadyInside": 76
+  },
+  "validation": {
+    "firstSeed": 10060,
+    "seeds": 12,
+    "examples": 220,
+    "rejected": 49,
+    "alreadyInside": 19,
+    "maeSeconds": 0.007195,
+    "p95Seconds": 0.01922
+  }
+}

@@ -1,0 +1,1703 @@
+[
+  {
+    "summary": {
+      "seed": 2018,
+      "density": 1,
+      "valid": 60,
+      "passed": 60,
+      "faults": 330,
+      "missed": 0,
+      "impossible": 16,
+      "falseSuccess": 0,
+      "grounded": 0
+    },
+    "obstructed": [],
+    "flights": [
+      {
+        "id": "takeoff",
+        "pass": true,
+        "seconds": 12.083,
+        "samples": 1450,
+        "minClearance": 3.1,
+        "maxSpeed": 4.9239,
+        "maxHeight": 12
+      },
+      {
+        "id": "vertical",
+        "pass": true,
+        "seconds": 13.3,
+        "samples": 1596,
+        "minClearance": 3.1,
+        "maxSpeed": 4.9239,
+        "maxHeight": 12
+      },
+      {
+        "id": "ramp",
+        "pass": true,
+        "seconds": 25.8,
+        "samples": 3096,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "north-road",
+        "pass": true,
+        "seconds": 33.2,
+        "samples": 3984,
+        "minClearance": 2.65,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "handoff",
+        "pass": true,
+        "seconds": 13.367,
+        "samples": 1604,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "rectangle-stop",
+        "pass": true,
+        "seconds": 34.333,
+        "samples": 4120,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "stair-step",
+        "pass": true,
+        "seconds": 21.3,
+        "samples": 2556,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 10
+      },
+      {
+        "id": "slow-return",
+        "pass": true,
+        "seconds": 53.733,
+        "samples": 6448,
+        "minClearance": 3.1,
+        "maxSpeed": 2,
+        "maxHeight": 4
+      },
+      {
+        "id": "south-west",
+        "pass": true,
+        "seconds": 21.583,
+        "samples": 2590,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "decimal",
+        "pass": true,
+        "seconds": 12.667,
+        "samples": 1520,
+        "minClearance": 3.1,
+        "maxSpeed": 4.8948,
+        "maxHeight": 6.5
+      },
+      {
+        "id": "stations",
+        "pass": true,
+        "seconds": 32.2,
+        "samples": 3864,
+        "minClearance": 2.65,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "bridge-stop",
+        "pass": true,
+        "seconds": 47.233,
+        "samples": 5668,
+        "minClearance": 2.65,
+        "maxSpeed": 3,
+        "maxHeight": 4
+      },
+      {
+        "id": "warehouse",
+        "pass": true,
+        "seconds": 30.208,
+        "samples": 3625,
+        "minClearance": 0.3389,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "detour",
+        "pass": true,
+        "seconds": 27.833,
+        "samples": 3340,
+        "minClearance": 0.8197,
+        "maxSpeed": 6.7565,
+        "maxHeight": 9
+      },
+      {
+        "id": "roof-watch",
+        "pass": true,
+        "seconds": 39.225,
+        "samples": 4707,
+        "minClearance": 1.0858,
+        "maxSpeed": 6.8,
+        "maxHeight": 21.371
+      },
+      {
+        "id": "reverse-route",
+        "pass": true,
+        "seconds": 38.517,
+        "samples": 4622,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "shuttle",
+        "pass": true,
+        "seconds": 51.7,
+        "samples": 6204,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "road-video",
+        "pass": true,
+        "seconds": 53.483,
+        "samples": 6418,
+        "minClearance": 2.65,
+        "maxSpeed": 3,
+        "maxHeight": 4
+      },
+      {
+        "id": "overpass",
+        "pass": true,
+        "seconds": 16.417,
+        "samples": 1970,
+        "minClearance": 3.1,
+        "maxSpeed": 6.2017,
+        "maxHeight": 22.136
+      },
+      {
+        "id": "turning-path",
+        "pass": true,
+        "seconds": 40.225,
+        "samples": 4827,
+        "minClearance": 3.1,
+        "maxSpeed": 4,
+        "maxHeight": 23.521
+      },
+      {
+        "id": "ceiling",
+        "pass": true,
+        "seconds": 28.158,
+        "samples": 3379,
+        "minClearance": 1.65,
+        "maxSpeed": 6.8,
+        "maxHeight": 5
+      },
+      {
+        "id": "overlook",
+        "pass": true,
+        "seconds": 12.683,
+        "samples": 1522,
+        "minClearance": 1.0327,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "two-sides",
+        "pass": true,
+        "seconds": 19.267,
+        "samples": 2312,
+        "minClearance": 0.1815,
+        "maxSpeed": 6.5507,
+        "maxHeight": 4.849
+      },
+      {
+        "id": "three-sides",
+        "pass": true,
+        "seconds": 20.75,
+        "samples": 2490,
+        "minClearance": 0.6952,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "bridge-above-below",
+        "pass": true,
+        "seconds": 32.667,
+        "samples": 3920,
+        "minClearance": 0.6987,
+        "maxSpeed": 6.8,
+        "maxHeight": 13.45
+      },
+      {
+        "id": "bridge-faces",
+        "pass": true,
+        "seconds": 19.433,
+        "samples": 2332,
+        "minClearance": 1.0239,
+        "maxSpeed": 6.8,
+        "maxHeight": 14.784
+      },
+      {
+        "id": "vents",
+        "pass": true,
+        "seconds": 26.075,
+        "samples": 3129,
+        "minClearance": 0.7101,
+        "maxSpeed": 5.6975,
+        "maxHeight": 16.36
+      },
+      {
+        "id": "trees",
+        "pass": true,
+        "seconds": 22.633,
+        "samples": 2716,
+        "minClearance": 1.2232,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "office",
+        "pass": true,
+        "seconds": 45.3,
+        "samples": 5436,
+        "minClearance": 1.3496,
+        "maxSpeed": 6.8,
+        "maxHeight": 15.54
+      },
+      {
+        "id": "mix",
+        "pass": true,
+        "seconds": 25.175,
+        "samples": 3021,
+        "minClearance": 0.7101,
+        "maxSpeed": 6.5507,
+        "maxHeight": 16.36
+      },
+      {
+        "id": "revisit",
+        "pass": true,
+        "seconds": 26.983,
+        "samples": 3238,
+        "minClearance": 1.35,
+        "maxSpeed": 6.8,
+        "maxHeight": 5.3
+      },
+      {
+        "id": "tree-roof",
+        "pass": true,
+        "seconds": 27.708,
+        "samples": 3325,
+        "minClearance": 0.571,
+        "maxSpeed": 6.8,
+        "maxHeight": 9.45
+      },
+      {
+        "id": "visible-return",
+        "pass": true,
+        "seconds": 11.1,
+        "samples": 1332,
+        "minClearance": 1.4236,
+        "maxSpeed": 6.5507,
+        "maxHeight": 4
+      },
+      {
+        "id": "visible-stay",
+        "pass": true,
+        "seconds": 6.342,
+        "samples": 761,
+        "minClearance": 1.0327,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "visible-route",
+        "pass": true,
+        "seconds": 17.967,
+        "samples": 2156,
+        "minClearance": 1.4236,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "visible-bypass",
+        "pass": true,
+        "seconds": 11.683,
+        "samples": 1402,
+        "minClearance": 1.0327,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "orbit",
+        "pass": true,
+        "seconds": 40.642,
+        "samples": 4877,
+        "minClearance": 3.1,
+        "maxSpeed": 4,
+        "maxHeight": 22
+      },
+      {
+        "id": "orbit-office",
+        "pass": true,
+        "seconds": 44.867,
+        "samples": 5384,
+        "minClearance": 0.8043,
+        "maxSpeed": 6.7998,
+        "maxHeight": 26
+      },
+      {
+        "id": "orbit-repeat",
+        "pass": true,
+        "seconds": 25.675,
+        "samples": 3081,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 19
+      },
+      {
+        "id": "perimeter",
+        "pass": true,
+        "seconds": 41.767,
+        "samples": 5012,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 22
+      },
+      {
+        "id": "perimeter-reverse",
+        "pass": true,
+        "seconds": 62.542,
+        "samples": 7505,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 24
+      },
+      {
+        "id": "survey",
+        "pass": true,
+        "seconds": 53.233,
+        "samples": 6388,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 22
+      },
+      {
+        "id": "survey-roof",
+        "pass": true,
+        "seconds": 140.875,
+        "samples": 16905,
+        "minClearance": 1.1265,
+        "maxSpeed": 4,
+        "maxHeight": 26
+      },
+      {
+        "id": "survey-edge",
+        "pass": true,
+        "seconds": 61.933,
+        "samples": 7432,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 26
+      },
+      {
+        "id": "standby",
+        "pass": true,
+        "seconds": 8,
+        "samples": 960,
+        "minClearance": 3.1,
+        "maxSpeed": 0,
+        "maxHeight": 4
+      },
+      {
+        "id": "elevator",
+        "pass": true,
+        "seconds": 15.642,
+        "samples": 1877,
+        "minClearance": 3.1,
+        "maxSpeed": 6.0306,
+        "maxHeight": 16
+      },
+      {
+        "id": "survey-offset",
+        "pass": true,
+        "seconds": 25.65,
+        "samples": 3078,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "switch-frame",
+        "pass": true,
+        "seconds": 22.575,
+        "samples": 2709,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "reverse-relative",
+        "pass": true,
+        "seconds": 37.183,
+        "samples": 4462,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "split-speed",
+        "pass": true,
+        "seconds": 42.8,
+        "samples": 5136,
+        "minClearance": 3.1,
+        "maxSpeed": 4,
+        "maxHeight": 4
+      },
+      {
+        "id": "shuttle-high",
+        "pass": true,
+        "seconds": 37.567,
+        "samples": 4508,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 16
+      },
+      {
+        "id": "level-marker",
+        "pass": true,
+        "seconds": 20.958,
+        "samples": 2515,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 26
+      },
+      {
+        "id": "wait-depart",
+        "pass": true,
+        "seconds": 13.433,
+        "samples": 1612,
+        "minClearance": 3.1,
+        "maxSpeed": 5.2064,
+        "maxHeight": 8
+      },
+      {
+        "id": "straight-video",
+        "pass": true,
+        "seconds": 33.358,
+        "samples": 4003,
+        "minClearance": 3.1,
+        "maxSpeed": 2,
+        "maxHeight": 4
+      },
+      {
+        "id": "pair-east",
+        "pass": true,
+        "seconds": 37.542,
+        "samples": 4505,
+        "minClearance": 0.1792,
+        "maxSpeed": 6.7761,
+        "maxHeight": 5.503
+      },
+      {
+        "id": "inspect-exit",
+        "pass": true,
+        "seconds": 22.367,
+        "samples": 2684,
+        "minClearance": 0.7101,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "visible-climb",
+        "pass": true,
+        "seconds": 16.575,
+        "samples": 1989,
+        "minClearance": 1.4236,
+        "maxSpeed": 6.67,
+        "maxHeight": 8
+      },
+      {
+        "id": "survey-north",
+        "pass": true,
+        "seconds": 69.825,
+        "samples": 8379,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 25
+      },
+      {
+        "id": "track-bridge",
+        "pass": true,
+        "seconds": 41.625,
+        "samples": 4995,
+        "minClearance": 1.6468,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "track-vent",
+        "pass": true,
+        "seconds": 64.5,
+        "samples": 7740,
+        "minClearance": 3.1,
+        "maxSpeed": 3,
+        "maxHeight": 24
+      }
+    ],
+    "faultsAccepted": [],
+    "falseCompletions": []
+  },
+  {
+    "summary": {
+      "seed": 609,
+      "density": 0,
+      "valid": 60,
+      "passed": 60,
+      "faults": 330,
+      "missed": 0,
+      "impossible": 16,
+      "falseSuccess": 0,
+      "grounded": 0
+    },
+    "obstructed": [],
+    "flights": [
+      {
+        "id": "takeoff",
+        "pass": true,
+        "seconds": 12.083,
+        "samples": 1450,
+        "minClearance": 3.1,
+        "maxSpeed": 4.9239,
+        "maxHeight": 12
+      },
+      {
+        "id": "vertical",
+        "pass": true,
+        "seconds": 13.3,
+        "samples": 1596,
+        "minClearance": 3.1,
+        "maxSpeed": 4.9239,
+        "maxHeight": 12
+      },
+      {
+        "id": "ramp",
+        "pass": true,
+        "seconds": 25.8,
+        "samples": 3096,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "north-road",
+        "pass": true,
+        "seconds": 33.2,
+        "samples": 3984,
+        "minClearance": 2.65,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "handoff",
+        "pass": true,
+        "seconds": 13.367,
+        "samples": 1604,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "rectangle-stop",
+        "pass": true,
+        "seconds": 34.333,
+        "samples": 4120,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "stair-step",
+        "pass": true,
+        "seconds": 21.3,
+        "samples": 2556,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 10
+      },
+      {
+        "id": "slow-return",
+        "pass": true,
+        "seconds": 53.733,
+        "samples": 6448,
+        "minClearance": 3.1,
+        "maxSpeed": 2,
+        "maxHeight": 4
+      },
+      {
+        "id": "south-west",
+        "pass": true,
+        "seconds": 21.583,
+        "samples": 2590,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "decimal",
+        "pass": true,
+        "seconds": 12.667,
+        "samples": 1520,
+        "minClearance": 3.1,
+        "maxSpeed": 4.8948,
+        "maxHeight": 6.5
+      },
+      {
+        "id": "stations",
+        "pass": true,
+        "seconds": 32.2,
+        "samples": 3864,
+        "minClearance": 2.65,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "bridge-stop",
+        "pass": true,
+        "seconds": 47.233,
+        "samples": 5668,
+        "minClearance": 2.65,
+        "maxSpeed": 3,
+        "maxHeight": 4
+      },
+      {
+        "id": "warehouse",
+        "pass": true,
+        "seconds": 30.208,
+        "samples": 3625,
+        "minClearance": 0.3389,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "detour",
+        "pass": true,
+        "seconds": 27.833,
+        "samples": 3340,
+        "minClearance": 0.8197,
+        "maxSpeed": 6.7565,
+        "maxHeight": 9
+      },
+      {
+        "id": "roof-watch",
+        "pass": true,
+        "seconds": 39.225,
+        "samples": 4707,
+        "minClearance": 1.0858,
+        "maxSpeed": 6.8,
+        "maxHeight": 21.371
+      },
+      {
+        "id": "reverse-route",
+        "pass": true,
+        "seconds": 38.517,
+        "samples": 4622,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "shuttle",
+        "pass": true,
+        "seconds": 51.7,
+        "samples": 6204,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "road-video",
+        "pass": true,
+        "seconds": 53.483,
+        "samples": 6418,
+        "minClearance": 2.65,
+        "maxSpeed": 3,
+        "maxHeight": 4
+      },
+      {
+        "id": "overpass",
+        "pass": true,
+        "seconds": 16.417,
+        "samples": 1970,
+        "minClearance": 3.1,
+        "maxSpeed": 6.2017,
+        "maxHeight": 22.136
+      },
+      {
+        "id": "turning-path",
+        "pass": true,
+        "seconds": 40.225,
+        "samples": 4827,
+        "minClearance": 3.1,
+        "maxSpeed": 4,
+        "maxHeight": 23.521
+      },
+      {
+        "id": "ceiling",
+        "pass": true,
+        "seconds": 28.158,
+        "samples": 3379,
+        "minClearance": 1.65,
+        "maxSpeed": 6.8,
+        "maxHeight": 5
+      },
+      {
+        "id": "overlook",
+        "pass": true,
+        "seconds": 12.683,
+        "samples": 1522,
+        "minClearance": 1.0327,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "two-sides",
+        "pass": true,
+        "seconds": 19.267,
+        "samples": 2312,
+        "minClearance": 0.1815,
+        "maxSpeed": 6.5507,
+        "maxHeight": 4.849
+      },
+      {
+        "id": "three-sides",
+        "pass": true,
+        "seconds": 20.75,
+        "samples": 2490,
+        "minClearance": 0.6952,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "bridge-above-below",
+        "pass": true,
+        "seconds": 32.667,
+        "samples": 3920,
+        "minClearance": 0.6987,
+        "maxSpeed": 6.8,
+        "maxHeight": 13.45
+      },
+      {
+        "id": "bridge-faces",
+        "pass": true,
+        "seconds": 19.433,
+        "samples": 2332,
+        "minClearance": 1.0239,
+        "maxSpeed": 6.8,
+        "maxHeight": 14.784
+      },
+      {
+        "id": "vents",
+        "pass": true,
+        "seconds": 26.075,
+        "samples": 3129,
+        "minClearance": 0.7101,
+        "maxSpeed": 5.6975,
+        "maxHeight": 16.36
+      },
+      {
+        "id": "trees",
+        "pass": true,
+        "seconds": 22.55,
+        "samples": 2706,
+        "minClearance": 1.2522,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "office",
+        "pass": true,
+        "seconds": 45.3,
+        "samples": 5436,
+        "minClearance": 1.3496,
+        "maxSpeed": 6.8,
+        "maxHeight": 15.54
+      },
+      {
+        "id": "mix",
+        "pass": true,
+        "seconds": 25.175,
+        "samples": 3021,
+        "minClearance": 0.7101,
+        "maxSpeed": 6.5507,
+        "maxHeight": 16.36
+      },
+      {
+        "id": "revisit",
+        "pass": true,
+        "seconds": 26.983,
+        "samples": 3238,
+        "minClearance": 1.35,
+        "maxSpeed": 6.8,
+        "maxHeight": 5.3
+      },
+      {
+        "id": "tree-roof",
+        "pass": true,
+        "seconds": 29.542,
+        "samples": 3545,
+        "minClearance": 0.635,
+        "maxSpeed": 6.8,
+        "maxHeight": 9.906
+      },
+      {
+        "id": "visible-return",
+        "pass": true,
+        "seconds": 11.1,
+        "samples": 1332,
+        "minClearance": 1.4236,
+        "maxSpeed": 6.5507,
+        "maxHeight": 4
+      },
+      {
+        "id": "visible-stay",
+        "pass": true,
+        "seconds": 6.342,
+        "samples": 761,
+        "minClearance": 1.0327,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "visible-route",
+        "pass": true,
+        "seconds": 17.967,
+        "samples": 2156,
+        "minClearance": 1.4236,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "visible-bypass",
+        "pass": true,
+        "seconds": 11.683,
+        "samples": 1402,
+        "minClearance": 1.0327,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "orbit",
+        "pass": true,
+        "seconds": 40.642,
+        "samples": 4877,
+        "minClearance": 3.1,
+        "maxSpeed": 4,
+        "maxHeight": 22
+      },
+      {
+        "id": "orbit-office",
+        "pass": true,
+        "seconds": 44.867,
+        "samples": 5384,
+        "minClearance": 0.8043,
+        "maxSpeed": 6.7998,
+        "maxHeight": 26
+      },
+      {
+        "id": "orbit-repeat",
+        "pass": true,
+        "seconds": 25.675,
+        "samples": 3081,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 19
+      },
+      {
+        "id": "perimeter",
+        "pass": true,
+        "seconds": 41.767,
+        "samples": 5012,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 22
+      },
+      {
+        "id": "perimeter-reverse",
+        "pass": true,
+        "seconds": 62.542,
+        "samples": 7505,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 24
+      },
+      {
+        "id": "survey",
+        "pass": true,
+        "seconds": 53.233,
+        "samples": 6388,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 22
+      },
+      {
+        "id": "survey-roof",
+        "pass": true,
+        "seconds": 140.875,
+        "samples": 16905,
+        "minClearance": 1.1265,
+        "maxSpeed": 4,
+        "maxHeight": 26
+      },
+      {
+        "id": "survey-edge",
+        "pass": true,
+        "seconds": 61.933,
+        "samples": 7432,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 26
+      },
+      {
+        "id": "standby",
+        "pass": true,
+        "seconds": 8,
+        "samples": 960,
+        "minClearance": 3.1,
+        "maxSpeed": 0,
+        "maxHeight": 4
+      },
+      {
+        "id": "elevator",
+        "pass": true,
+        "seconds": 15.642,
+        "samples": 1877,
+        "minClearance": 3.1,
+        "maxSpeed": 6.0306,
+        "maxHeight": 16
+      },
+      {
+        "id": "survey-offset",
+        "pass": true,
+        "seconds": 25.65,
+        "samples": 3078,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "switch-frame",
+        "pass": true,
+        "seconds": 22.575,
+        "samples": 2709,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "reverse-relative",
+        "pass": true,
+        "seconds": 37.183,
+        "samples": 4462,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "split-speed",
+        "pass": true,
+        "seconds": 42.8,
+        "samples": 5136,
+        "minClearance": 3.1,
+        "maxSpeed": 4,
+        "maxHeight": 4
+      },
+      {
+        "id": "shuttle-high",
+        "pass": true,
+        "seconds": 37.567,
+        "samples": 4508,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 16
+      },
+      {
+        "id": "level-marker",
+        "pass": true,
+        "seconds": 20.958,
+        "samples": 2515,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 26
+      },
+      {
+        "id": "wait-depart",
+        "pass": true,
+        "seconds": 13.433,
+        "samples": 1612,
+        "minClearance": 3.1,
+        "maxSpeed": 5.2064,
+        "maxHeight": 8
+      },
+      {
+        "id": "straight-video",
+        "pass": true,
+        "seconds": 33.358,
+        "samples": 4003,
+        "minClearance": 3.1,
+        "maxSpeed": 2,
+        "maxHeight": 4
+      },
+      {
+        "id": "pair-east",
+        "pass": true,
+        "seconds": 37.542,
+        "samples": 4505,
+        "minClearance": 0.1792,
+        "maxSpeed": 6.7761,
+        "maxHeight": 5.503
+      },
+      {
+        "id": "inspect-exit",
+        "pass": true,
+        "seconds": 22.367,
+        "samples": 2684,
+        "minClearance": 0.7101,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "visible-climb",
+        "pass": true,
+        "seconds": 16.575,
+        "samples": 1989,
+        "minClearance": 1.4236,
+        "maxSpeed": 6.67,
+        "maxHeight": 8
+      },
+      {
+        "id": "survey-north",
+        "pass": true,
+        "seconds": 69.825,
+        "samples": 8379,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 25
+      },
+      {
+        "id": "track-bridge",
+        "pass": true,
+        "seconds": 41.625,
+        "samples": 4995,
+        "minClearance": 1.6468,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "track-vent",
+        "pass": true,
+        "seconds": 64.5,
+        "samples": 7740,
+        "minClearance": 3.1,
+        "maxSpeed": 3,
+        "maxHeight": 24
+      }
+    ],
+    "faultsAccepted": [],
+    "falseCompletions": []
+  },
+  {
+    "summary": {
+      "seed": 2026,
+      "density": 2,
+      "valid": 60,
+      "passed": 58,
+      "faults": 330,
+      "missed": 0,
+      "impossible": 16,
+      "falseSuccess": 0,
+      "grounded": 2
+    },
+    "obstructed": [
+      {
+        "id": "shuttle",
+        "point": [
+          0,
+          4,
+          24
+        ]
+      },
+      {
+        "id": "split-speed",
+        "point": [
+          0,
+          4,
+          22
+        ]
+      }
+    ],
+    "flights": [
+      {
+        "id": "takeoff",
+        "pass": true,
+        "seconds": 12.083,
+        "samples": 1450,
+        "minClearance": 3.1,
+        "maxSpeed": 4.9239,
+        "maxHeight": 12
+      },
+      {
+        "id": "vertical",
+        "pass": true,
+        "seconds": 13.3,
+        "samples": 1596,
+        "minClearance": 3.1,
+        "maxSpeed": 4.9239,
+        "maxHeight": 12
+      },
+      {
+        "id": "ramp",
+        "pass": true,
+        "seconds": 25.8,
+        "samples": 3096,
+        "minClearance": 1.8996,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "north-road",
+        "pass": true,
+        "seconds": 36.317,
+        "samples": 4358,
+        "minClearance": 0.3205,
+        "maxSpeed": 6.0306,
+        "maxHeight": 5.478
+      },
+      {
+        "id": "handoff",
+        "pass": true,
+        "seconds": 13.367,
+        "samples": 1604,
+        "minClearance": 1.0073,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "rectangle-stop",
+        "pass": true,
+        "seconds": 34.333,
+        "samples": 4120,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "stair-step",
+        "pass": true,
+        "seconds": 21.3,
+        "samples": 2556,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 10
+      },
+      {
+        "id": "slow-return",
+        "pass": true,
+        "seconds": 58.875,
+        "samples": 7065,
+        "minClearance": 0.3444,
+        "maxSpeed": 1.9969,
+        "maxHeight": 7.713
+      },
+      {
+        "id": "south-west",
+        "pass": true,
+        "seconds": 21.583,
+        "samples": 2590,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "decimal",
+        "pass": true,
+        "seconds": 12.667,
+        "samples": 1520,
+        "minClearance": 3.1,
+        "maxSpeed": 4.8948,
+        "maxHeight": 6.5
+      },
+      {
+        "id": "stations",
+        "pass": true,
+        "seconds": 35.317,
+        "samples": 4238,
+        "minClearance": 0.3205,
+        "maxSpeed": 6.0306,
+        "maxHeight": 5.478
+      },
+      {
+        "id": "bridge-stop",
+        "pass": true,
+        "seconds": 39.567,
+        "samples": 4748,
+        "minClearance": 0.5202,
+        "maxSpeed": 2.9934,
+        "maxHeight": 5.994
+      },
+      {
+        "id": "warehouse",
+        "pass": true,
+        "seconds": 30.7,
+        "samples": 3684,
+        "minClearance": 0.3166,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "detour",
+        "pass": true,
+        "seconds": 29.783,
+        "samples": 3574,
+        "minClearance": 0.247,
+        "maxSpeed": 6.7571,
+        "maxHeight": 12.844
+      },
+      {
+        "id": "roof-watch",
+        "pass": true,
+        "seconds": 39.225,
+        "samples": 4707,
+        "minClearance": 1.0858,
+        "maxSpeed": 6.8,
+        "maxHeight": 21.371
+      },
+      {
+        "id": "reverse-route",
+        "pass": true,
+        "seconds": 38.517,
+        "samples": 4622,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "shuttle",
+        "pass": false,
+        "seconds": 0,
+        "samples": 0,
+        "minClearance": null,
+        "maxSpeed": 0,
+        "maxHeight": 0,
+        "issues": [
+          "未完成",
+          "停靠点、顺序或时长"
+        ],
+        "error": "航线 · 第 1 个动作 · 目标落在障碍物或安全缓冲区内，请选择净空充足的坐标"
+      },
+      {
+        "id": "road-video",
+        "pass": true,
+        "seconds": 48.35,
+        "samples": 5802,
+        "minClearance": 0.3204,
+        "maxSpeed": 2.9933,
+        "maxHeight": 5.478
+      },
+      {
+        "id": "overpass",
+        "pass": true,
+        "seconds": 16.417,
+        "samples": 1970,
+        "minClearance": 3.1,
+        "maxSpeed": 6.2017,
+        "maxHeight": 22.136
+      },
+      {
+        "id": "turning-path",
+        "pass": true,
+        "seconds": 40.225,
+        "samples": 4827,
+        "minClearance": 3.1,
+        "maxSpeed": 4,
+        "maxHeight": 23.521
+      },
+      {
+        "id": "ceiling",
+        "pass": true,
+        "seconds": 28.767,
+        "samples": 3452,
+        "minClearance": 0.15,
+        "maxSpeed": 6.8,
+        "maxHeight": 5.637
+      },
+      {
+        "id": "overlook",
+        "pass": true,
+        "seconds": 12.683,
+        "samples": 1522,
+        "minClearance": 1.0327,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "two-sides",
+        "pass": true,
+        "seconds": 19.267,
+        "samples": 2312,
+        "minClearance": 0.1815,
+        "maxSpeed": 6.5507,
+        "maxHeight": 4.849
+      },
+      {
+        "id": "three-sides",
+        "pass": true,
+        "seconds": 20.75,
+        "samples": 2490,
+        "minClearance": 0.6952,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "bridge-above-below",
+        "pass": true,
+        "seconds": 32.333,
+        "samples": 3880,
+        "minClearance": 0.6987,
+        "maxSpeed": 6.8,
+        "maxHeight": 13.45
+      },
+      {
+        "id": "bridge-faces",
+        "pass": true,
+        "seconds": 19.433,
+        "samples": 2332,
+        "minClearance": 1.0239,
+        "maxSpeed": 6.8,
+        "maxHeight": 14.784
+      },
+      {
+        "id": "vents",
+        "pass": true,
+        "seconds": 26.075,
+        "samples": 3129,
+        "minClearance": 0.7101,
+        "maxSpeed": 5.6975,
+        "maxHeight": 16.36
+      },
+      {
+        "id": "trees",
+        "pass": true,
+        "seconds": 22.567,
+        "samples": 2708,
+        "minClearance": 1.3099,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "office",
+        "pass": true,
+        "seconds": 45.3,
+        "samples": 5436,
+        "minClearance": 1.3496,
+        "maxSpeed": 6.8,
+        "maxHeight": 15.54
+      },
+      {
+        "id": "mix",
+        "pass": true,
+        "seconds": 25.175,
+        "samples": 3021,
+        "minClearance": 0.7101,
+        "maxSpeed": 6.5507,
+        "maxHeight": 16.36
+      },
+      {
+        "id": "revisit",
+        "pass": true,
+        "seconds": 29.267,
+        "samples": 3512,
+        "minClearance": 0.765,
+        "maxSpeed": 6.5507,
+        "maxHeight": 6.12
+      },
+      {
+        "id": "tree-roof",
+        "pass": true,
+        "seconds": 29.442,
+        "samples": 3533,
+        "minClearance": 0.635,
+        "maxSpeed": 6.8,
+        "maxHeight": 9.45
+      },
+      {
+        "id": "visible-return",
+        "pass": true,
+        "seconds": 11.1,
+        "samples": 1332,
+        "minClearance": 1.4236,
+        "maxSpeed": 6.5507,
+        "maxHeight": 4
+      },
+      {
+        "id": "visible-stay",
+        "pass": true,
+        "seconds": 6.342,
+        "samples": 761,
+        "minClearance": 1.0327,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "visible-route",
+        "pass": true,
+        "seconds": 17.967,
+        "samples": 2156,
+        "minClearance": 1.0073,
+        "maxSpeed": 6.8,
+        "maxHeight": 4
+      },
+      {
+        "id": "visible-bypass",
+        "pass": true,
+        "seconds": 11.683,
+        "samples": 1402,
+        "minClearance": 1.0327,
+        "maxSpeed": 6.7999,
+        "maxHeight": 4.67
+      },
+      {
+        "id": "orbit",
+        "pass": true,
+        "seconds": 40.642,
+        "samples": 4877,
+        "minClearance": 3.1,
+        "maxSpeed": 4,
+        "maxHeight": 22
+      },
+      {
+        "id": "orbit-office",
+        "pass": true,
+        "seconds": 44.867,
+        "samples": 5384,
+        "minClearance": 0.8043,
+        "maxSpeed": 6.7998,
+        "maxHeight": 26
+      },
+      {
+        "id": "orbit-repeat",
+        "pass": true,
+        "seconds": 25.675,
+        "samples": 3081,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 19
+      },
+      {
+        "id": "perimeter",
+        "pass": true,
+        "seconds": 41.767,
+        "samples": 5012,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 22
+      },
+      {
+        "id": "perimeter-reverse",
+        "pass": true,
+        "seconds": 62.542,
+        "samples": 7505,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 24
+      },
+      {
+        "id": "survey",
+        "pass": true,
+        "seconds": 53.233,
+        "samples": 6388,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 22
+      },
+      {
+        "id": "survey-roof",
+        "pass": true,
+        "seconds": 140.875,
+        "samples": 16905,
+        "minClearance": 1.1265,
+        "maxSpeed": 4,
+        "maxHeight": 26
+      },
+      {
+        "id": "survey-edge",
+        "pass": true,
+        "seconds": 61.933,
+        "samples": 7432,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 26
+      },
+      {
+        "id": "standby",
+        "pass": true,
+        "seconds": 8,
+        "samples": 960,
+        "minClearance": 3.1,
+        "maxSpeed": 0,
+        "maxHeight": 4
+      },
+      {
+        "id": "elevator",
+        "pass": true,
+        "seconds": 15.642,
+        "samples": 1877,
+        "minClearance": 3.1,
+        "maxSpeed": 6.0306,
+        "maxHeight": 16
+      },
+      {
+        "id": "survey-offset",
+        "pass": true,
+        "seconds": 25.65,
+        "samples": 3078,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "switch-frame",
+        "pass": true,
+        "seconds": 22.575,
+        "samples": 2709,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 18
+      },
+      {
+        "id": "reverse-relative",
+        "pass": true,
+        "seconds": 37.183,
+        "samples": 4462,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "split-speed",
+        "pass": false,
+        "seconds": 0,
+        "samples": 0,
+        "minClearance": null,
+        "maxSpeed": 0,
+        "maxHeight": 0,
+        "issues": [
+          "未完成",
+          "停靠点、顺序或时长"
+        ],
+        "error": "航线 · 第 1 个动作 · 目标落在障碍物或安全缓冲区内，请选择净空充足的坐标"
+      },
+      {
+        "id": "shuttle-high",
+        "pass": true,
+        "seconds": 37.567,
+        "samples": 4508,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 16
+      },
+      {
+        "id": "level-marker",
+        "pass": true,
+        "seconds": 20.958,
+        "samples": 2515,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 26
+      },
+      {
+        "id": "wait-depart",
+        "pass": true,
+        "seconds": 13.433,
+        "samples": 1612,
+        "minClearance": 3.1,
+        "maxSpeed": 5.2064,
+        "maxHeight": 8
+      },
+      {
+        "id": "straight-video",
+        "pass": true,
+        "seconds": 33.358,
+        "samples": 4003,
+        "minClearance": 3.0069,
+        "maxSpeed": 2,
+        "maxHeight": 4
+      },
+      {
+        "id": "pair-east",
+        "pass": true,
+        "seconds": 37.617,
+        "samples": 4514,
+        "minClearance": 0.1898,
+        "maxSpeed": 6.7761,
+        "maxHeight": 6.364
+      },
+      {
+        "id": "inspect-exit",
+        "pass": true,
+        "seconds": 22.367,
+        "samples": 2684,
+        "minClearance": 0.7101,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "visible-climb",
+        "pass": true,
+        "seconds": 16.575,
+        "samples": 1989,
+        "minClearance": 1.4236,
+        "maxSpeed": 6.67,
+        "maxHeight": 8
+      },
+      {
+        "id": "survey-north",
+        "pass": true,
+        "seconds": 69.825,
+        "samples": 8379,
+        "minClearance": 3.1,
+        "maxSpeed": 6.8,
+        "maxHeight": 25
+      },
+      {
+        "id": "track-bridge",
+        "pass": true,
+        "seconds": 41.625,
+        "samples": 4995,
+        "minClearance": 1.6468,
+        "maxSpeed": 6.8,
+        "maxHeight": 20
+      },
+      {
+        "id": "track-vent",
+        "pass": true,
+        "seconds": 64.5,
+        "samples": 7740,
+        "minClearance": 3.1,
+        "maxSpeed": 3,
+        "maxHeight": 24
+      }
+    ],
+    "faultsAccepted": [],
+    "falseCompletions": []
+  }
+]

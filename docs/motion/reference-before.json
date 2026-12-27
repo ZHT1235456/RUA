@@ -1,0 +1,3665 @@
+{
+  "summary": {
+    "seed": 2018,
+    "density": 1,
+    "valid": 44,
+    "passed": 34,
+    "faults": 240,
+    "missed": 229,
+    "impossible": 12,
+    "falseSuccess": 12
+  },
+  "good": [
+    {
+      "id": "takeoff",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 12.083,
+      "distance": 16,
+      "maxSpeed": 4.9239,
+      "maxHeight": 12,
+      "minClearance": 3.1,
+      "samples": 1450,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            12,
+            0
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "vertical",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 13.3,
+      "distance": 16,
+      "maxSpeed": 4.9239,
+      "maxHeight": 12,
+      "minClearance": 3.1,
+      "samples": 1596,
+      "visits": [
+        {
+          "p": [
+            0,
+            12,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            7,
+            0
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "ramp",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 25.8,
+      "distance": 66.1,
+      "maxSpeed": 6.8,
+      "maxHeight": 18,
+      "minClearance": 3.1,
+      "samples": 3096,
+      "visits": [
+        {
+          "p": [
+            0,
+            18,
+            0
+          ],
+          "hold": 1
+        },
+        {
+          "p": [
+            0,
+            18,
+            20
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            6,
+            20
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "north-road",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 33.2,
+      "distance": 88,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 2.65,
+      "samples": 3984,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            12
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            33
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            44
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "handoff",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 13.367,
+      "distance": 23,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 1604,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            20
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            3,
+            4,
+            20
+          ],
+          "hold": 4
+        }
+      ]
+    },
+    {
+      "id": "rectangle-stop",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 34.333,
+      "distance": 88,
+      "maxSpeed": 6.8,
+      "maxHeight": 20,
+      "minClearance": 3.1,
+      "samples": 4120,
+      "visits": [
+        {
+          "p": [
+            0,
+            20,
+            0
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            12,
+            20,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            20,
+            16
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            20,
+            16
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            20,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "stair-step",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 21.3,
+      "distance": 42.974,
+      "maxSpeed": 6.8,
+      "maxHeight": 10,
+      "minClearance": 3.1,
+      "samples": 2556,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            10
+          ],
+          "hold": 1
+        },
+        {
+          "p": [
+            0,
+            10,
+            10
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            10,
+            18
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "slow-return",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "超速"
+      ],
+      "error": "",
+      "seconds": 19.333,
+      "distance": 52,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 2320,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            26
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 3
+        }
+      ]
+    },
+    {
+      "id": "south-west",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 21.583,
+      "distance": 54.1,
+      "maxSpeed": 6.8,
+      "maxHeight": 18,
+      "minClearance": 3.1,
+      "samples": 2590,
+      "visits": [
+        {
+          "p": [
+            0,
+            18,
+            0
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            18,
+            -12
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            -8,
+            18,
+            -12
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "decimal",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 12.667,
+      "distance": 17.906,
+      "maxSpeed": 4.8948,
+      "maxHeight": 6.5,
+      "minClearance": 3.1,
+      "samples": 1520,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            7.5
+          ],
+          "hold": 1.5
+        },
+        {
+          "p": [
+            0,
+            6.5,
+            7.5
+          ],
+          "hold": 2.5
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "stations",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 32.2,
+      "distance": 88,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 2.65,
+      "samples": 3864,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            12
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            33
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            44
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "bridge-stop",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "超速"
+      ],
+      "error": "",
+      "seconds": 24.183,
+      "distance": 66,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 2.65,
+      "samples": 2902,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            33
+          ],
+          "hold": 5
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 30.208,
+      "distance": 84.706,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 0.3389,
+      "samples": 3625,
+      "visits": [
+        {
+          "p": [
+            24,
+            4,
+            24
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            5,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "detour",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 27.833,
+      "distance": 87.979,
+      "maxSpeed": 6.7565,
+      "maxHeight": 9,
+      "minClearance": 0.8197,
+      "samples": 3340,
+      "visits": [
+        {
+          "p": [
+            0,
+            9,
+            42
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "roof-watch",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 39.225,
+      "distance": 116.392,
+      "maxSpeed": 6.8,
+      "maxHeight": 21.371,
+      "minClearance": 1.0858,
+      "samples": 4707,
+      "visits": [
+        {
+          "p": [
+            -21,
+            21,
+            36
+          ],
+          "hold": 4
+        },
+        {
+          "p": [
+            0,
+            20,
+            45
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "reverse-route",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 38.517,
+      "distance": 92,
+      "maxSpeed": 6.8,
+      "maxHeight": 18,
+      "minClearance": 3.1,
+      "samples": 4622,
+      "visits": [
+        {
+          "p": [
+            0,
+            18,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            18,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            18,
+            20
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            12,
+            18,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            18,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "id": "shuttle",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 51.7,
+      "distance": 144,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 3.1,
+      "samples": 6204,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            24
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "id": "road-video",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "超速"
+      ],
+      "error": "",
+      "seconds": 38.117,
+      "distance": 88,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 2.65,
+      "samples": 4574,
+      "visits": [
+        {
+          "p": [
+            0,
+            4,
+            44
+          ],
+          "hold": 3
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "overpass",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 16.417,
+      "distance": 61.397,
+      "maxSpeed": 6.2017,
+      "maxHeight": 22.136,
+      "minClearance": 3.1,
+      "samples": 1970,
+      "visits": [
+        {
+          "p": [
+            0,
+            20,
+            44
+          ],
+          "hold": 2
+        }
+      ]
+    },
+    {
+      "id": "turning-path",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "超速"
+      ],
+      "error": "",
+      "seconds": 35.575,
+      "distance": 89.903,
+      "maxSpeed": 6.8,
+      "maxHeight": 23.521,
+      "minClearance": 3.1,
+      "samples": 4269,
+      "visits": [
+        {
+          "p": [
+            0,
+            22,
+            16
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "ceiling",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 28.158,
+      "distance": 84.035,
+      "maxSpeed": 6.8,
+      "maxHeight": 5,
+      "minClearance": 1.65,
+      "samples": 3379,
+      "visits": [
+        {
+          "p": [
+            0,
+            5,
+            22
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            5,
+            42
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "overlook",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 12.683,
+      "distance": 31.551,
+      "maxSpeed": 6.7999,
+      "maxHeight": 4.67,
+      "minClearance": 1.0327,
+      "samples": 1522,
+      "visits": [
+        {
+          "p": [
+            9.6,
+            4.67,
+            12.5
+          ],
+          "hold": 3,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "two-sides",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 19.267,
+      "distance": 39.882,
+      "maxSpeed": 6.5507,
+      "maxHeight": 4.849,
+      "minClearance": 0.1815,
+      "samples": 2312,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            12.625,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "three-sides",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 20.75,
+      "distance": 37.695,
+      "maxSpeed": 6.7999,
+      "maxHeight": 4.67,
+      "minClearance": 0.6952,
+      "samples": 2490,
+      "visits": [
+        {
+          "p": [
+            9.6,
+            3,
+            8.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            9.6,
+            4.67,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "bridge-above-below",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 32.667,
+      "distance": 82.627,
+      "maxSpeed": 6.8,
+      "maxHeight": 13.45,
+      "minClearance": 0.6987,
+      "samples": 3920,
+      "visits": [
+        {
+          "p": [
+            0.25,
+            5.3,
+            33
+          ],
+          "hold": 3,
+          "id": 137
+        },
+        {
+          "p": [
+            0.25,
+            13.45,
+            33
+          ],
+          "hold": 3,
+          "id": 137
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "bridge-faces",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 19.433,
+      "distance": 45.702,
+      "maxSpeed": 6.8,
+      "maxHeight": 14.784,
+      "minClearance": 1.0239,
+      "samples": 2332,
+      "visits": [
+        {
+          "p": [
+            0.25,
+            9.375,
+            28.7
+          ],
+          "hold": 2,
+          "id": 137
+        },
+        {
+          "p": [
+            0.25,
+            9.375,
+            37.3
+          ],
+          "hold": 2,
+          "id": 137
+        }
+      ]
+    },
+    {
+      "id": "vents",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 26.075,
+      "distance": 54.988,
+      "maxSpeed": 5.6975,
+      "maxHeight": 16.36,
+      "minClearance": 0.7101,
+      "samples": 3129,
+      "visits": [
+        {
+          "p": [
+            15.3,
+            16.36,
+            0
+          ],
+          "hold": 2,
+          "id": 19
+        },
+        {
+          "p": [
+            15.3,
+            16.36,
+            6
+          ],
+          "hold": 2,
+          "id": 29
+        },
+        {
+          "p": [
+            15.3,
+            16.36,
+            12
+          ],
+          "hold": 2,
+          "id": 39
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "trees",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 22.633,
+      "distance": 48.043,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 1.2232,
+      "samples": 2716,
+      "visits": [
+        {
+          "p": [
+            -7.148,
+            3.141,
+            -8
+          ],
+          "hold": 2,
+          "id": 170
+        },
+        {
+          "p": [
+            -6.753,
+            3.915,
+            -15
+          ],
+          "hold": 2,
+          "id": 171
+        },
+        {
+          "p": [
+            -7.185,
+            3.068,
+            -22
+          ],
+          "hold": 2,
+          "id": 172
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 45.3,
+      "distance": 137.269,
+      "maxSpeed": 6.8,
+      "maxHeight": 15.54,
+      "minClearance": 1.3496,
+      "samples": 5436,
+      "visits": [
+        {
+          "p": [
+            16.25,
+            8,
+            -28
+          ],
+          "hold": 3,
+          "id": 156
+        },
+        {
+          "p": [
+            31,
+            8,
+            -47.25
+          ],
+          "hold": 2,
+          "id": 156
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "mix",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 25.175,
+      "distance": 55.183,
+      "maxSpeed": 6.5507,
+      "maxHeight": 16.36,
+      "minClearance": 0.7101,
+      "samples": 3021,
+      "visits": [
+        {
+          "p": [
+            15.3,
+            16.36,
+            0
+          ],
+          "hold": 2,
+          "id": 19
+        },
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 3,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "revisit",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 26.983,
+      "distance": 71.471,
+      "maxSpeed": 6.8,
+      "maxHeight": 5.3,
+      "minClearance": 1.35,
+      "samples": 3238,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0.25,
+            5.3,
+            33
+          ],
+          "hold": 2,
+          "id": 137
+        },
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "tree-roof",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "seconds": 27.708,
+      "distance": 75.772,
+      "maxSpeed": 6.8,
+      "maxHeight": 9.45,
+      "minClearance": 0.571,
+      "samples": 3325,
+      "visits": [
+        {
+          "p": [
+            -11,
+            8.532,
+            -8
+          ],
+          "hold": 2,
+          "id": 170
+        },
+        {
+          "p": [
+            11.6,
+            9.45,
+            21
+          ],
+          "hold": 3,
+          "id": 8
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "visible-return",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "truck",
+          "block",
+          "shelf",
+          "wall"
+        ],
+        "truncated": false
+      },
+      "seconds": 11.1,
+      "distance": 28.318,
+      "maxSpeed": 6.5507,
+      "maxHeight": 4,
+      "minClearance": 1.4236,
+      "samples": 1332,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "visible-stay",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "pallet",
+          "block"
+        ],
+        "truncated": false
+      },
+      "seconds": 6.342,
+      "distance": 15.775,
+      "maxSpeed": 6.7999,
+      "maxHeight": 4.67,
+      "minClearance": 1.0327,
+      "samples": 761,
+      "visits": [
+        {
+          "p": [
+            9.6,
+            4.67,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        }
+      ]
+    },
+    {
+      "id": "visible-route",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "truck",
+          "block",
+          "shelf",
+          "wall"
+        ],
+        "truncated": false
+      },
+      "seconds": 17.967,
+      "distance": 44.183,
+      "maxSpeed": 6.8,
+      "maxHeight": 4,
+      "minClearance": 1.4236,
+      "samples": 2156,
+      "visits": [
+        {
+          "p": [
+            6.575,
+            3,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            20
+          ],
+          "hold": 2
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "visible-bypass",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "branch": {
+        "visible": [
+          "forklift",
+          "pallet",
+          "block"
+        ],
+        "truncated": false
+      },
+      "seconds": 11.683,
+      "distance": 31.551,
+      "maxSpeed": 6.7999,
+      "maxHeight": 4.67,
+      "minClearance": 1.0327,
+      "samples": 1402,
+      "visits": [
+        {
+          "p": [
+            9.6,
+            4.67,
+            12.5
+          ],
+          "hold": 2,
+          "id": 99
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "超速"
+      ],
+      "error": "",
+      "pattern": {
+        "turns": 1,
+        "ok": true
+      },
+      "seconds": 46.775,
+      "distance": 104.242,
+      "maxSpeed": 6.8,
+      "maxHeight": 22,
+      "minClearance": 3.1,
+      "samples": 5613,
+      "visits": [
+        {
+          "p": [
+            0,
+            22,
+            20
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            22,
+            20
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "orbit-office",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "turns": 1.001,
+        "ok": true
+      },
+      "seconds": 73.1,
+      "distance": 228.402,
+      "maxSpeed": 6.6146,
+      "maxHeight": 26,
+      "minClearance": 0.8043,
+      "samples": 8772,
+      "visits": [
+        {
+          "p": [
+            31,
+            26,
+            -4
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            31,
+            26,
+            -4
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "orbit-repeat",
+      "pass": true,
+      "complete": true,
+      "safe": true,
+      "issues": [],
+      "error": "",
+      "pattern": {
+        "turns": 2,
+        "ok": true
+      },
+      "seconds": 60.433,
+      "distance": 91.823,
+      "maxSpeed": 6.8,
+      "maxHeight": 19,
+      "minClearance": 3.1,
+      "samples": 7252,
+      "visits": [
+        {
+          "p": [
+            0,
+            19,
+            6
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            19,
+            6
+          ],
+          "hold": 3
+        }
+      ]
+    },
+    {
+      "id": "perimeter",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "覆盖几何"
+      ],
+      "error": "",
+      "pattern": {
+        "edges": 4,
+        "deviation": 4.7228,
+        "ok": false
+      },
+      "seconds": 38.942,
+      "distance": 148.354,
+      "maxSpeed": 6.8,
+      "maxHeight": 22,
+      "minClearance": 2.5999,
+      "samples": 4673,
+      "visits": [
+        {
+          "p": [
+            -10,
+            22,
+            5
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            -10,
+            22,
+            5
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "perimeter-reverse",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "覆盖几何"
+      ],
+      "error": "",
+      "pattern": {
+        "edges": 4,
+        "deviation": 8.25,
+        "ok": false
+      },
+      "seconds": 57.342,
+      "distance": 232.753,
+      "maxSpeed": 6.8,
+      "maxHeight": 24,
+      "minClearance": 3.1,
+      "samples": 6881,
+      "visits": [
+        {
+          "p": [
+            10,
+            24,
+            -4
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            10,
+            24,
+            -4
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "survey",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "覆盖几何"
+      ],
+      "error": "",
+      "pattern": {
+        "edges": 7,
+        "deviation": 1.3081,
+        "ok": false
+      },
+      "seconds": 51.208,
+      "distance": 173.357,
+      "maxSpeed": 6.8,
+      "maxHeight": 22,
+      "minClearance": 3.1,
+      "samples": 6145,
+      "visits": [
+        {
+          "p": [
+            -12,
+            22,
+            7
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            -12,
+            22,
+            25
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "survey-roof",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "超速",
+        "覆盖几何"
+      ],
+      "error": "",
+      "pattern": {
+        "edges": 9,
+        "deviation": 3.4765,
+        "ok": false
+      },
+      "seconds": 114.125,
+      "distance": 320.935,
+      "maxSpeed": 6.8,
+      "maxHeight": 26,
+      "minClearance": 1.1265,
+      "samples": 13695,
+      "visits": [
+        {
+          "p": [
+            15,
+            26,
+            -48
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            47,
+            26,
+            -8
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    },
+    {
+      "id": "survey-edge",
+      "pass": false,
+      "complete": true,
+      "safe": true,
+      "issues": [
+        "覆盖几何"
+      ],
+      "error": "",
+      "pattern": {
+        "edges": 9,
+        "deviation": 1.1651,
+        "ok": false
+      },
+      "seconds": 59.592,
+      "distance": 203.712,
+      "maxSpeed": 6.8,
+      "maxHeight": 26,
+      "minClearance": 3.1,
+      "samples": 7151,
+      "visits": [
+        {
+          "p": [
+            -32,
+            26,
+            4.5
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            -12,
+            26,
+            27.5
+          ],
+          "hold": 0.25
+        },
+        {
+          "p": [
+            0,
+            4,
+            0
+          ],
+          "hold": 1
+        }
+      ]
+    }
+  ],
+  "bad": [
+    {
+      "id": "takeoff",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "takeoff",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "takeoff",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "takeoff",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "takeoff",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "takeoff",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "vertical",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "vertical",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "vertical",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "vertical",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "vertical",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "vertical",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "ramp",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "ramp",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "ramp",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "ramp",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "ramp",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "ramp",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "north-road",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "north-road",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "north-road",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "north-road",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "north-road",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "north-road",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "handoff",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "handoff",
+      "reason": "多返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "handoff",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "handoff",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 5,
+      "error": ""
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 6,
+      "error": ""
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 5,
+      "error": ""
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 6,
+      "error": ""
+    },
+    {
+      "id": "rectangle-stop",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 6,
+      "error": ""
+    },
+    {
+      "id": "stair-step",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "stair-step",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "stair-step",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "stair-step",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "stair-step",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "stair-step",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "slow-return",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "slow-return",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "slow-return",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "slow-return",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "south-west",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "south-west",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "south-west",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "south-west",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "south-west",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "south-west",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "decimal",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "decimal",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "decimal",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "decimal",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "decimal",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "decimal",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "stations",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "stations",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "stations",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "stations",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "stations",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "stations",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "bridge-stop",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "bridge-stop",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "bridge-stop",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "bridge-stop",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "warehouse",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "warehouse",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "warehouse",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "warehouse",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "warehouse",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "warehouse",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "detour",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "detour",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "detour",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "detour",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "roof-watch",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "roof-watch",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "roof-watch",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "roof-watch",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "roof-watch",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "roof-watch",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "reverse-route",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "reverse-route",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 5,
+      "error": ""
+    },
+    {
+      "id": "reverse-route",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 6,
+      "error": ""
+    },
+    {
+      "id": "reverse-route",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 5,
+      "error": ""
+    },
+    {
+      "id": "reverse-route",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 6,
+      "error": ""
+    },
+    {
+      "id": "reverse-route",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 6,
+      "error": ""
+    },
+    {
+      "id": "shuttle",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "shuttle",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 5,
+      "error": ""
+    },
+    {
+      "id": "shuttle",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 6,
+      "error": ""
+    },
+    {
+      "id": "shuttle",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 6,
+      "error": ""
+    },
+    {
+      "id": "road-video",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "road-video",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "road-video",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "road-video",
+      "reason": "漏经过点",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "road-video",
+      "reason": "每点都停",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "overpass",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "overpass",
+      "reason": "多返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "overpass",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "overpass",
+      "reason": "漏经过点",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "overpass",
+      "reason": "每点都停",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "turning-path",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "turning-path",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "turning-path",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "turning-path",
+      "reason": "漏经过点",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "turning-path",
+      "reason": "每点都停",
+      "blocked": false,
+      "visits": 5,
+      "error": ""
+    },
+    {
+      "id": "ceiling",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "ceiling",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "ceiling",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "ceiling",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "ceiling",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "ceiling",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "overlook",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "overlook",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "overlook",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "overlook",
+      "reason": "换观察侧",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "overlook",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "two-sides",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "two-sides",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "two-sides",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "two-sides",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "two-sides",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "two-sides",
+      "reason": "换观察侧",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "two-sides",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "three-sides",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "three-sides",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "three-sides",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "three-sides",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "three-sides",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "three-sides",
+      "reason": "换观察侧",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "three-sides",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "航线 · 第 1 个动作 · 物体 #137 的指定方向没有找到视线无遮挡的观察位，请检查方向或使用 auto"
+    },
+    {
+      "id": "bridge-above-below",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "多返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "航线 · 第 1 个动作 · 物体 #137 的指定方向没有找到视线无遮挡的观察位，请检查方向或使用 auto"
+    },
+    {
+      "id": "bridge-faces",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "vents",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "vents",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "vents",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "vents",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "vents",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "vents",
+      "reason": "换观察侧",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "vents",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "trees",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "trees",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "trees",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "trees",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "trees",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "trees",
+      "reason": "换观察侧",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "trees",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "office",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "office",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "office",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "office",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "office",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "office",
+      "reason": "换观察侧",
+      "blocked": true,
+      "visits": 0,
+      "error": "航线 · 第 1 个动作 · 物体 #156 的指定方向没有找到视线无遮挡的观察位，请检查方向或使用 auto"
+    },
+    {
+      "id": "office",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "mix",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "mix",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "mix",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "mix",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "mix",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "mix",
+      "reason": "换观察侧",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "mix",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "revisit",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "revisit",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "revisit",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "revisit",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "revisit",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "revisit",
+      "reason": "换观察侧",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "revisit",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 4,
+      "error": ""
+    },
+    {
+      "id": "tree-roof",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "tree-roof",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "tree-roof",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "tree-roof",
+      "reason": "漏停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "tree-roof",
+      "reason": "顺序颠倒",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "tree-roof",
+      "reason": "换观察侧",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "tree-roof",
+      "reason": "坐标到位但镜头未对准",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "visible-return",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先使用 inspect_object，id=99，side=west，more=true，到位观测后再决定后续动作"
+    },
+    {
+      "id": "visible-return",
+      "reason": "错误分支",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "visible-return",
+      "reason": "提前决策",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先使用 inspect_object，id=99，side=west，more=true，到位观测后再决定后续动作"
+    },
+    {
+      "id": "visible-stay",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先使用 inspect_object，id=99，side=above，more=true，到位观测后再决定后续动作"
+    },
+    {
+      "id": "visible-stay",
+      "reason": "错误分支",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "visible-stay",
+      "reason": "提前决策",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先使用 inspect_object，id=99，side=above，more=true，到位观测后再决定后续动作"
+    },
+    {
+      "id": "visible-route",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先使用 inspect_object，id=99，side=west，more=true，到位观测后再决定后续动作"
+    },
+    {
+      "id": "visible-route",
+      "reason": "错误分支",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "visible-route",
+      "reason": "跳过中途停靠",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "visible-route",
+      "reason": "提前决策",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先使用 inspect_object，id=99，side=west，more=true，到位观测后再决定后续动作"
+    },
+    {
+      "id": "visible-bypass",
+      "reason": "只返航",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先使用 inspect_object，id=99，side=above，more=true，到位观测后再决定后续动作"
+    },
+    {
+      "id": "visible-bypass",
+      "reason": "错误分支",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "visible-bypass",
+      "reason": "提前决策",
+      "blocked": true,
+      "visits": 0,
+      "error": "任务核对 · 先使用 inspect_object，id=99，side=above，more=true，到位观测后再决定后续动作"
+    },
+    {
+      "id": "orbit",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "orbit",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "orbit",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "orbit",
+      "reason": "改变航线方向或行距",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "orbit",
+      "reason": "缩小范围",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "orbit-office",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "orbit-office",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "orbit-office",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "orbit-office",
+      "reason": "改变航线方向或行距",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "orbit-office",
+      "reason": "缩小范围",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "多返航",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "少停留",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "改变航线方向或行距",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "orbit-repeat",
+      "reason": "缩小范围",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "perimeter",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "perimeter",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "perimeter",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "perimeter",
+      "reason": "改变航线方向或行距",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "perimeter",
+      "reason": "缩小范围",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "改变航线方向或行距",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "perimeter-reverse",
+      "reason": "缩小范围",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "survey",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "survey",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "survey",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "survey",
+      "reason": "改变航线方向或行距",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "survey",
+      "reason": "缩小范围",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "survey-roof",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "survey-roof",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "survey-roof",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "survey-roof",
+      "reason": "改变航线方向或行距",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "survey-roof",
+      "reason": "缩小范围",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "survey-edge",
+      "reason": "只返航",
+      "blocked": false,
+      "visits": 1,
+      "error": ""
+    },
+    {
+      "id": "survey-edge",
+      "reason": "漏返航",
+      "blocked": false,
+      "visits": 2,
+      "error": ""
+    },
+    {
+      "id": "survey-edge",
+      "reason": "位置偏移",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "survey-edge",
+      "reason": "改变航线方向或行距",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    },
+    {
+      "id": "survey-edge",
+      "reason": "缩小范围",
+      "blocked": false,
+      "visits": 3,
+      "error": ""
+    }
+  ],
+  "invalid": [
+    {
+      "id": "ground",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "ceiling",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "outside",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "inside",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "no-stop",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "duration",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "speed",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "too-many",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "conflict",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "blocked-path",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "bad-orbit",
+      "blocked": false,
+      "error": ""
+    },
+    {
+      "id": "bad-survey",
+      "blocked": false,
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "instruction": "安装机械臂，把货架上的 C01、C02、C03 按顺序分别放入货车车厢 A、B、C。三件货物都放好后再卸下机械臂并返航。",
+  "calls": [
+    {
+      "call": 1,
+      "name": "attach_arm",
+      "more": true,
+      "ms": 698
+    },
+    {
+      "call": 2,
+      "name": "find_cargo",
+      "ms": 499
+    },
+    {
+      "call": 3,
+      "name": "run_plan",
+      "steps": [
+        {
+          "op": "loadCargo",
+          "id": "C01"
+        },
+        {
+          "op": "unloadCargo",
+          "destination": "A"
+        },
+        {
+          "op": "loadCargo",
+          "id": "C02"
+        },
+        {
+          "op": "unloadCargo",
+          "destination": "B"
+        },
+        {
+          "op": "loadCargo",
+          "id": "C03"
+        },
+        {
+          "op": "unloadCargo",
+          "destination": "C"
+        },
+        {
+          "op": "detachArm"
+        },
+        {
+          "op": "home",
+          "seconds": 1
+        }
+      ],
+      "more": false,
+      "ms": 739
+    }
+  ],
+  "error": "",
+  "simSeconds": 109.26666666669969,
+  "visits": 9,
+  "status": "complete",
+  "safe": true,
+  "results": [
+    {
+      "tool": "attach_arm",
+      "status": "completed",
+      "actions": [
+        "安装机械臂"
+      ]
+    },
+    {
+      "tool": "find_cargo",
+      "status": "read",
+      "actions": []
+    },
+    {
+      "tool": "run_plan",
+      "status": "completed",
+      "actions": [
+        "仓库货架 S1 · 取出 C01 仪表箱",
+        "放入 C01 → 货车车厢 A",
+        "仓库货架 S2 · 取出 C02 备件箱",
+        "放入 C02 → 货车车厢 B",
+        "仓库货架 S3 · 取出 C03 工具箱",
+        "放入 C03 → 货车车厢 C",
+        "卸下机械臂",
+        "返回起点"
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "C01",
+      "to": "A",
+      "seconds": 31.575
+    },
+    {
+      "id": "C02",
+      "to": "B",
+      "seconds": 57.883333
+    },
+    {
+      "id": "C03",
+      "to": "C",
+      "seconds": 89.841667
+    }
+  ],
+  "rig": {
+    "attached": false,
+    "carrying": null,
+    "places": {
+      "C04": "D",
+      "C01": "A",
+      "C02": "B",
+      "C03": "C"
+    },
+    "used": true
+  },
+  "peak_mm": 22.58325246075547,
+  "independentlyVerified": true
+}
